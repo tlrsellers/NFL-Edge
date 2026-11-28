@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 98,
-  "pending": 16,
+  "pending": 22,
   "overall": {
    "wins": 48,
    "losses": 49,
@@ -6288,7 +6288,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 2.83
+   "close": 3.0
   },
   "2026_12_NE_LAC:total": {
    "game": "2026_12_NE_LAC",
@@ -6343,7 +6343,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 35.0
+   "close": 35.5
   },
   "2026_12_WAS_ARI:spread": {
    "game": "2026_12_WAS_ARI",
@@ -6512,7 +6512,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -4.5
+   "close": -4.67
   },
   "2026_12_LV_CLE:total": {
    "game": "2026_12_LV_CLE",
@@ -6568,7 +6568,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.33
+   "close": 39.0
   },
   "2026_12_NYG_IND:total": {
    "game": "2026_12_NYG_IND",
@@ -6812,13 +6812,13 @@
    "away": "Seahawks",
    "bet": "total",
    "side": "Under",
-   "line": 45.5,
-   "book": "draftkings",
-   "edge": -1.3,
-   "tier": "strong",
+   "line": 42.5,
+   "book": "fanduel",
+   "edge": -4.3,
+   "tier": "lock",
    "pattern": "wind15",
    "cover": 0.57,
-   "called": "2026-11-24T23:24Z",
+   "called": "2026-11-28T21:35Z",
    "projection": {
     "home": 25.4,
     "away": 21.4,
@@ -6827,10 +6827,10 @@
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 15.0,
+    "wind": 17.0,
     "side_is_home": null,
-    "moved_against": -1.0,
-    "note": "Wind forecast of 15 mph, but kickoff is 118 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
+    "moved_against": -4.5,
+    "note": null,
     "factors": [
      {
       "label": "49ers offense",
@@ -6842,7 +6842,7 @@
      },
      {
       "label": "49ers defense",
-      "points": 1.1
+      "points": 1.2
      },
      {
       "label": "Seahawks offense",
@@ -6853,13 +6853,13 @@
      "Recent headlines mention a quarterback issue for the 49ers. Read them below before betting.",
      "Recent headlines mention a quarterback issue for the Seahawks. Read them below before betting.",
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-     "65% chance of rain, which also tends to slow scoring.",
+     "64% chance of rain, which also tends to slow scoring.",
      "The Seahawks' most recent starter, D.Lock, isn't the QB who played most of the season (S.Darnold). The grades still mostly reflect S.Darnold."
     ],
     "news_qb": true,
     "news_injury": true
    },
-   "close": 42.5
+   "close": 42.0
   },
   "2026_12_NO_CIN:total": {
    "game": "2026_12_NO_CIN",
@@ -7131,7 +7131,335 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 1.33
+   "close": 1.5
+  },
+  "2026_13_JAX_CHI:spread": {
+   "game": "2026_13_JAX_CHI",
+   "week": 13,
+   "start": "2026-12-06T18:00Z",
+   "home": "Bears",
+   "away": "Jaguars",
+   "bet": "spread",
+   "side": "Jaguars",
+   "line": 3.0,
+   "book": "draftkings",
+   "edge": 6.9,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.51,
+   "called": "2026-11-28T21:35Z",
+   "projection": {
+    "home": 21.2,
+    "away": 25.1,
+    "total": 46.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jaguars defense",
+      "points": 4.1
+     },
+     {
+      "label": "Jaguars offense",
+      "points": 3.2
+     },
+     {
+      "label": "Bears offense",
+      "points": -2.1
+     },
+     {
+      "label": "Bears defense",
+      "points": -1.2
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Jaguars.",
+     "Recent headlines mention an injury or absence for the Bears."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -3.0
+  },
+  "2026_13_JAX_CHI:total": {
+   "game": "2026_13_JAX_CHI",
+   "week": 13,
+   "start": "2026-12-06T18:00Z",
+   "home": "Bears",
+   "away": "Jaguars",
+   "bet": "total",
+   "side": "Under",
+   "line": 50.5,
+   "book": "fanduel",
+   "edge": 4.2,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-11-28T21:35Z",
+   "projection": {
+    "home": 21.2,
+    "away": 25.1,
+    "total": 46.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jaguars defense",
+      "points": 4.1
+     },
+     {
+      "label": "Jaguars offense",
+      "points": -3.2
+     },
+     {
+      "label": "Bears offense",
+      "points": -2.1
+     },
+     {
+      "label": "Bears defense",
+      "points": 1.2
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Jaguars.",
+     "Recent headlines mention an injury or absence for the Bears."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 50.0
+  },
+  "2026_13_PHI_ARI:total": {
+   "game": "2026_13_PHI_ARI",
+   "week": 13,
+   "start": "2026-12-06T21:05Z",
+   "home": "Cardinals",
+   "away": "Eagles",
+   "bet": "total",
+   "side": "Over",
+   "line": 37.5,
+   "book": "draftkings",
+   "edge": 6.9,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.51,
+   "called": "2026-11-28T21:35Z",
+   "projection": {
+    "home": 21.5,
+    "away": 22.9,
+    "total": 44.4
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Eagles offense",
+      "points": -2.9
+     },
+     {
+      "label": "Cardinals defense",
+      "points": 2.8
+     },
+     {
+      "label": "Cardinals offense",
+      "points": -2.4
+     },
+     {
+      "label": "Eagles defense",
+      "points": 0.8
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Cardinals. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Eagles. Read them below before betting.",
+     "The Cardinals' most recent starter, J.Johnson, isn't the QB who played most of the season (J.Brissett). The grades still mostly reflect J.Brissett.",
+     "The Eagles' most recent starter, J.Milton, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 37.5
+  },
+  "2026_13_CAR_MIN:spread": {
+   "game": "2026_13_CAR_MIN",
+   "week": 13,
+   "start": "2026-12-06T21:25Z",
+   "home": "Vikings",
+   "away": "Panthers",
+   "bet": "spread",
+   "side": "Panthers",
+   "line": 5.5,
+   "book": "draftkings",
+   "edge": 3.4,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-11-28T21:35Z",
+   "projection": {
+    "home": 22.4,
+    "away": 20.3,
+    "total": 42.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Vikings defense",
+      "points": -3.6
+     },
+     {
+      "label": "Vikings offense",
+      "points": 2.6
+     },
+     {
+      "label": "Panthers defense",
+      "points": -1.9
+     },
+     {
+      "label": "Panthers offense",
+      "points": 0.7
+     }
+    ],
+    "risks": [
+     "The Vikings' most recent starter, K.Cousins, isn't the QB who played most of the season (K.Murray). The grades still mostly reflect K.Murray.",
+     "Recent headlines mention an injury or absence for the Panthers.",
+     "Recent headlines mention an injury or absence for the Vikings."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -5.0
+  },
+  "2026_13_BUF_NE:spread": {
+   "game": "2026_13_BUF_NE",
+   "week": 13,
+   "start": "2026-12-06T21:25Z",
+   "home": "Patriots",
+   "away": "Bills",
+   "bet": "spread",
+   "side": "Patriots",
+   "line": 13.5,
+   "book": "fanduel",
+   "edge": 7.6,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.511,
+   "called": "2026-11-28T21:35Z",
+   "projection": {
+    "home": 21.2,
+    "away": 27.1,
+    "total": 48.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": true,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Bills offense",
+      "points": -3.4
+     },
+     {
+      "label": "Bills defense",
+      "points": -2.1
+     },
+     {
+      "label": "Patriots defense",
+      "points": -0.6
+     },
+     {
+      "label": "Patriots offense",
+      "points": 0.1
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Patriots. Read them below before betting.",
+     "A 7.6 point gap with an NFL line is unusually large. It usually means the market knows something the stats don't (an injury, a QB change). Check the injury report.",
+     "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 13.0
+  },
+  "2026_13_BUF_NE:total": {
+   "game": "2026_13_BUF_NE",
+   "week": 13,
+   "start": "2026-12-06T21:25Z",
+   "home": "Patriots",
+   "away": "Bills",
+   "bet": "total",
+   "side": "Over",
+   "line": 44.5,
+   "book": "draftkings",
+   "edge": 3.8,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-11-28T21:35Z",
+   "projection": {
+    "home": 21.2,
+    "away": 27.1,
+    "total": 48.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Bills offense",
+      "points": 3.4
+     },
+     {
+      "label": "Bills defense",
+      "points": -2.1
+     },
+     {
+      "label": "Patriots defense",
+      "points": 0.6
+     },
+     {
+      "label": "Patriots offense",
+      "points": 0.1
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Patriots. Read them below before betting.",
+     "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 44.5
   }
  }
 }
