@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 106,
-  "pending": 14,
+  "pending": 17,
   "overall": {
    "wins": 52,
    "losses": 53,
@@ -6526,7 +6526,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -6.0
+   "close": -6.33
   },
   "2026_12_LV_CLE:total": {
    "game": "2026_12_LV_CLE",
@@ -6582,7 +6582,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 38.33
+   "close": 38.0
   },
   "2026_12_NYG_IND:total": {
    "game": "2026_12_NYG_IND",
@@ -7241,7 +7241,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.0
+   "close": -3.25
   },
   "2026_13_JAX_CHI:total": {
    "game": "2026_13_JAX_CHI",
@@ -7295,7 +7295,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 50.0
+   "close": 49.5
   },
   "2026_13_PHI_ARI:total": {
    "game": "2026_13_PHI_ARI",
@@ -7516,6 +7516,170 @@
     "news_injury": true
    },
    "close": 44.5
+  },
+  "2026_13_MIA_DEN:spread": {
+   "game": "2026_13_MIA_DEN",
+   "week": 13,
+   "start": "2026-12-06T21:05Z",
+   "home": "Broncos",
+   "away": "Dolphins",
+   "bet": "spread",
+   "side": "Dolphins",
+   "line": 15.5,
+   "book": "draftkings",
+   "edge": 8.5,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.513,
+   "called": "2026-11-29T22:13Z",
+   "projection": {
+    "home": 25.1,
+    "away": 18.1,
+    "total": 43.2
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Dolphins offense",
+      "points": -3.6
+     },
+     {
+      "label": "Broncos defense",
+      "points": -1.4
+     },
+     {
+      "label": "Dolphins defense",
+      "points": -1.2
+     },
+     {
+      "label": "Broncos offense",
+      "points": -0.8
+     }
+    ],
+    "risks": [
+     "A 8.5 point gap with an NFL line is unusually large. It usually means the market knows something the stats don't (an injury, a QB change). Check the injury report.",
+     "The Dolphins' most recent starter, K.McCord, isn't the QB who played most of the season (M.Willis). The grades still mostly reflect M.Willis.",
+     "Recent headlines mention an injury or absence for the Dolphins.",
+     "Recent headlines mention an injury or absence for the Broncos."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -15.5
+  },
+  "2026_13_MIA_DEN:total": {
+   "game": "2026_13_MIA_DEN",
+   "week": 13,
+   "start": "2026-12-06T21:05Z",
+   "home": "Broncos",
+   "away": "Dolphins",
+   "bet": "total",
+   "side": "Over",
+   "line": 39.5,
+   "book": "draftkings",
+   "edge": 3.7,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-11-29T22:13Z",
+   "projection": {
+    "home": 25.1,
+    "away": 18.1,
+    "total": 43.2
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Dolphins offense",
+      "points": -3.6
+     },
+     {
+      "label": "Broncos defense",
+      "points": -1.4
+     },
+     {
+      "label": "Dolphins defense",
+      "points": 1.2
+     },
+     {
+      "label": "Broncos offense",
+      "points": 0.8
+     }
+    ],
+    "risks": [
+     "The Dolphins' most recent starter, K.McCord, isn't the QB who played most of the season (M.Willis). The grades still mostly reflect M.Willis.",
+     "Recent headlines mention an injury or absence for the Dolphins.",
+     "Recent headlines mention an injury or absence for the Broncos."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 39.5
+  },
+  "2026_13_HOU_PIT:total": {
+   "game": "2026_13_HOU_PIT",
+   "week": 13,
+   "start": "2026-12-07T01:20Z",
+   "home": "Steelers",
+   "away": "Texans",
+   "bet": "total",
+   "side": "Over",
+   "line": 41.5,
+   "book": "draftkings",
+   "edge": 3.3,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-11-29T22:13Z",
+   "projection": {
+    "home": 21.3,
+    "away": 23.5,
+    "total": 44.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Texans offense",
+      "points": 1.2
+     },
+     {
+      "label": "Steelers offense",
+      "points": -1.2
+     },
+     {
+      "label": "Steelers defense",
+      "points": -0.8
+     },
+     {
+      "label": "Texans defense",
+      "points": -0.7
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Texans."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 41.5
   }
  }
 }
