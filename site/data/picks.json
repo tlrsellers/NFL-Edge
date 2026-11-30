@@ -1,34 +1,34 @@
 {
  "summary": {
-  "graded": 106,
-  "pending": 17,
+  "graded": 112,
+  "pending": 15,
   "overall": {
-   "wins": 52,
-   "losses": 53,
+   "wins": 57,
+   "losses": 54,
    "pushes": 1,
-   "win_pct": 0.495,
-   "units": -5.73,
-   "avg_clv": 0.17,
-   "beat_close": 0.481
+   "win_pct": 0.514,
+   "units": -2.18,
+   "avg_clv": 0.2,
+   "beat_close": 0.473
   },
   "by_tier": {
    "spread:model": {
-    "wins": 20,
-    "losses": 25,
+    "wins": 22,
+    "losses": 26,
     "pushes": 0,
-    "win_pct": 0.444,
-    "units": -6.82,
-    "avg_clv": 0.13,
-    "beat_close": 0.444
+    "win_pct": 0.458,
+    "units": -6.0,
+    "avg_clv": 0.28,
+    "beat_close": 0.438
    },
    "spread:all": {
-    "wins": 20,
-    "losses": 25,
+    "wins": 22,
+    "losses": 26,
     "pushes": 0,
-    "win_pct": 0.444,
-    "units": -6.82,
-    "avg_clv": 0.13,
-    "beat_close": 0.444
+    "win_pct": 0.458,
+    "units": -6.0,
+    "avg_clv": 0.28,
+    "beat_close": 0.438
    },
    "total:lean": {
     "wins": 10,
@@ -40,31 +40,31 @@
     "beat_close": 0.412
    },
    "total:all": {
-    "wins": 32,
+    "wins": 35,
     "losses": 28,
     "pushes": 1,
-    "win_pct": 0.533,
-    "units": 1.09,
-    "avg_clv": 0.2,
-    "beat_close": 0.508
+    "win_pct": 0.556,
+    "units": 3.82,
+    "avg_clv": 0.14,
+    "beat_close": 0.5
    },
    "total:model": {
-    "wins": 18,
+    "wins": 20,
     "losses": 19,
     "pushes": 1,
-    "win_pct": 0.486,
-    "units": -2.64,
-    "avg_clv": -0.04,
-    "beat_close": 0.553
+    "win_pct": 0.513,
+    "units": -0.82,
+    "avg_clv": -0.14,
+    "beat_close": 0.525
    },
    "total:lock": {
-    "wins": 4,
+    "wins": 5,
     "losses": 2,
     "pushes": 0,
-    "win_pct": 0.667,
-    "units": 1.64,
-    "avg_clv": 0.53,
-    "beat_close": 0.5
+    "win_pct": 0.714,
+    "units": 2.55,
+    "avg_clv": 0.57,
+    "beat_close": 0.571
    }
   },
   "by_week": {
@@ -87,13 +87,13 @@
     "beat_close": 0.211
    },
    "12": {
-    "wins": 8,
-    "losses": 5,
+    "wins": 13,
+    "losses": 6,
     "pushes": 0,
-    "win_pct": 0.615,
-    "units": 2.27,
-    "avg_clv": 0.38,
-    "beat_close": 0.538
+    "win_pct": 0.684,
+    "units": 5.82,
+    "avg_clv": 0.5,
+    "beat_close": 0.474
    },
    "6": {
     "wins": 6,
@@ -6302,7 +6302,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 3.17
+   "close": 3.17,
+   "final": {
+    "home": 10,
+    "away": 35
+   },
+   "margin": 29.5,
+   "result": "win",
+   "clv": 7.7
   },
   "2026_12_NE_LAC:total": {
    "game": "2026_12_NE_LAC",
@@ -6357,7 +6364,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 35.5
+   "close": 35.5,
+   "final": {
+    "home": 10,
+    "away": 35
+   },
+   "margin": 5.5,
+   "result": "win",
+   "clv": -4.0
   },
   "2026_12_WAS_ARI:spread": {
    "game": "2026_12_WAS_ARI",
@@ -6416,7 +6430,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 6.5
+   "close": 6.5,
+   "final": {
+    "home": 17,
+    "away": 27
+   },
+   "margin": -3.5,
+   "result": "loss",
+   "clv": 0.0
   },
   "2026_12_WAS_ARI:total": {
    "game": "2026_12_WAS_ARI",
@@ -6471,7 +6492,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 41.5
+   "close": 41.5,
+   "final": {
+    "home": 17,
+    "away": 27
+   },
+   "margin": 2.5,
+   "result": "win",
+   "clv": 0.0
   },
   "2026_12_LV_CLE:spread": {
    "game": "2026_12_LV_CLE",
@@ -6526,7 +6554,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -6.33
+   "close": -6.5
   },
   "2026_12_LV_CLE:total": {
    "game": "2026_12_LV_CLE",
@@ -6582,7 +6610,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 38.0
+   "close": 37.33
   },
   "2026_12_NYG_IND:total": {
    "game": "2026_12_NYG_IND",
@@ -6887,7 +6915,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 41.67
+   "close": 41.67,
+   "final": {
+    "home": 20,
+    "away": 17
+   },
+   "margin": 5.5,
+   "result": "win",
+   "clv": 0.8
   },
   "2026_12_NO_CIN:total": {
    "game": "2026_12_NO_CIN",
@@ -7187,7 +7222,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 1.5
+   "close": 1.5,
+   "final": {
+    "home": 20,
+    "away": 17
+   },
+   "margin": 4.5,
+   "result": "win",
+   "clv": 0.0
   },
   "2026_13_JAX_CHI:spread": {
    "game": "2026_13_JAX_CHI",
@@ -7241,7 +7283,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.25
+   "close": -3.5
   },
   "2026_13_JAX_CHI:total": {
    "game": "2026_13_JAX_CHI",
@@ -7351,7 +7393,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 37.5
+   "close": 38.5
   },
   "2026_13_CAR_MIN:spread": {
    "game": "2026_13_CAR_MIN",
@@ -7461,7 +7503,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 13.0
+   "close": 10.5
   },
   "2026_13_BUF_NE:total": {
    "game": "2026_13_BUF_NE",
@@ -7515,7 +7557,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 44.5
+   "close": 45.0
   },
   "2026_13_MIA_DEN:spread": {
    "game": "2026_13_MIA_DEN",
@@ -7571,7 +7613,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -15.5
+   "close": -15.0
   },
   "2026_13_MIA_DEN:total": {
    "game": "2026_13_MIA_DEN",
@@ -7626,7 +7668,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.5
+   "close": 38.0
   },
   "2026_13_HOU_PIT:total": {
    "game": "2026_13_HOU_PIT",
@@ -7680,6 +7722,225 @@
     "news_injury": true
    },
    "close": 41.5
+  },
+  "2026_13_CIN_CLE:total": {
+   "game": "2026_13_CIN_CLE",
+   "week": 13,
+   "start": "2026-12-06T18:00Z",
+   "home": "Browns",
+   "away": "Bengals",
+   "bet": "total",
+   "side": "Over",
+   "line": 44.5,
+   "book": "fanduel",
+   "edge": 3.1,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-11-30T00:48Z",
+   "projection": {
+    "home": 19.9,
+    "away": 27.7,
+    "total": 47.6
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 1.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Bengals offense",
+      "points": 4.6
+     },
+     {
+      "label": "Browns offense",
+      "points": -3.2
+     },
+     {
+      "label": "Bengals defense",
+      "points": -0.1
+     },
+     {
+      "label": "Browns defense",
+      "points": -0.0
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Bengals. Read them below before betting.",
+     "Recent headlines mention an injury or absence for the Browns."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 45.0
+  },
+  "2026_13_GB_NO:spread": {
+   "game": "2026_13_GB_NO",
+   "week": 13,
+   "start": "2026-12-06T18:00Z",
+   "home": "Saints",
+   "away": "Packers",
+   "bet": "spread",
+   "side": "Saints",
+   "line": 6.5,
+   "book": "fanduel",
+   "edge": 3.0,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-11-30T00:48Z",
+   "projection": {
+    "home": 20.6,
+    "away": 24.1,
+    "total": 44.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": true,
+    "moved_against": 1.2,
+    "note": null,
+    "factors": [
+     {
+      "label": "Saints defense",
+      "points": -1.4
+     },
+     {
+      "label": "Saints offense",
+      "points": -1.4
+     },
+     {
+      "label": "Packers defense",
+      "points": -1.2
+     },
+     {
+      "label": "Packers offense",
+      "points": 0.4
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Saints. Read them below before betting.",
+     "Recent headlines mention an injury or absence for the Packers."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 6.25
+  },
+  "2026_13_SF_NYG:total": {
+   "game": "2026_13_SF_NYG",
+   "week": 13,
+   "start": "2026-12-06T18:00Z",
+   "home": "Giants",
+   "away": "49ers",
+   "bet": "total",
+   "side": "Over",
+   "line": 46.5,
+   "book": "draftkings",
+   "edge": 3.3,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-11-30T00:48Z",
+   "projection": {
+    "home": 21.4,
+    "away": 28.4,
+    "total": 49.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "49ers offense",
+      "points": 5.9
+     },
+     {
+      "label": "49ers defense",
+      "points": -1.2
+     },
+     {
+      "label": "Giants defense",
+      "points": -0.6
+     },
+     {
+      "label": "Giants offense",
+      "points": -0.6
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the 49ers. Read them below before betting.",
+     "The Giants' most recent starter, J.McCarthy, isn't the QB who played most of the season (J.Winston). The grades still mostly reflect J.Winston.",
+     "Recent headlines mention an injury or absence for the Giants."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 46.5
+  },
+  "2026_13_PHI_ARI:spread": {
+   "game": "2026_13_PHI_ARI",
+   "week": 13,
+   "start": "2026-12-06T21:05Z",
+   "home": "Cardinals",
+   "away": "Eagles",
+   "bet": "spread",
+   "side": "Cardinals",
+   "line": 4.5,
+   "book": "draftkings",
+   "edge": 3.1,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-11-30T00:48Z",
+   "projection": {
+    "home": 21.5,
+    "away": 22.9,
+    "total": 44.4
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": true,
+    "moved_against": 0.8,
+    "note": null,
+    "factors": [
+     {
+      "label": "Eagles offense",
+      "points": 2.9
+     },
+     {
+      "label": "Cardinals defense",
+      "points": -2.8
+     },
+     {
+      "label": "Cardinals offense",
+      "points": -2.4
+     },
+     {
+      "label": "Eagles defense",
+      "points": 0.8
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Eagles. Read them below before betting.",
+     "The Cardinals' most recent starter, J.Johnson, isn't the QB who played most of the season (J.Brissett). The grades still mostly reflect J.Brissett.",
+     "The Eagles' most recent starter, J.Milton, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
+     "Recent headlines mention an injury or absence for the Cardinals."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 4.0
   }
  }
 }
