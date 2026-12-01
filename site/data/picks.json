@@ -7351,7 +7351,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 47.5
+   "close": 47.33
   },
   "2026_13_PHI_ARI:total": {
    "game": "2026_13_PHI_ARI",
@@ -7789,7 +7789,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 42.5
+   "close": 43.17
   },
   "2026_13_GB_NO:spread": {
    "game": "2026_13_GB_NO",
@@ -8021,10 +8021,10 @@
    "line": 48.5,
    "book": "draftkings",
    "edge": 0.9,
-   "tier": "lean",
-   "pattern": "wind10",
-   "cover": 0.538,
-   "called": "2026-12-01T04:31Z",
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-01T11:00Z",
    "projection": {
     "home": 21.5,
     "away": 26.1,
@@ -8033,10 +8033,10 @@
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 10.0,
+    "wind": 15.0,
     "side_is_home": null,
-    "moved_against": 1.0,
-    "note": null,
+    "moved_against": 0.8,
+    "note": "Wind forecast of 15 mph, but kickoff is 127 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
     "factors": [
      {
       "label": "Titans defense",
@@ -8057,13 +8057,14 @@
     ],
     "risks": [
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "85% chance of rain, which also tends to slow scoring.",
      "Recent headlines mention an injury or absence for the Commanders.",
      "Recent headlines mention an injury or absence for the Titans."
     ],
     "news_qb": false,
     "news_injury": true
    },
-   "close": 48.5
+   "close": 48.33
   }
  }
 }
