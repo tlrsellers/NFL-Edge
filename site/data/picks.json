@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 114,
-  "pending": 15,
+  "pending": 16,
   "overall": {
    "wins": 59,
    "losses": 54,
@@ -7307,51 +7307,53 @@
    "away": "Jaguars",
    "bet": "total",
    "side": "Under",
-   "line": 50.5,
+   "line": 47.5,
    "book": "fanduel",
-   "edge": 4.2,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.506,
-   "called": "2026-11-28T21:35Z",
+   "edge": 0.5,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-02T12:18Z",
    "projection": {
-    "home": 21.2,
-    "away": 25.1,
-    "total": 46.3
+    "home": 21.6,
+    "away": 25.4,
+    "total": 47.0
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": null,
+    "wind": 10.0,
     "side_is_home": null,
-    "moved_against": 0.0,
+    "moved_against": -3.7,
     "note": null,
     "factors": [
      {
       "label": "Jaguars defense",
-      "points": 4.1
+      "points": 3.7
      },
      {
       "label": "Jaguars offense",
-      "points": -3.2
+      "points": -3.7
      },
      {
       "label": "Bears offense",
-      "points": -2.1
+      "points": -2.2
      },
      {
       "label": "Bears defense",
-      "points": 1.2
+      "points": 1.3
      }
     ],
     "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "91% chance of rain, which also tends to slow scoring.",
      "Recent headlines mention an injury or absence for the Jaguars.",
      "Recent headlines mention an injury or absence for the Bears."
     ],
     "news_qb": false,
     "news_injury": true
    },
-   "close": 47.33
+   "close": 46.33
   },
   "2026_13_PHI_ARI:total": {
    "game": "2026_13_PHI_ARI",
@@ -7627,7 +7629,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -14.83
+   "close": -16.5
   },
   "2026_13_MIA_DEN:total": {
    "game": "2026_13_MIA_DEN",
@@ -7682,7 +7684,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 36.0
+   "close": 36.33
   },
   "2026_13_HOU_PIT:total": {
    "game": "2026_13_HOU_PIT",
@@ -7691,51 +7693,55 @@
    "home": "Steelers",
    "away": "Texans",
    "bet": "total",
-   "side": "Over",
-   "line": 41.5,
+   "side": "Under",
+   "line": 39.5,
    "book": "draftkings",
-   "edge": 3.3,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.505,
-   "called": "2026-11-29T22:13Z",
+   "edge": -4.4,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-02T12:18Z",
    "projection": {
-    "home": 21.3,
-    "away": 23.5,
-    "total": 44.8
+    "home": 21.6,
+    "away": 22.3,
+    "total": 43.9
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": null,
+    "wind": 12.0,
     "side_is_home": null,
-    "moved_against": 0.0,
+    "moved_against": -2.2,
     "note": null,
     "factors": [
      {
-      "label": "Texans offense",
-      "points": 1.2
+      "label": "Steelers defense",
+      "points": 1.9
      },
      {
-      "label": "Steelers offense",
+      "label": "Texans offense",
       "points": -1.2
      },
      {
-      "label": "Steelers defense",
-      "points": -0.8
+      "label": "Steelers offense",
+      "points": 0.8
      },
      {
       "label": "Texans defense",
-      "points": -0.7
+      "points": 0.6
      }
     ],
     "risks": [
-     "Recent headlines mention an injury or absence for the Texans."
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "98% chance of rain, which also tends to slow scoring.",
+     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Recent headlines mention an injury or absence for the Texans.",
+     "Recent headlines mention an injury or absence for the Steelers."
     ],
     "news_qb": false,
     "news_injury": true
    },
-   "close": 40.5
+   "close": 39.33
   },
   "2026_13_CIN_CLE:total": {
    "game": "2026_13_CIN_CLE",
@@ -7789,7 +7795,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.17
+   "close": 42.5
   },
   "2026_13_GB_NO:spread": {
    "game": "2026_13_GB_NO",
@@ -7843,7 +7849,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 6.83
+   "close": 6.67
   },
   "2026_13_SF_NYG:total": {
    "game": "2026_13_SF_NYG",
@@ -8064,7 +8070,61 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 48.33
+   "close": 45.33
+  },
+  "2026_13_DET_ATL:total": {
+   "game": "2026_13_DET_ATL",
+   "week": 13,
+   "start": "2026-12-06T18:00Z",
+   "home": "Falcons",
+   "away": "Lions",
+   "bet": "total",
+   "side": "Under",
+   "line": 54.5,
+   "book": "draftkings",
+   "edge": 4.9,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.507,
+   "called": "2026-12-02T12:18Z",
+   "projection": {
+    "home": 21.9,
+    "away": 27.7,
+    "total": 49.6
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 4.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Lions offense",
+      "points": -3.7
+     },
+     {
+      "label": "Falcons offense",
+      "points": 2.0
+     },
+     {
+      "label": "Falcons defense",
+      "points": -1.0
+     },
+     {
+      "label": "Lions defense",
+      "points": -0.8
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Falcons. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Lions. Read them below before betting."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 54.5
   }
  }
 }
