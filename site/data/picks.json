@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 114,
-  "pending": 16,
+  "pending": 17,
   "overall": {
    "wins": 59,
    "losses": 54,
@@ -7297,7 +7297,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.5
+   "close": -3.0
   },
   "2026_13_JAX_CHI:total": {
    "game": "2026_13_JAX_CHI",
@@ -7307,13 +7307,13 @@
    "away": "Jaguars",
    "bet": "total",
    "side": "Under",
-   "line": 47.5,
-   "book": "fanduel",
-   "edge": 0.5,
-   "tier": "lean",
-   "pattern": "wind10",
-   "cover": 0.538,
-   "called": "2026-12-02T12:18Z",
+   "line": 45.5,
+   "book": "draftkings",
+   "edge": -1.5,
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-03T16:21Z",
    "projection": {
     "home": 21.6,
     "away": 25.4,
@@ -7322,10 +7322,10 @@
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 10.0,
+    "wind": 15.0,
     "side_is_home": null,
-    "moved_against": -3.7,
-    "note": null,
+    "moved_against": -4.7,
+    "note": "Wind forecast of 15 mph, but kickoff is 74 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
     "factors": [
      {
       "label": "Jaguars defense",
@@ -7345,15 +7345,15 @@
      }
     ],
     "risks": [
+     "Recent headlines mention a quarterback issue for the Jaguars. Read them below before betting.",
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-     "91% chance of rain, which also tends to slow scoring.",
-     "Recent headlines mention an injury or absence for the Jaguars.",
+     "96% chance of rain, which also tends to slow scoring.",
      "Recent headlines mention an injury or absence for the Bears."
     ],
-    "news_qb": false,
+    "news_qb": true,
     "news_injury": true
    },
-   "close": 46.33
+   "close": 45.33
   },
   "2026_13_PHI_ARI:total": {
    "game": "2026_13_PHI_ARI",
@@ -7464,7 +7464,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -6.5
+   "close": -6.83
   },
   "2026_13_BUF_NE:spread": {
    "game": "2026_13_BUF_NE",
@@ -7519,7 +7519,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 9.5
+   "close": 9.33
   },
   "2026_13_BUF_NE:total": {
    "game": "2026_13_BUF_NE",
@@ -7573,7 +7573,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.0
+   "close": 43.33
   },
   "2026_13_MIA_DEN:spread": {
    "game": "2026_13_MIA_DEN",
@@ -7684,7 +7684,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 36.33
+   "close": 36.5
   },
   "2026_13_HOU_PIT:total": {
    "game": "2026_13_HOU_PIT",
@@ -7741,7 +7741,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.33
+   "close": 38.33
   },
   "2026_13_CIN_CLE:total": {
    "game": "2026_13_CIN_CLE",
@@ -7795,7 +7795,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 42.5
+   "close": 41.5
   },
   "2026_13_GB_NO:spread": {
    "game": "2026_13_GB_NO",
@@ -7849,7 +7849,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 6.67
+   "close": 6.0
   },
   "2026_13_SF_NYG:total": {
    "game": "2026_13_SF_NYG",
@@ -7904,7 +7904,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 46.0
+   "close": 46.33
   },
   "2026_13_PHI_ARI:spread": {
    "game": "2026_13_PHI_ARI",
@@ -8070,7 +8070,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 45.33
+   "close": 44.5
   },
   "2026_13_DET_ATL:total": {
    "game": "2026_13_DET_ATL",
@@ -8124,7 +8124,63 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 54.5
+   "close": 54.67
+  },
+  "2026_14_MIN_NE:spread": {
+   "game": "2026_14_MIN_NE",
+   "week": 14,
+   "start": "2026-12-11T01:15Z",
+   "home": "Patriots",
+   "away": "Vikings",
+   "bet": "spread",
+   "side": "Patriots",
+   "line": 6.5,
+   "book": "draftkings",
+   "edge": 5.8,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.509,
+   "called": "2026-12-03T16:21Z",
+   "projection": {
+    "home": 20.3,
+    "away": 21.0,
+    "total": 41.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": true,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Vikings defense",
+      "points": -3.4
+     },
+     {
+      "label": "Vikings offense",
+      "points": 2.2
+     },
+     {
+      "label": "Patriots offense",
+      "points": 0.6
+     },
+     {
+      "label": "Patriots defense",
+      "points": -0.2
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Patriots. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Vikings. Read them below before betting.",
+     "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye.",
+     "The Vikings' most recent starter, K.Cousins, isn't the QB who played most of the season (K.Murray). The grades still mostly reflect K.Murray."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 6.5
   }
  }
 }
