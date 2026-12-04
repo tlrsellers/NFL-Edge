@@ -7353,7 +7353,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 45.33
+   "close": 44.5
   },
   "2026_13_PHI_ARI:total": {
    "game": "2026_13_PHI_ARI",
@@ -7519,7 +7519,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 9.33
+   "close": 9.0
   },
   "2026_13_BUF_NE:total": {
    "game": "2026_13_BUF_NE",
@@ -7573,7 +7573,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.33
+   "close": 44.0
   },
   "2026_13_MIA_DEN:spread": {
    "game": "2026_13_MIA_DEN",
@@ -7694,13 +7694,13 @@
    "away": "Texans",
    "bet": "total",
    "side": "Under",
-   "line": 39.5,
-   "book": "draftkings",
-   "edge": -4.4,
-   "tier": "lean",
-   "pattern": "wind10",
-   "cover": 0.538,
-   "called": "2026-12-02T12:18Z",
+   "line": 38.0,
+   "book": "bovada",
+   "edge": -5.9,
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-04T11:11Z",
    "projection": {
     "home": 21.6,
     "away": 22.3,
@@ -7709,10 +7709,10 @@
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 12.0,
+    "wind": 15.0,
     "side_is_home": null,
-    "moved_against": -2.2,
-    "note": null,
+    "moved_against": -3.8,
+    "note": "Wind forecast of 15 mph, but kickoff is 62 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
     "factors": [
      {
       "label": "Steelers defense",
@@ -7732,16 +7732,16 @@
      }
     ],
     "risks": [
+     "Recent headlines mention a quarterback issue for the Steelers. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Texans. Read them below before betting.",
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-     "98% chance of rain, which also tends to slow scoring.",
-     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
-     "Recent headlines mention an injury or absence for the Texans.",
-     "Recent headlines mention an injury or absence for the Steelers."
+     "100% chance of rain, which also tends to slow scoring.",
+     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers."
     ],
-    "news_qb": false,
+    "news_qb": true,
     "news_injury": true
    },
-   "close": 38.33
+   "close": 37.67
   },
   "2026_13_CIN_CLE:total": {
    "game": "2026_13_CIN_CLE",
@@ -7750,52 +7750,54 @@
    "home": "Browns",
    "away": "Bengals",
    "bet": "total",
-   "side": "Over",
-   "line": 44.5,
-   "book": "fanduel",
-   "edge": 3.1,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.505,
-   "called": "2026-11-30T00:48Z",
+   "side": "Under",
+   "line": 42.5,
+   "book": "draftkings",
+   "edge": -3.4,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-04T11:11Z",
    "projection": {
-    "home": 19.9,
-    "away": 27.7,
-    "total": 47.6
+    "home": 18.9,
+    "away": 26.9,
+    "total": 45.9
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": null,
+    "wind": 12.0,
     "side_is_home": null,
-    "moved_against": 1.5,
+    "moved_against": -4.0,
     "note": null,
     "factors": [
      {
       "label": "Bengals offense",
-      "points": 4.6
+      "points": -4.3
      },
      {
       "label": "Browns offense",
-      "points": -3.2
+      "points": 3.4
      },
      {
       "label": "Bengals defense",
-      "points": -0.1
+      "points": 0.7
      },
      {
       "label": "Browns defense",
-      "points": -0.0
+      "points": 0.4
      }
     ],
     "risks": [
+     "Recent headlines mention a quarterback issue for the Browns. Read them below before betting.",
      "Recent headlines mention a quarterback issue for the Bengals. Read them below before betting.",
-     "Recent headlines mention an injury or absence for the Browns."
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "96% chance of rain, which also tends to slow scoring."
     ],
     "news_qb": true,
     "news_injury": true
    },
-   "close": 41.5
+   "close": 42.5
   },
   "2026_13_GB_NO:spread": {
    "game": "2026_13_GB_NO",
@@ -8070,7 +8072,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 44.5
+   "close": 43.0
   },
   "2026_13_DET_ATL:total": {
    "game": "2026_13_DET_ATL",
@@ -8180,7 +8182,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 6.5
+   "close": 6.25
   }
  }
 }
