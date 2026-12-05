@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 114,
-  "pending": 17,
+  "pending": 24,
   "overall": {
    "wins": 59,
    "losses": 54,
@@ -7353,7 +7353,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.5
+   "close": 43.33
   },
   "2026_13_PHI_ARI:total": {
    "game": "2026_13_PHI_ARI",
@@ -7519,7 +7519,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 9.0
+   "close": 8.83
   },
   "2026_13_BUF_NE:total": {
    "game": "2026_13_BUF_NE",
@@ -7694,13 +7694,13 @@
    "away": "Texans",
    "bet": "total",
    "side": "Under",
-   "line": 38.0,
-   "book": "bovada",
-   "edge": -5.9,
-   "tier": "strong",
+   "line": 37.5,
+   "book": "fanduel",
+   "edge": -6.4,
+   "tier": "lock",
    "pattern": "wind15",
    "cover": 0.57,
-   "called": "2026-12-04T11:11Z",
+   "called": "2026-12-05T21:45Z",
    "projection": {
     "home": 21.6,
     "away": 22.3,
@@ -7709,10 +7709,10 @@
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 15.0,
+    "wind": 16.0,
     "side_is_home": null,
-    "moved_against": -3.8,
-    "note": "Wind forecast of 15 mph, but kickoff is 62 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
+    "moved_against": -4.7,
+    "note": null,
     "factors": [
      {
       "label": "Steelers defense",
@@ -7732,16 +7732,16 @@
      }
     ],
     "risks": [
-     "Recent headlines mention a quarterback issue for the Steelers. Read them below before betting.",
      "Recent headlines mention a quarterback issue for the Texans. Read them below before betting.",
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-     "100% chance of rain, which also tends to slow scoring.",
-     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers."
+     "88% chance of rain, which also tends to slow scoring.",
+     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Recent headlines mention an injury or absence for the Steelers."
     ],
     "news_qb": true,
     "news_injury": true
    },
-   "close": 37.0
+   "close": 36.83
   },
   "2026_13_CIN_CLE:total": {
    "game": "2026_13_CIN_CLE",
@@ -7797,7 +7797,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 40.67
+   "close": 40.5
   },
   "2026_13_GB_NO:spread": {
    "game": "2026_13_GB_NO",
@@ -7906,7 +7906,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 45.5
+   "close": 46.5
   },
   "2026_13_PHI_ARI:spread": {
    "game": "2026_13_PHI_ARI",
@@ -8016,7 +8016,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -6.5
+   "close": -6.83
   },
   "2026_13_WAS_TEN:total": {
    "game": "2026_13_WAS_TEN",
@@ -8026,25 +8026,25 @@
    "away": "Commanders",
    "bet": "total",
    "side": "Under",
-   "line": 48.5,
+   "line": 42.5,
    "book": "draftkings",
-   "edge": 0.9,
-   "tier": "strong",
+   "edge": -5.0,
+   "tier": "lock",
    "pattern": "wind15",
    "cover": 0.57,
-   "called": "2026-12-01T11:00Z",
+   "called": "2026-12-05T21:45Z",
    "projection": {
-    "home": 21.5,
+    "home": 21.4,
     "away": 26.1,
-    "total": 47.6
+    "total": 47.5
    },
    "features": {
     "neutral": false,
     "playoff": false,
     "wind": 15.0,
     "side_is_home": null,
-    "moved_against": 0.8,
-    "note": "Wind forecast of 15 mph, but kickoff is 127 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
+    "moved_against": -5.0,
+    "note": null,
     "factors": [
      {
       "label": "Titans defense",
@@ -8065,14 +8065,14 @@
     ],
     "risks": [
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-     "85% chance of rain, which also tends to slow scoring.",
+     "95% chance of rain, which also tends to slow scoring.",
      "Recent headlines mention an injury or absence for the Commanders.",
      "Recent headlines mention an injury or absence for the Titans."
     ],
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.0
+   "close": 42.5
   },
   "2026_13_DET_ATL:total": {
    "game": "2026_13_DET_ATL",
@@ -8126,7 +8126,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 53.5
+   "close": 53.67
   },
   "2026_14_MIN_NE:spread": {
    "game": "2026_14_MIN_NE",
@@ -8183,6 +8183,386 @@
     "news_injury": true
    },
    "close": 6.25
+  },
+  "2026_14_TB_BAL:spread": {
+   "game": "2026_14_TB_BAL",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Ravens",
+   "away": "Buccaneers",
+   "bet": "spread",
+   "side": "Buccaneers",
+   "line": 1.5,
+   "book": "draftkings",
+   "edge": 4.0,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-05T21:45Z",
+   "projection": {
+    "home": 20.7,
+    "away": 23.2,
+    "total": 43.9
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Buccaneers defense",
+      "points": 1.8
+     },
+     {
+      "label": "Ravens defense",
+      "points": 1.3
+     },
+     {
+      "label": "Buccaneers offense",
+      "points": -1.1
+     },
+     {
+      "label": "Ravens offense",
+      "points": 0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Buccaneers."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -1.5
+  },
+  "2026_14_NO_CAR:spread": {
+   "game": "2026_14_NO_CAR",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Panthers",
+   "away": "Saints",
+   "bet": "spread",
+   "side": "Saints",
+   "line": 6.5,
+   "book": "draftkings",
+   "edge": 4.1,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-05T21:45Z",
+   "projection": {
+    "home": 25.6,
+    "away": 23.2,
+    "total": 48.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Panthers defense",
+      "points": 2.1
+     },
+     {
+      "label": "Saints offense",
+      "points": -1.9
+     },
+     {
+      "label": "Panthers offense",
+      "points": -1.7
+     },
+     {
+      "label": "Saints defense",
+      "points": -0.9
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Panthers. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Saints. Read them below before betting."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": -6.5
+  },
+  "2026_14_NO_CAR:total": {
+   "game": "2026_14_NO_CAR",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Panthers",
+   "away": "Saints",
+   "bet": "total",
+   "side": "Over",
+   "line": 44.5,
+   "book": "draftkings",
+   "edge": 4.3,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-05T21:45Z",
+   "projection": {
+    "home": 25.6,
+    "away": 23.2,
+    "total": 48.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Panthers defense",
+      "points": 2.1
+     },
+     {
+      "label": "Saints offense",
+      "points": -1.9
+     },
+     {
+      "label": "Panthers offense",
+      "points": 1.7
+     },
+     {
+      "label": "Saints defense",
+      "points": 0.9
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Panthers. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Saints. Read them below before betting."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 45.0
+  },
+  "2026_14_TEN_DET:spread": {
+   "game": "2026_14_TEN_DET",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Lions",
+   "away": "Titans",
+   "bet": "spread",
+   "side": "Titans",
+   "line": 12.5,
+   "book": "draftkings",
+   "edge": 3.8,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-05T21:45Z",
+   "projection": {
+    "home": 30.7,
+    "away": 22.0,
+    "total": 52.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Titans defense",
+      "points": -3.9
+     },
+     {
+      "label": "Lions offense",
+      "points": -3.7
+     },
+     {
+      "label": "Titans offense",
+      "points": -1.8
+     },
+     {
+      "label": "Lions defense",
+      "points": 0.8
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Titans.",
+     "Recent headlines mention an injury or absence for the Lions."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -12.0
+  },
+  "2026_14_CHI_MIA:spread": {
+   "game": "2026_14_CHI_MIA",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Dolphins",
+   "away": "Bears",
+   "bet": "spread",
+   "side": "Dolphins",
+   "line": 15.5,
+   "book": "draftkings",
+   "edge": 6.9,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.51,
+   "called": "2026-12-05T21:45Z",
+   "projection": {
+    "home": 17.7,
+    "away": 26.3,
+    "total": 44.0
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": true,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Dolphins offense",
+      "points": -4.0
+     },
+     {
+      "label": "Bears offense",
+      "points": -2.2
+     },
+     {
+      "label": "Bears defense",
+      "points": -1.3
+     },
+     {
+      "label": "Dolphins defense",
+      "points": -1.1
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Dolphins. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Bears. Read them below before betting.",
+     "The Dolphins' most recent starter, K.McCord, isn't the QB who played most of the season (M.Willis). The grades still mostly reflect M.Willis."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 15.5
+  },
+  "2026_14_LAC_LV:total": {
+   "game": "2026_14_LAC_LV",
+   "week": 14,
+   "start": "2026-12-13T21:05Z",
+   "home": "Raiders",
+   "away": "Chargers",
+   "bet": "total",
+   "side": "Over",
+   "line": 42.5,
+   "book": "draftkings",
+   "edge": 6.0,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.509,
+   "called": "2026-12-05T21:45Z",
+   "projection": {
+    "home": 25.9,
+    "away": 22.6,
+    "total": 48.5
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Chargers offense",
+      "points": -4.4
+     },
+     {
+      "label": "Raiders defense",
+      "points": 4.0
+     },
+     {
+      "label": "Chargers defense",
+      "points": 2.4
+     },
+     {
+      "label": "Raiders offense",
+      "points": 0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Chargers. Read them below before betting.",
+     "The Raiders' most recent starter, F.Mendoza, isn't the QB who played most of the season (K.Cousins). The grades still mostly reflect K.Cousins.",
+     "The Chargers' most recent starter, D.Uiagalelei, isn't the QB who played most of the season (J.Herbert). The grades still mostly reflect J.Herbert.",
+     "Recent headlines mention an injury or absence for the Raiders."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 43.0
+  },
+  "2026_14_NYG_SEA:spread": {
+   "game": "2026_14_NYG_SEA",
+   "week": 14,
+   "start": "2026-12-13T21:25Z",
+   "home": "Seahawks",
+   "away": "Giants",
+   "bet": "spread",
+   "side": "Giants",
+   "line": 7.0,
+   "book": "draftkings",
+   "edge": 3.9,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-05T21:45Z",
+   "projection": {
+    "home": 22.2,
+    "away": 19.1,
+    "total": 41.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Seahawks defense",
+      "points": -3.8
+     },
+     {
+      "label": "Seahawks offense",
+      "points": 0.7
+     },
+     {
+      "label": "Giants offense",
+      "points": -0.2
+     },
+     {
+      "label": "Giants defense",
+      "points": 0.1
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Seahawks. Read them below before betting.",
+     "Recent headlines mention an injury or absence for the Giants."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": -7.0
   }
  }
 }

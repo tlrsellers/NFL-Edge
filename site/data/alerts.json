@@ -6,9 +6,31 @@
   "2026_11_NO_CHI:total:Under",
   "2026_12_DEN_PIT:total:Under",
   "2026_12_KC_BUF:total:Under",
-  "2026_12_SEA_SF:total:Under"
+  "2026_12_SEA_SF:total:Under",
+  "2026_13_HOU_PIT:total:Under",
+  "2026_13_WAS_TEN:total:Under"
  ],
  "feed": [
+  {
+   "t": "2026-12-05T21:45Z",
+   "kind": "move",
+   "game": "2026_13_SF_NYG",
+   "text": "49ers @ Giants total moved 45.5 to 46.5."
+  },
+  {
+   "t": "2026-12-05T21:45Z",
+   "kind": "lock",
+   "game": "2026_13_WAS_TEN",
+   "url": null,
+   "text": "LOCK: Under 42.5 at DraftKings (Commanders @ Titans), wind 15 mph."
+  },
+  {
+   "t": "2026-12-05T21:45Z",
+   "kind": "lock",
+   "game": "2026_13_HOU_PIT",
+   "url": null,
+   "text": "LOCK: Under 37.5 at FanDuel (Texans @ Steelers), wind 16 mph."
+  },
   {
    "t": "2026-12-04T21:50Z",
    "kind": "move",
@@ -351,25 +373,6 @@
    "kind": "move",
    "game": "2026_12_PHI_DAL",
    "text": "Cowboys moved -8.67 to -17.5 against the Eagles."
-  },
-  {
-   "t": "2026-11-26T22:51Z",
-   "kind": "move",
-   "game": "2026_12_PHI_DAL",
-   "text": "Eagles @ Cowboys total moved 48.17 to 49.17."
-  },
-  {
-   "t": "2026-11-26T22:51Z",
-   "kind": "move",
-   "game": "2026_12_DEN_PIT",
-   "text": "Steelers moved +3.67 to +4.67 against the Broncos."
-  },
-  {
-   "t": "2026-11-26T22:51Z",
-   "kind": "lock",
-   "game": "2026_12_DEN_PIT",
-   "url": null,
-   "text": "LOCK: Under 37 at Bovada (Broncos @ Steelers), wind 17 mph."
   }
  ]
 }
