@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 121,
-  "pending": 18,
+  "pending": 20,
   "overall": {
    "wins": 63,
    "losses": 57,
@@ -8455,7 +8455,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -12.0
+   "close": -10.0
   },
   "2026_14_CHI_MIA:spread": {
    "game": "2026_14_CHI_MIA",
@@ -8510,7 +8510,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 15.5
+   "close": 16.0
   },
   "2026_14_LAC_LV:total": {
    "game": "2026_14_LAC_LV",
@@ -8566,7 +8566,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.0
+   "close": 41.5
   },
   "2026_14_NYG_SEA:spread": {
    "game": "2026_14_NYG_SEA",
@@ -8676,6 +8676,114 @@
     "news_injury": true
    },
    "close": 51.5
+  },
+  "2026_14_ATL_CLE:spread": {
+   "game": "2026_14_ATL_CLE",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Browns",
+   "away": "Falcons",
+   "bet": "spread",
+   "side": "Falcons",
+   "line": 3.5,
+   "book": "draftkings",
+   "edge": 3.4,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-06T22:26Z",
+   "projection": {
+    "home": 20.7,
+    "away": 20.6,
+    "total": 41.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 2.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Browns offense",
+      "points": 3.3
+     },
+     {
+      "label": "Falcons offense",
+      "points": -2.0
+     },
+     {
+      "label": "Falcons defense",
+      "points": -1.0
+     },
+     {
+      "label": "Browns defense",
+      "points": -0.4
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Falcons. Read them below before betting.",
+     "Recent headlines mention an injury or absence for the Browns."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": -3.5
+  },
+  "2026_14_ATL_CLE:total": {
+   "game": "2026_14_ATL_CLE",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Browns",
+   "away": "Falcons",
+   "bet": "total",
+   "side": "Over",
+   "line": 37.5,
+   "book": "draftkings",
+   "edge": 3.8,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-06T22:26Z",
+   "projection": {
+    "home": 20.7,
+    "away": 20.6,
+    "total": 41.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 3.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Browns offense",
+      "points": -3.3
+     },
+     {
+      "label": "Falcons offense",
+      "points": -2.0
+     },
+     {
+      "label": "Falcons defense",
+      "points": 1.0
+     },
+     {
+      "label": "Browns defense",
+      "points": -0.4
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Falcons. Read them below before betting.",
+     "Recent headlines mention an injury or absence for the Browns."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 37.5
   }
  }
 }
