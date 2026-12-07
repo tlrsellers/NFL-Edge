@@ -1,34 +1,34 @@
 {
  "summary": {
-  "graded": 121,
-  "pending": 20,
+  "graded": 128,
+  "pending": 15,
   "overall": {
-   "wins": 63,
-   "losses": 57,
+   "wins": 68,
+   "losses": 59,
    "pushes": 1,
-   "win_pct": 0.525,
-   "units": 0.27,
-   "avg_clv": 0.24,
-   "beat_close": 0.496
+   "win_pct": 0.535,
+   "units": 2.82,
+   "avg_clv": 0.23,
+   "beat_close": 0.492
   },
   "by_tier": {
    "spread:model": {
-    "wins": 23,
-    "losses": 28,
+    "wins": 25,
+    "losses": 30,
     "pushes": 0,
-    "win_pct": 0.451,
-    "units": -7.09,
-    "avg_clv": 0.23,
-    "beat_close": 0.431
+    "win_pct": 0.455,
+    "units": -7.27,
+    "avg_clv": 0.27,
+    "beat_close": 0.436
    },
    "spread:all": {
-    "wins": 23,
-    "losses": 28,
+    "wins": 25,
+    "losses": 30,
     "pushes": 0,
-    "win_pct": 0.451,
-    "units": -7.09,
-    "avg_clv": 0.23,
-    "beat_close": 0.431
+    "win_pct": 0.455,
+    "units": -7.27,
+    "avg_clv": 0.27,
+    "beat_close": 0.436
    },
    "total:lean": {
     "wins": 12,
@@ -40,22 +40,22 @@
     "beat_close": 0.474
    },
    "total:all": {
-    "wins": 40,
+    "wins": 43,
     "losses": 29,
     "pushes": 1,
-    "win_pct": 0.58,
-    "units": 7.36,
-    "avg_clv": 0.24,
-    "beat_close": 0.543
+    "win_pct": 0.597,
+    "units": 10.09,
+    "avg_clv": 0.19,
+    "beat_close": 0.534
    },
    "total:model": {
-    "wins": 22,
+    "wins": 25,
     "losses": 19,
     "pushes": 1,
-    "win_pct": 0.537,
-    "units": 1.0,
-    "avg_clv": -0.1,
-    "beat_close": 0.548
+    "win_pct": 0.568,
+    "units": 3.73,
+    "avg_clv": -0.16,
+    "beat_close": 0.533
    },
    "total:lock": {
     "wins": 6,
@@ -96,13 +96,13 @@
     "beat_close": 0.476
    },
    "13": {
-    "wins": 4,
-    "losses": 3,
+    "wins": 9,
+    "losses": 5,
     "pushes": 0,
-    "win_pct": 0.571,
-    "units": 0.64,
-    "avg_clv": 0.6,
-    "beat_close": 0.857
+    "win_pct": 0.643,
+    "units": 3.18,
+    "avg_clv": 0.3,
+    "beat_close": 0.643
    },
    "6": {
     "wins": 6,
@@ -7432,7 +7432,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 38.0
+   "close": 38.0,
+   "final": {
+    "home": 39,
+    "away": 38
+   },
+   "margin": 39.5,
+   "result": "win",
+   "clv": 0.5
   },
   "2026_13_CAR_MIN:spread": {
    "game": "2026_13_CAR_MIN",
@@ -7487,7 +7494,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -7.0
+   "close": -7.0,
+   "final": {
+    "home": 30,
+    "away": 17
+   },
+   "margin": -7.5,
+   "result": "loss",
+   "clv": -1.5
   },
   "2026_13_BUF_NE:spread": {
    "game": "2026_13_BUF_NE",
@@ -7542,7 +7556,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 8.83
+   "close": 8.83,
+   "final": {
+    "home": 26,
+    "away": 24
+   },
+   "margin": 15.5,
+   "result": "win",
+   "clv": 4.7
   },
   "2026_13_BUF_NE:total": {
    "game": "2026_13_BUF_NE",
@@ -7596,7 +7617,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 44.0
+   "close": 44.0,
+   "final": {
+    "home": 26,
+    "away": 24
+   },
+   "margin": 5.5,
+   "result": "win",
+   "clv": -0.5
   },
   "2026_13_MIA_DEN:spread": {
    "game": "2026_13_MIA_DEN",
@@ -7652,7 +7680,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -16.67
+   "close": -16.67,
+   "final": {
+    "home": 41,
+    "away": 10
+   },
+   "margin": -15.5,
+   "result": "loss",
+   "clv": -1.2
   },
   "2026_13_MIA_DEN:total": {
    "game": "2026_13_MIA_DEN",
@@ -7707,7 +7742,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 36.5
+   "close": 36.5,
+   "final": {
+    "home": 41,
+    "away": 10
+   },
+   "margin": 11.5,
+   "result": "win",
+   "clv": -3.0
   },
   "2026_13_HOU_PIT:total": {
    "game": "2026_13_HOU_PIT",
@@ -8006,7 +8048,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 3.5
+   "close": 3.5,
+   "final": {
+    "home": 39,
+    "away": 38
+   },
+   "margin": 5.5,
+   "result": "win",
+   "clv": 1.0
   },
   "2026_13_DAL_SEA:spread": {
    "game": "2026_13_DAL_SEA",
@@ -8240,7 +8289,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 6.25
+   "close": 5.5
   },
   "2026_14_TB_BAL:spread": {
    "game": "2026_14_TB_BAL",
@@ -8293,7 +8342,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -1.5
+   "close": -2.0
   },
   "2026_14_NO_CAR:spread": {
    "game": "2026_14_NO_CAR",
@@ -8401,7 +8450,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 45.0
+   "close": 45.5
   },
   "2026_14_TEN_DET:spread": {
    "game": "2026_14_TEN_DET",
@@ -8455,7 +8504,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -10.0
+   "close": -9.5
   },
   "2026_14_CHI_MIA:spread": {
    "game": "2026_14_CHI_MIA",
@@ -8510,7 +8559,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 16.0
+   "close": 15.5
   },
   "2026_14_LAC_LV:total": {
    "game": "2026_14_LAC_LV",
@@ -8566,7 +8615,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 41.5
+   "close": 43.0
   },
   "2026_14_NYG_SEA:spread": {
    "game": "2026_14_NYG_SEA",
@@ -8620,7 +8669,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -7.0
+   "close": -7.25
   },
   "2026_13_DAL_SEA:total": {
    "game": "2026_13_DAL_SEA",
@@ -8783,7 +8832,115 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 37.5
+   "close": 37.0
+  },
+  "2026_14_DEN_NYJ:total": {
+   "game": "2026_14_DEN_NYJ",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Jets",
+   "away": "Broncos",
+   "bet": "total",
+   "side": "Over",
+   "line": 40.5,
+   "book": "fanduel",
+   "edge": 3.8,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-07T00:39Z",
+   "projection": {
+    "home": 20.5,
+    "away": 23.8,
+    "total": 44.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 1.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jets offense",
+      "points": -1.3
+     },
+     {
+      "label": "Broncos defense",
+      "points": -1.2
+     },
+     {
+      "label": "Jets defense",
+      "points": 1.1
+     },
+     {
+      "label": "Broncos offense",
+      "points": -0.4
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Broncos.",
+     "Recent headlines mention an injury or absence for the Jets."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 41.0
+  },
+  "2026_14_BUF_GB:total": {
+   "game": "2026_14_BUF_GB",
+   "week": 14,
+   "start": "2026-12-14T01:20Z",
+   "home": "Packers",
+   "away": "Bills",
+   "bet": "total",
+   "side": "Under",
+   "line": 50.5,
+   "book": "fanduel",
+   "edge": 4.6,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.507,
+   "called": "2026-12-07T00:39Z",
+   "projection": {
+    "home": 20.6,
+    "away": 25.2,
+    "total": 45.9
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 3.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Bills offense",
+      "points": -3.5
+     },
+     {
+      "label": "Bills defense",
+      "points": 2.0
+     },
+     {
+      "label": "Packers defense",
+      "points": 1.3
+     },
+     {
+      "label": "Packers offense",
+      "points": 0.3
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Bills.",
+     "Recent headlines mention an injury or absence for the Packers."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 50.0
   }
  }
 }
