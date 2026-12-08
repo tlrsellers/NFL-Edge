@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "through_week": 13,
- "updated": "2026-12-08T00:18+00:00",
+ "updated": "2026-12-08T22:13+00:00",
  "teams": [
   {
    "team": "49ers",
@@ -18,9 +18,9 @@
     "qb": 10.0,
     "def": 5.7,
     "passD": 5.8,
-    "rushD": 4.3,
+    "rushD": 4.4,
     "st": 3.2,
-    "pace": 3.3,
+    "pace": 3.4,
     "ovr": 8.6
    },
    "qb": {
@@ -31,11 +31,11 @@
     "changed": false
    },
    "adjusted": {
-    "epa_per_play": 0.16,
-    "epa_allowed": -0.019,
+    "epa_per_play": 0.159,
+    "epa_allowed": -0.021,
     "success_rate": 0.072,
-    "success_allowed": 0.004,
-    "points_per_game": 28.2,
+    "success_allowed": 0.003,
+    "points_per_game": 28.3,
     "points_allowed": 21.8,
     "plays_per_game": 50.2
    }
@@ -50,14 +50,14 @@
    "games": 12,
    "grades": {
     "off": 7.0,
-    "pass": 7.5,
+    "pass": 7.4,
     "rush": 6.7,
     "qb": 7.0,
-    "def": 8.4,
-    "passD": 8.1,
+    "def": 8.3,
+    "passD": 8.0,
     "rushD": 8.7,
-    "st": 5.2,
-    "pace": 3.6,
+    "st": 5.3,
+    "pace": 3.7,
     "ovr": 8.1
    },
    "qb": {
@@ -105,12 +105,12 @@
     "changed": false
    },
    "adjusted": {
-    "epa_per_play": 0.081,
-    "epa_allowed": -0.045,
+    "epa_per_play": 0.082,
+    "epa_allowed": -0.047,
     "success_rate": 0.039,
     "success_allowed": -0.025,
     "points_per_game": 24.0,
-    "points_allowed": 18.6,
+    "points_allowed": 18.5,
     "plays_per_game": 52.3
    }
   },
@@ -124,14 +124,14 @@
    "games": 12,
    "grades": {
     "off": 7.3,
-    "pass": 6.7,
+    "pass": 6.6,
     "rush": 7.7,
     "qb": 6.7,
-    "def": 6.8,
+    "def": 6.7,
     "passD": 7.1,
     "rushD": 4.6,
     "st": 7.1,
-    "pace": 8.1,
+    "pace": 8.2,
     "ovr": 7.7
    },
    "qb": {
@@ -143,7 +143,7 @@
    },
    "adjusted": {
     "epa_per_play": 0.06,
-    "epa_allowed": -0.052,
+    "epa_allowed": -0.053,
     "success_rate": 0.025,
     "success_allowed": -0.012,
     "points_per_game": 27.3,
@@ -168,7 +168,7 @@
     "passD": 6.9,
     "rushD": 7.2,
     "st": 2.9,
-    "pace": 6.7,
+    "pace": 6.8,
     "ovr": 7.5
    },
    "qb": {
@@ -189,6 +189,43 @@
    }
   },
   {
+   "team": "Seahawks",
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "conference": "NFC West",
+   "color": "#002244",
+   "record": "7-5",
+   "games": 12,
+   "grades": {
+    "off": 5.2,
+    "pass": 7.0,
+    "rush": 3.4,
+    "qb": 4.7,
+    "def": 8.7,
+    "passD": 8.4,
+    "rushD": 8.7,
+    "st": 7.1,
+    "pace": 4.2,
+    "ovr": 7.4
+   },
+   "qb": {
+    "name": "S.Darnold",
+    "epa_per_dropback": 0.005,
+    "dropbacks": 261,
+    "season_leader": "S.Darnold",
+    "changed": false
+   },
+   "adjusted": {
+    "epa_per_play": 0.01,
+    "epa_allowed": -0.094,
+    "success_rate": 0.004,
+    "success_allowed": -0.052,
+    "points_per_game": 22.4,
+    "points_allowed": 18.4,
+    "plays_per_game": 51.5
+   }
+  },
+  {
    "team": "Bears",
    "abbr": "CHI",
    "name": "Chicago Bears",
@@ -199,13 +236,13 @@
    "grades": {
     "off": 5.8,
     "pass": 6.5,
-    "rush": 5.3,
+    "rush": 5.2,
     "qb": 6.4,
     "def": 7.0,
     "passD": 8.0,
-    "rushD": 3.4,
-    "st": 9.6,
-    "pace": 7.5,
+    "rushD": 3.5,
+    "st": 9.7,
+    "pace": 7.6,
     "ovr": 7.2
    },
    "qb": {
@@ -217,7 +254,7 @@
    },
    "adjusted": {
     "epa_per_play": 0.03,
-    "epa_allowed": -0.054,
+    "epa_allowed": -0.055,
     "success_rate": 0.014,
     "success_allowed": -0.02,
     "points_per_game": 26.2,
@@ -240,9 +277,9 @@
     "qb": 6.7,
     "def": 4.9,
     "passD": 4.8,
-    "rushD": 5.5,
+    "rushD": 5.6,
     "st": 6.9,
-    "pace": 6.5,
+    "pace": 6.7,
     "ovr": 7.1
    },
    "qb": {
@@ -263,43 +300,6 @@
    }
   },
   {
-   "team": "Seahawks",
-   "abbr": "SEA",
-   "name": "Seattle Seahawks",
-   "conference": "NFC West",
-   "color": "#002244",
-   "record": "6-5",
-   "games": 11,
-   "grades": {
-    "off": 4.6,
-    "pass": 6.5,
-    "rush": 2.8,
-    "qb": 4.3,
-    "def": 8.7,
-    "passD": 8.4,
-    "rushD": 9.0,
-    "st": 7.1,
-    "pace": 5.4,
-    "ovr": 7.0
-   },
-   "qb": {
-    "name": "S.Darnold",
-    "epa_per_dropback": -0.017,
-    "dropbacks": 252,
-    "season_leader": "S.Darnold",
-    "changed": false
-   },
-   "adjusted": {
-    "epa_per_play": -0.007,
-    "epa_allowed": -0.09,
-    "success_rate": -0.001,
-    "success_allowed": -0.051,
-    "points_per_game": 21.9,
-    "points_allowed": 19.1,
-    "plays_per_game": 53.5
-   }
-  },
-  {
    "team": "Bengals",
    "abbr": "CIN",
    "name": "Cincinnati Bengals",
@@ -316,7 +316,7 @@
     "passD": 4.5,
     "rushD": 5.7,
     "st": 5.4,
-    "pace": 4.9,
+    "pace": 5.0,
     "ovr": 6.8
    },
    "qb": {
@@ -351,9 +351,9 @@
     "qb": 4.0,
     "def": 6.9,
     "passD": 6.1,
-    "rushD": 7.0,
+    "rushD": 7.1,
     "st": 5.9,
-    "pace": 4.2,
+    "pace": 4.3,
     "ovr": 6.1
    },
    "qb": {
@@ -365,11 +365,11 @@
    },
    "adjusted": {
     "epa_per_play": -0.004,
-    "epa_allowed": -0.031,
+    "epa_allowed": -0.032,
     "success_rate": -0.02,
-    "success_allowed": -0.032,
-    "points_per_game": 23.8,
-    "points_allowed": 21.4,
+    "success_allowed": -0.033,
+    "points_per_game": 23.9,
+    "points_allowed": 21.3,
     "plays_per_game": 51.7
    }
   },
@@ -386,11 +386,11 @@
     "pass": 4.2,
     "rush": 4.4,
     "qb": 4.7,
-    "def": 7.1,
-    "passD": 7.5,
+    "def": 7.0,
+    "passD": 7.4,
     "rushD": 5.7,
     "st": 9.2,
-    "pace": 3.1,
+    "pace": 3.2,
     "ovr": 5.8
    },
    "qb": {
@@ -405,7 +405,7 @@
     "epa_allowed": -0.06,
     "success_rate": -0.016,
     "success_allowed": -0.021,
-    "points_per_game": 21.1,
+    "points_per_game": 21.0,
     "points_allowed": 17.9,
     "plays_per_game": 49.9
    }
@@ -420,15 +420,15 @@
    "games": 12,
    "grades": {
     "off": 5.6,
-    "pass": 6.3,
-    "rush": 2.3,
+    "pass": 6.2,
+    "rush": 2.2,
     "qb": 6.4,
     "def": 6.0,
     "passD": 5.2,
     "rushD": 5.7,
     "st": 3.0,
-    "pace": 6.8,
-    "ovr": 5.7
+    "pace": 6.9,
+    "ovr": 5.6
    },
    "qb": {
     "name": "C.Stroud",
@@ -438,11 +438,11 @@
     "changed": false
    },
    "adjusted": {
-    "epa_per_play": 0.029,
+    "epa_per_play": 0.028,
     "epa_allowed": -0.008,
-    "success_rate": -0.002,
+    "success_rate": -0.003,
     "success_allowed": -0.026,
-    "points_per_game": 23.5,
+    "points_per_game": 23.4,
     "points_allowed": 22.1,
     "plays_per_game": 55.6
    }
@@ -458,13 +458,13 @@
    "grades": {
     "off": 3.9,
     "pass": 2.1,
-    "rush": 6.3,
+    "rush": 6.2,
     "qb": 2.0,
     "def": 6.9,
-    "passD": 7.3,
+    "passD": 7.2,
     "rushD": 4.9,
     "st": 6.8,
-    "pace": 5.7,
+    "pace": 5.8,
     "ovr": 5.5
    },
    "qb": {
@@ -475,12 +475,12 @@
     "changed": false
    },
    "adjusted": {
-    "epa_per_play": -0.034,
+    "epa_per_play": -0.035,
     "epa_allowed": -0.057,
     "success_rate": -0.019,
     "success_allowed": -0.008,
     "points_per_game": 22.2,
-    "points_allowed": 21.7,
+    "points_allowed": 21.8,
     "plays_per_game": 53.9
    }
   },
@@ -494,14 +494,14 @@
    "games": 12,
    "grades": {
     "off": 6.0,
-    "pass": 6.7,
+    "pass": 6.6,
     "rush": 4.6,
     "qb": 4.7,
     "def": 4.4,
-    "passD": 4.3,
-    "rushD": 5.5,
+    "passD": 4.4,
+    "rushD": 5.6,
     "st": 5.6,
-    "pace": 1.4,
+    "pace": 1.5,
     "ovr": 5.4
    },
    "qb": {
@@ -513,49 +513,12 @@
    },
    "adjusted": {
     "epa_per_play": 0.029,
-    "epa_allowed": 0.016,
+    "epa_allowed": 0.014,
     "success_rate": 0.014,
     "success_allowed": -0.002,
-    "points_per_game": 23.7,
+    "points_per_game": 23.8,
     "points_allowed": 22.6,
     "plays_per_game": 47.3
-   }
-  },
-  {
-   "team": "Packers",
-   "abbr": "GB",
-   "name": "Green Bay Packers",
-   "conference": "NFC North",
-   "color": "#203731",
-   "record": "7-5",
-   "games": 12,
-   "grades": {
-    "off": 4.6,
-    "pass": 6.1,
-    "rush": 2.9,
-    "qb": 6.0,
-    "def": 6.0,
-    "passD": 6.8,
-    "rushD": 5.1,
-    "st": 4.3,
-    "pace": 2.3,
-    "ovr": 5.2
-   },
-   "qb": {
-    "name": "J.Love",
-    "epa_per_dropback": 0.12,
-    "dropbacks": 387,
-    "season_leader": "J.Love",
-    "changed": false
-   },
-   "adjusted": {
-    "epa_per_play": 0.006,
-    "epa_allowed": -0.043,
-    "success_rate": -0.011,
-    "success_allowed": -0.001,
-    "points_per_game": 23.1,
-    "points_allowed": 22.2,
-    "plays_per_game": 48.8
    }
   },
   {
@@ -568,14 +531,14 @@
    "games": 12,
    "grades": {
     "off": 3.9,
-    "pass": 4.1,
+    "pass": 4.0,
     "rush": 5.6,
     "qb": 5.6,
-    "def": 6.7,
+    "def": 6.6,
     "passD": 5.9,
     "rushD": 6.4,
     "st": 5.0,
-    "pace": 3.9,
+    "pace": 4.0,
     "ovr": 5.2
    },
    "qb": {
@@ -588,7 +551,7 @@
    "adjusted": {
     "epa_per_play": -0.018,
     "epa_allowed": -0.036,
-    "success_rate": -0.026,
+    "success_rate": -0.027,
     "success_allowed": -0.008,
     "points_per_game": 21.8,
     "points_allowed": 20.0,
@@ -596,40 +559,40 @@
    }
   },
   {
-   "team": "Cowboys",
-   "abbr": "DAL",
-   "name": "Dallas Cowboys",
-   "conference": "NFC East",
-   "color": "#003594",
-   "record": "5-7",
+   "team": "Packers",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "conference": "NFC North",
+   "color": "#203731",
+   "record": "7-5",
    "games": 12,
    "grades": {
-    "off": 7.5,
-    "pass": 7.1,
-    "rush": 7.2,
-    "qb": 7.4,
-    "def": 1.8,
-    "passD": 1.5,
-    "rushD": 1.9,
-    "st": 5.8,
-    "pace": 6.9,
-    "ovr": 5.0
+    "off": 4.6,
+    "pass": 6.0,
+    "rush": 2.8,
+    "qb": 6.0,
+    "def": 5.9,
+    "passD": 6.8,
+    "rushD": 5.2,
+    "st": 4.3,
+    "pace": 2.4,
+    "ovr": 5.1
    },
    "qb": {
-    "name": "D.Prescott",
-    "epa_per_dropback": 0.197,
-    "dropbacks": 413,
-    "season_leader": "D.Prescott",
+    "name": "J.Love",
+    "epa_per_dropback": 0.12,
+    "dropbacks": 387,
+    "season_leader": "J.Love",
     "changed": false
    },
    "adjusted": {
-    "epa_per_play": 0.072,
-    "epa_allowed": 0.091,
-    "success_rate": 0.037,
-    "success_allowed": 0.032,
-    "points_per_game": 27.7,
-    "points_allowed": 27.6,
-    "plays_per_game": 55.8
+    "epa_per_play": 0.005,
+    "epa_allowed": -0.043,
+    "success_rate": -0.012,
+    "success_allowed": -0.001,
+    "points_per_game": 23.1,
+    "points_allowed": 22.2,
+    "plays_per_game": 48.8
    }
   },
   {
@@ -642,14 +605,14 @@
    "games": 12,
    "grades": {
     "off": 5.3,
-    "pass": 4.9,
+    "pass": 4.8,
     "rush": 5.6,
     "qb": 4.8,
     "def": 4.7,
     "passD": 4.7,
     "rushD": 5.1,
     "st": 3.0,
-    "pace": 5.4,
+    "pace": 5.5,
     "ovr": 4.8
    },
    "qb": {
@@ -660,13 +623,50 @@
     "changed": false
    },
    "adjusted": {
-    "epa_per_play": 0.004,
+    "epa_per_play": 0.002,
     "epa_allowed": 0.01,
-    "success_rate": 0.003,
+    "success_rate": 0.002,
     "success_allowed": 0.003,
-    "points_per_game": 21.8,
+    "points_per_game": 21.7,
     "points_allowed": 25.3,
     "plays_per_game": 53.4
+   }
+  },
+  {
+   "team": "Cowboys",
+   "abbr": "DAL",
+   "name": "Dallas Cowboys",
+   "conference": "NFC East",
+   "color": "#003594",
+   "record": "5-8",
+   "games": 13,
+   "grades": {
+    "off": 7.4,
+    "pass": 7.1,
+    "rush": 7.4,
+    "qb": 7.3,
+    "def": 1.3,
+    "passD": 0.9,
+    "rushD": 1.2,
+    "st": 5.5,
+    "pace": 5.3,
+    "ovr": 4.7
+   },
+   "qb": {
+    "name": "D.Prescott",
+    "epa_per_dropback": 0.189,
+    "dropbacks": 425,
+    "season_leader": "D.Prescott",
+    "changed": false
+   },
+   "adjusted": {
+    "epa_per_play": 0.069,
+    "epa_allowed": 0.107,
+    "success_rate": 0.036,
+    "success_allowed": 0.036,
+    "points_per_game": 27.0,
+    "points_allowed": 28.1,
+    "plays_per_game": 53.2
    }
   },
   {
@@ -686,7 +686,7 @@
     "passD": 4.2,
     "rushD": 2.8,
     "st": 4.1,
-    "pace": 5.4,
+    "pace": 5.5,
     "ovr": 4.6
    },
    "qb": {
@@ -701,7 +701,7 @@
     "epa_allowed": 0.049,
     "success_rate": 0.0,
     "success_allowed": 0.016,
-    "points_per_game": 25.3,
+    "points_per_game": 25.2,
     "points_allowed": 25.7,
     "plays_per_game": 53.4
    }
@@ -715,7 +715,7 @@
    "record": "7-4-1",
    "games": 12,
    "grades": {
-    "off": 4.1,
+    "off": 4.0,
     "pass": 4.8,
     "rush": 4.1,
     "qb": 5.3,
@@ -723,7 +723,7 @@
     "passD": 4.7,
     "rushD": 5.3,
     "st": 7.5,
-    "pace": 8.2,
+    "pace": 8.3,
     "ovr": 4.4
    },
    "qb": {
@@ -734,12 +734,12 @@
     "changed": false
    },
    "adjusted": {
-    "epa_per_play": 0.003,
+    "epa_per_play": 0.001,
     "epa_allowed": 0.01,
     "success_rate": -0.016,
     "success_allowed": -0.001,
-    "points_per_game": 22.7,
-    "points_allowed": 23.0,
+    "points_per_game": 22.6,
+    "points_allowed": 23.1,
     "plays_per_game": 57.8
    }
   },
@@ -756,12 +756,12 @@
     "pass": 4.7,
     "rush": 5.4,
     "qb": 4.9,
-    "def": 3.3,
+    "def": 3.4,
     "passD": 3.6,
     "rushD": 2.9,
     "st": 6.2,
-    "pace": 5.2,
-    "ovr": 4.0
+    "pace": 5.3,
+    "ovr": 4.1
    },
    "qb": {
     "name": "G.Smith",
@@ -772,7 +772,7 @@
    },
    "adjusted": {
     "epa_per_play": -0.016,
-    "epa_allowed": 0.024,
+    "epa_allowed": 0.023,
     "success_rate": 0.013,
     "success_allowed": 0.025,
     "points_per_game": 21.1,
@@ -791,13 +791,13 @@
    "grades": {
     "off": 2.8,
     "pass": 3.7,
-    "rush": 2.7,
+    "rush": 2.6,
     "qb": 5.1,
     "def": 5.6,
-    "passD": 5.7,
+    "passD": 5.6,
     "rushD": 5.9,
     "st": 4.3,
-    "pace": 5.3,
+    "pace": 5.4,
     "ovr": 3.8
    },
    "qb": {
@@ -812,7 +812,7 @@
     "epa_allowed": -0.013,
     "success_rate": -0.025,
     "success_allowed": -0.01,
-    "points_per_game": 20.2,
+    "points_per_game": 20.1,
     "points_allowed": 21.3,
     "plays_per_game": 53.3
    }
@@ -827,14 +827,14 @@
    "games": 12,
    "grades": {
     "off": 3.7,
-    "pass": 4.4,
-    "rush": 3.7,
+    "pass": 4.3,
+    "rush": 3.6,
     "qb": 4.8,
     "def": 4.2,
     "passD": 4.8,
-    "rushD": 5.9,
+    "rushD": 6.0,
     "st": 5.3,
-    "pace": 7.2,
+    "pace": 7.4,
     "ovr": 3.8
    },
    "qb": {
@@ -845,12 +845,12 @@
     "changed": true
    },
    "adjusted": {
-    "epa_per_play": -0.036,
+    "epa_per_play": -0.037,
     "epa_allowed": 0.01,
-    "success_rate": -0.017,
+    "success_rate": -0.018,
     "success_allowed": 0.014,
     "points_per_game": 21.8,
-    "points_allowed": 23.5,
+    "points_allowed": 23.6,
     "plays_per_game": 56.3
    }
   },
@@ -863,7 +863,7 @@
    "record": "4-8",
    "games": 12,
    "grades": {
-    "off": 2.8,
+    "off": 2.7,
     "pass": 2.4,
     "rush": 2.4,
     "qb": 2.5,
@@ -871,7 +871,7 @@
     "passD": 3.7,
     "rushD": 6.1,
     "st": 6.1,
-    "pace": 5.5,
+    "pace": 5.6,
     "ovr": 3.3
    },
    "qb": {
@@ -882,12 +882,12 @@
     "changed": true
    },
    "adjusted": {
-    "epa_per_play": -0.059,
+    "epa_per_play": -0.061,
     "epa_allowed": 0.03,
     "success_rate": -0.045,
     "success_allowed": -0.004,
     "points_per_game": 20.6,
-    "points_allowed": 24.6,
+    "points_allowed": 24.7,
     "plays_per_game": 53.7
    }
   },
@@ -942,10 +942,10 @@
     "rush": 1.3,
     "qb": 4.3,
     "def": 4.0,
-    "passD": 4.0,
+    "passD": 4.1,
     "rushD": 4.0,
     "st": 3.7,
-    "pace": 8.7,
+    "pace": 8.9,
     "ovr": 3.3
    },
    "qb": {
@@ -976,14 +976,14 @@
    "grades": {
     "off": 3.3,
     "pass": 3.3,
-    "rush": 4.6,
+    "rush": 4.5,
     "qb": 4.1,
-    "def": 3.5,
-    "passD": 3.1,
-    "rushD": 4.5,
+    "def": 3.6,
+    "passD": 3.2,
+    "rushD": 4.6,
     "st": 3.2,
-    "pace": 5.3,
-    "ovr": 2.8
+    "pace": 5.4,
+    "ovr": 2.9
    },
    "qb": {
     "name": "K.Slovis",
@@ -993,11 +993,11 @@
     "changed": true
    },
    "adjusted": {
-    "epa_per_play": -0.058,
-    "epa_allowed": 0.056,
+    "epa_per_play": -0.059,
+    "epa_allowed": 0.054,
     "success_rate": -0.009,
-    "success_allowed": 0.007,
-    "points_per_game": 20.9,
+    "success_allowed": 0.006,
+    "points_per_game": 21.0,
     "points_allowed": 27.4,
     "plays_per_game": 53.3
    }
@@ -1011,15 +1011,15 @@
    "record": "3-9",
    "games": 12,
    "grades": {
-    "off": 2.7,
+    "off": 2.6,
     "pass": 1.7,
     "rush": 5.5,
     "qb": 3.9,
-    "def": 3.6,
+    "def": 3.7,
     "passD": 4.6,
     "rushD": 0.0,
-    "st": 4.2,
-    "pace": 6.3,
+    "st": 4.3,
+    "pace": 6.4,
     "ovr": 2.6
    },
    "qb": {
@@ -1030,9 +1030,9 @@
     "changed": true
    },
    "adjusted": {
-    "epa_per_play": -0.091,
+    "epa_per_play": -0.093,
     "epa_allowed": 0.05,
-    "success_rate": -0.02,
+    "success_rate": -0.021,
     "success_allowed": 0.001,
     "points_per_game": 21.3,
     "points_allowed": 26.3,
@@ -1051,13 +1051,13 @@
     "off": 4.4,
     "pass": 5.4,
     "rush": 3.0,
-    "qb": 3.8,
-    "def": 0.7,
-    "passD": 0.5,
-    "rushD": 2.1,
+    "qb": 3.7,
+    "def": 0.8,
+    "passD": 0.7,
+    "rushD": 2.2,
     "st": 6.6,
-    "pace": 3.4,
-    "ovr": 2.5
+    "pace": 3.5,
+    "ovr": 2.6
    },
    "qb": {
     "name": "F.Mendoza",
@@ -1068,11 +1068,11 @@
    },
    "adjusted": {
     "epa_per_play": -0.013,
-    "epa_allowed": 0.098,
+    "epa_allowed": 0.097,
     "success_rate": -0.002,
     "success_allowed": 0.058,
-    "points_per_game": 24.5,
-    "points_allowed": 26.8,
+    "points_per_game": 24.6,
+    "points_allowed": 26.7,
     "plays_per_game": 50.4
    }
   },
@@ -1085,13 +1085,13 @@
    "record": "2-10",
    "games": 12,
    "grades": {
-    "off": 4.5,
+    "off": 4.4,
     "pass": 4.2,
-    "rush": 6.2,
+    "rush": 6.1,
     "qb": 4.3,
-    "def": 1.2,
-    "passD": 0.9,
-    "rushD": 2.8,
+    "def": 1.3,
+    "passD": 1.0,
+    "rushD": 2.9,
     "st": 3.3,
     "pace": 2.7,
     "ovr": 2.4
@@ -1104,12 +1104,12 @@
     "changed": false
    },
    "adjusted": {
-    "epa_per_play": -0.028,
+    "epa_per_play": -0.029,
     "epa_allowed": 0.091,
-    "success_rate": 0.001,
+    "success_rate": 0.0,
     "success_allowed": 0.045,
     "points_per_game": 21.0,
-    "points_allowed": 26.8,
+    "points_allowed": 26.9,
     "plays_per_game": 49.2
    }
   },
@@ -1122,15 +1122,15 @@
    "record": "1-11",
    "games": 12,
    "grades": {
-    "off": 1.7,
+    "off": 1.8,
     "pass": 1.8,
-    "rush": 3.0,
-    "qb": 0.9,
-    "def": 3.0,
+    "rush": 2.9,
+    "qb": 0.8,
+    "def": 3.1,
     "passD": 3.2,
-    "rushD": 2.8,
+    "rushD": 2.9,
     "st": 3.4,
-    "pace": 3.9,
+    "pace": 4.0,
     "ovr": 1.6
    },
    "qb": {
@@ -1142,10 +1142,10 @@
    },
    "adjusted": {
     "epa_per_play": -0.11,
-    "epa_allowed": 0.051,
+    "epa_allowed": 0.049,
     "success_rate": -0.038,
     "success_allowed": 0.018,
-    "points_per_game": 18.5,
+    "points_per_game": 18.6,
     "points_allowed": 25.4,
     "plays_per_game": 51.2
    }
@@ -1163,12 +1163,12 @@
     "pass": 2.1,
     "rush": 1.9,
     "qb": 0.7,
-    "def": 2.7,
+    "def": 2.8,
     "passD": 2.3,
     "rushD": 4.3,
     "st": 0.0,
     "pace": 0.9,
-    "ovr": 0.9
+    "ovr": 1.0
    },
    "qb": {
     "name": "K.McCord",
@@ -1179,157 +1179,157 @@
    },
    "adjusted": {
     "epa_per_play": -0.084,
-    "epa_allowed": 0.052,
+    "epa_allowed": 0.051,
     "success_rate": -0.059,
-    "success_allowed": 0.035,
+    "success_allowed": 0.034,
     "points_per_game": 18.0,
-    "points_allowed": 24.4,
+    "points_allowed": 24.3,
     "plays_per_game": 46.5
    }
   }
  ],
  "model": {
   "points": {
-   "mean": 23.002,
-   "hfa": 0.354,
+   "mean": 22.991,
+   "hfa": 0.412,
    "off": {
-    "49ers": 5.2305,
-    "Bears": 3.2188,
-    "Bengals": 2.9873,
-    "Bills": 4.3131,
-    "Broncos": 0.8217,
-    "Browns": -2.8478,
-    "Buccaneers": -0.7984,
-    "Cardinals": -2.0705,
-    "Chargers": -4.4605,
-    "Chiefs": 0.955,
-    "Colts": -1.6888,
-    "Commanders": -1.1749,
-    "Cowboys": 4.7405,
-    "Dolphins": -5.0426,
-    "Eagles": -2.3542,
-    "Falcons": -2.1064,
-    "Giants": -0.3033,
-    "Jaguars": 2.7671,
-    "Jets": -1.866,
-    "Lions": 3.6224,
-    "Packers": 0.142,
-    "Panthers": 2.2572,
-    "Patriots": 0.7356,
-    "Raiders": 1.5078,
-    "Rams": -0.0056,
-    "Ravens": -1.2394,
-    "Saints": -1.6325,
-    "Seahawks": -1.0783,
-    "Steelers": -1.183,
-    "Texans": 0.4879,
-    "Titans": -1.9833,
-    "Vikings": -1.9512
+    "49ers": 5.2885,
+    "Bears": 3.2511,
+    "Bengals": 2.982,
+    "Bills": 4.3268,
+    "Broncos": 0.8805,
+    "Browns": -2.8525,
+    "Buccaneers": -0.8267,
+    "Cardinals": -2.0088,
+    "Chargers": -4.4093,
+    "Chiefs": 1.0185,
+    "Colts": -1.7256,
+    "Commanders": -1.1704,
+    "Cowboys": 4.047,
+    "Dolphins": -5.0214,
+    "Eagles": -2.4106,
+    "Falcons": -2.1087,
+    "Giants": -0.3443,
+    "Jaguars": 2.7614,
+    "Jets": -1.8465,
+    "Lions": 3.6257,
+    "Packers": 0.1282,
+    "Panthers": 2.2567,
+    "Patriots": 0.791,
+    "Raiders": 1.5726,
+    "Rams": -0.0003,
+    "Ravens": -1.2651,
+    "Saints": -1.6362,
+    "Seahawks": -0.585,
+    "Steelers": -1.1921,
+    "Texans": 0.4507,
+    "Titans": -2.0215,
+    "Vikings": -1.9556
    },
    "def": {
-    "49ers": -1.1985,
-    "Bears": -1.7806,
-    "Bengals": -0.5245,
-    "Bills": -1.4168,
-    "Broncos": -1.603,
-    "Browns": -1.6747,
-    "Buccaneers": -1.2773,
-    "Cardinals": 4.4059,
-    "Chargers": 2.4008,
-    "Chiefs": -4.4376,
-    "Colts": 3.265,
-    "Commanders": 0.5448,
-    "Cowboys": 4.6355,
-    "Dolphins": 1.3593,
-    "Eagles": 1.5835,
-    "Falcons": 1.0402,
-    "Giants": 0.0303,
-    "Jaguars": -3.2546,
-    "Jets": 1.0084,
-    "Lions": 0.0074,
-    "Packers": -0.7775,
-    "Panthers": 2.6773,
-    "Patriots": -0.3684,
-    "Raiders": 3.7859,
-    "Rams": -3.2892,
-    "Ravens": 2.2661,
-    "Saints": 1.6237,
-    "Seahawks": -3.8582,
-    "Steelers": -2.9673,
-    "Texans": -0.949,
-    "Titans": 3.8168,
-    "Vikings": -5.0736
+    "49ers": -1.2104,
+    "Bears": -1.7922,
+    "Bengals": -0.5126,
+    "Bills": -1.4245,
+    "Broncos": -1.6439,
+    "Browns": -1.663,
+    "Buccaneers": -1.2276,
+    "Cardinals": 4.387,
+    "Chargers": 2.3668,
+    "Chiefs": -4.4816,
+    "Colts": 3.3202,
+    "Commanders": 0.5684,
+    "Cowboys": 5.1063,
+    "Dolphins": 1.3431,
+    "Eagles": 1.6703,
+    "Falcons": 1.047,
+    "Giants": 0.085,
+    "Jaguars": -3.246,
+    "Jets": 0.9944,
+    "Lions": 0.0095,
+    "Packers": -0.742,
+    "Panthers": 2.6824,
+    "Patriots": -0.4022,
+    "Raiders": 3.7407,
+    "Rams": -3.2967,
+    "Ravens": 2.3126,
+    "Saints": 1.6346,
+    "Seahawks": -4.5893,
+    "Steelers": -2.9529,
+    "Texans": -0.8922,
+    "Titans": 3.8735,
+    "Vikings": -5.0647
    }
   },
   "epa": {
-   "hfa": 0.0011,
-   "scale": 0.7886,
+   "hfa": 0.0021,
+   "scale": 0.7909,
    "off": {
-    "49ers": 0.1598,
-    "Bears": 0.03,
-    "Bengals": 0.0991,
+    "49ers": 0.1591,
+    "Bears": 0.0298,
+    "Bengals": 0.0987,
     "Bills": 0.0601,
-    "Broncos": -0.0044,
-    "Browns": -0.0678,
-    "Buccaneers": -0.0337,
-    "Cardinals": -0.058,
-    "Chargers": -0.1103,
-    "Chiefs": 0.0815,
-    "Colts": -0.0913,
-    "Commanders": -0.0359,
-    "Cowboys": 0.0724,
-    "Dolphins": -0.084,
-    "Eagles": -0.0587,
-    "Falcons": -0.0767,
-    "Giants": 0.0026,
-    "Jaguars": 0.0737,
-    "Jets": -0.0158,
-    "Lions": 0.0749,
-    "Packers": 0.0057,
-    "Panthers": 0.0173,
-    "Patriots": 0.0293,
-    "Raiders": -0.0134,
-    "Rams": 0.0511,
-    "Ravens": 0.0035,
-    "Saints": -0.0436,
-    "Seahawks": -0.0074,
-    "Steelers": -0.0176,
-    "Texans": 0.0289,
-    "Titans": -0.0277,
-    "Vikings": -0.0436
+    "Broncos": -0.0041,
+    "Browns": -0.0681,
+    "Buccaneers": -0.035,
+    "Cardinals": -0.0586,
+    "Chargers": -0.1101,
+    "Chiefs": 0.0818,
+    "Colts": -0.0926,
+    "Commanders": -0.0368,
+    "Cowboys": 0.0692,
+    "Dolphins": -0.0838,
+    "Eagles": -0.0608,
+    "Falcons": -0.0769,
+    "Giants": 0.0014,
+    "Jaguars": 0.0735,
+    "Jets": -0.0157,
+    "Lions": 0.0748,
+    "Packers": 0.0047,
+    "Panthers": 0.0171,
+    "Patriots": 0.0295,
+    "Raiders": -0.0131,
+    "Rams": 0.0512,
+    "Ravens": 0.0023,
+    "Saints": -0.0439,
+    "Seahawks": 0.0096,
+    "Steelers": -0.018,
+    "Texans": 0.0276,
+    "Titans": -0.029,
+    "Vikings": -0.0438
    },
    "def": {
-    "49ers": -0.019,
-    "Bears": -0.0539,
+    "49ers": -0.0209,
+    "Bears": -0.0549,
     "Bengals": 0.0094,
-    "Bills": -0.0523,
-    "Broncos": -0.0308,
+    "Bills": -0.0526,
+    "Broncos": -0.0322,
     "Browns": -0.0132,
-    "Buccaneers": -0.0571,
-    "Cardinals": 0.0559,
-    "Chargers": 0.0505,
-    "Chiefs": -0.0452,
-    "Colts": 0.0497,
-    "Commanders": 0.0103,
-    "Cowboys": 0.0913,
-    "Dolphins": 0.0517,
-    "Eagles": 0.03,
-    "Falcons": 0.0074,
-    "Giants": 0.0095,
-    "Jaguars": -0.0983,
-    "Jets": 0.0236,
-    "Lions": 0.008,
-    "Packers": -0.0427,
-    "Panthers": 0.0494,
-    "Patriots": 0.0156,
-    "Raiders": 0.0982,
+    "Buccaneers": -0.057,
+    "Cardinals": 0.054,
+    "Chargers": 0.0493,
+    "Chiefs": -0.0466,
+    "Colts": 0.0499,
+    "Commanders": 0.0097,
+    "Cowboys": 0.1074,
+    "Dolphins": 0.0512,
+    "Eagles": 0.0303,
+    "Falcons": 0.0073,
+    "Giants": 0.0099,
+    "Jaguars": -0.0982,
+    "Jets": 0.0232,
+    "Lions": 0.0078,
+    "Packers": -0.0429,
+    "Panthers": 0.0493,
+    "Patriots": 0.0142,
+    "Raiders": 0.0968,
     "Rams": -0.0787,
     "Ravens": 0.0102,
     "Saints": 0.0238,
-    "Seahawks": -0.0905,
-    "Steelers": -0.0363,
-    "Texans": -0.0078,
-    "Titans": 0.0907,
+    "Seahawks": -0.0938,
+    "Steelers": -0.0362,
+    "Texans": -0.0076,
+    "Titans": 0.091,
     "Vikings": -0.0596
    }
   },
@@ -1346,7 +1346,7 @@
    "Bears": 56.67,
    "Browns": 53.33,
    "Jaguars": 50.75,
-   "Cowboys": 55.83,
+   "Cowboys": 53.23,
    "Giants": 57.83,
    "Broncos": 51.67,
    "Chiefs": 52.33,
@@ -1355,7 +1355,7 @@
    "Raiders": 50.42,
    "Dolphins": 46.5,
    "Patriots": 47.33,
-   "Seahawks": 53.55,
+   "Seahawks": 51.5,
    "Lions": 55.25,
    "Saints": 58.67,
    "Jets": 53.25,
@@ -1367,7 +1367,7 @@
    "Eagles": 53.67,
    "Commanders": 56.33
   },
-  "league_plays": 52.87,
+  "league_plays": 52.73,
   "games": {
    "Cardinals": 13,
    "Chargers": 12,
@@ -1381,7 +1381,7 @@
    "Bears": 12,
    "Browns": 12,
    "Jaguars": 12,
-   "Cowboys": 12,
+   "Cowboys": 13,
    "Giants": 12,
    "Broncos": 12,
    "Chiefs": 12,
@@ -1390,7 +1390,7 @@
    "Raiders": 12,
    "Dolphins": 12,
    "Patriots": 12,
-   "Seahawks": 11,
+   "Seahawks": 12,
    "Lions": 12,
    "Saints": 12,
    "Jets": 12,
