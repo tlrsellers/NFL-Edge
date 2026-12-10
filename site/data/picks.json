@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 131,
-  "pending": 16,
+  "pending": 18,
   "overall": {
    "wins": 70,
    "losses": 60,
@@ -8464,7 +8464,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 45.83
+   "close": 45.5
   },
   "2026_14_TEN_DET:spread": {
    "game": "2026_14_TEN_DET",
@@ -8518,7 +8518,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -8.0
+   "close": -9.5
   },
   "2026_14_CHI_MIA:spread": {
    "game": "2026_14_CHI_MIA",
@@ -8573,7 +8573,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 17.0
+   "close": 15.33
   },
   "2026_14_LAC_LV:total": {
    "game": "2026_14_LAC_LV",
@@ -8629,7 +8629,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 44.0
+   "close": 43.5
   },
   "2026_14_NYG_SEA:spread": {
    "game": "2026_14_NYG_SEA",
@@ -8683,7 +8683,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -7.0
+   "close": -7.5
   },
   "2026_13_DAL_SEA:total": {
    "game": "2026_13_DAL_SEA",
@@ -8799,7 +8799,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -4.33
+   "close": -3.17
   },
   "2026_14_ATL_CLE:total": {
    "game": "2026_14_ATL_CLE",
@@ -8809,13 +8809,13 @@
    "away": "Falcons",
    "bet": "total",
    "side": "Under",
-   "line": 36.5,
-   "book": "draftkings",
-   "edge": -3.7,
-   "tier": "lean",
-   "pattern": "wind10",
-   "cover": 0.538,
-   "called": "2026-12-08T03:23Z",
+   "line": 36.0,
+   "book": "bovada",
+   "edge": -4.2,
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-10T04:55Z",
    "projection": {
     "home": 21.1,
     "away": 19.1,
@@ -8824,10 +8824,10 @@
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 13.0,
+    "wind": 15.0,
     "side_is_home": null,
-    "moved_against": -4.0,
-    "note": null,
+    "moved_against": -4.8,
+    "note": "Wind forecast of 15 mph, but kickoff is 85 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
     "factors": [
      {
       "label": "Browns offense",
@@ -8847,17 +8847,17 @@
      }
     ],
     "risks": [
-     "Recent headlines mention a quarterback issue for the Browns. Read them below before betting.",
      "Recent headlines mention a quarterback issue for the Falcons. Read them below before betting.",
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-     "61% chance of rain, which also tends to slow scoring.",
+     "71% chance of rain, which also tends to slow scoring.",
      "The Browns' most recent starter, S.Sanders, isn't the QB who played most of the season (D.Watson). The grades still mostly reflect D.Watson.",
-     "The Falcons' most recent starter, A.Dalton, isn't the QB who played most of the season (M.Penix). The grades still mostly reflect M.Penix."
+     "The Falcons' most recent starter, A.Dalton, isn't the QB who played most of the season (M.Penix). The grades still mostly reflect M.Penix.",
+     "Recent headlines mention an injury or absence for the Browns."
     ],
     "news_qb": true,
     "news_injury": true
    },
-   "close": 36.0
+   "close": 35.67
   },
   "2026_14_DEN_NYJ:total": {
    "game": "2026_14_DEN_NYJ",
@@ -8911,7 +8911,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 42.5
+   "close": 42.67
   },
   "2026_14_BUF_GB:total": {
    "game": "2026_14_BUF_GB",
@@ -9019,7 +9019,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 54.67
+   "close": 54.33
   },
   "2026_14_CHI_MIA:total": {
    "game": "2026_14_CHI_MIA",
@@ -9075,7 +9075,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.17
+   "close": 40.5
   },
   "2026_14_IND_PHI:total": {
    "game": "2026_14_IND_PHI",
@@ -9084,53 +9084,55 @@
    "home": "Eagles",
    "away": "Colts",
    "bet": "total",
-   "side": "Over",
-   "line": 41.0,
-   "book": "bovada",
-   "edge": 3.9,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.506,
-   "called": "2026-12-08T03:23Z",
+   "side": "Under",
+   "line": 42.5,
+   "book": "fanduel",
+   "edge": -2.3,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-10T04:55Z",
    "projection": {
     "home": 23.5,
     "away": 21.4,
-    "total": 44.9
+    "total": 44.8
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 5.0,
+    "wind": 10.0,
     "side_is_home": null,
-    "moved_against": 1.2,
+    "moved_against": -0.5,
     "note": null,
     "factors": [
      {
       "label": "Colts offense",
-      "points": -2.8
+      "points": 2.9
      },
      {
       "label": "Colts defense",
-      "points": 2.7
+      "points": -2.7
      },
      {
       "label": "Eagles offense",
-      "points": -2.4
+      "points": 2.5
      },
      {
       "label": "Eagles defense",
-      "points": 1.4
+      "points": -1.5
      }
     ],
     "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
      "The Eagles' most recent starter, J.Milton, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
      "The Colts' most recent starter, A.Richardson, isn't the QB who played most of the season (D.Jones). The grades still mostly reflect D.Jones.",
-     "Recent headlines mention an injury or absence for the Colts."
+     "Recent headlines mention an injury or absence for the Colts.",
+     "Recent headlines mention an injury or absence for the Eagles."
     ],
     "news_qb": false,
     "news_injury": true
    },
-   "close": 41.5
+   "close": 42.0
   },
   "2026_14_LA_SF:spread": {
    "game": "2026_14_LA_SF",
@@ -9188,7 +9190,120 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -6.17
+   "close": -6.0
+  },
+  "2026_14_HOU_WAS:total": {
+   "game": "2026_14_HOU_WAS",
+   "week": 14,
+   "start": "2026-12-13T18:00Z",
+   "home": "Commanders",
+   "away": "Texans",
+   "bet": "total",
+   "side": "Under",
+   "line": 45.5,
+   "book": "fanduel",
+   "edge": 0.2,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-10T04:55Z",
+   "projection": {
+    "home": 21.2,
+    "away": 24.1,
+    "total": 45.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 10.0,
+    "side_is_home": null,
+    "moved_against": -1.2,
+    "note": null,
+    "factors": [
+     {
+      "label": "Commanders offense",
+      "points": 1.4
+     },
+     {
+      "label": "Texans offense",
+      "points": -0.8
+     },
+     {
+      "label": "Texans defense",
+      "points": 0.6
+     },
+     {
+      "label": "Commanders defense",
+      "points": -0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Commanders. Read them below before betting.",
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "The Commanders' most recent starter, M.Mariota, isn't the QB who played most of the season (J.Daniels). The grades still mostly reflect J.Daniels.",
+     "Recent headlines mention an injury or absence for the Texans."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 44.83
+  },
+  "2026_14_PIT_JAX:total": {
+   "game": "2026_14_PIT_JAX",
+   "week": 14,
+   "start": "2026-12-15T01:15Z",
+   "home": "Jaguars",
+   "away": "Steelers",
+   "bet": "total",
+   "side": "Under",
+   "line": 39.5,
+   "book": "fanduel",
+   "edge": -2.6,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-10T04:55Z",
+   "projection": {
+    "home": 23.9,
+    "away": 18.2,
+    "total": 42.1
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 10.0,
+    "side_is_home": null,
+    "moved_against": -2.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jaguars defense",
+      "points": 3.6
+     },
+     {
+      "label": "Jaguars offense",
+      "points": -2.9
+     },
+     {
+      "label": "Steelers defense",
+      "points": 2.2
+     },
+     {
+      "label": "Steelers offense",
+      "points": 1.0
+     }
+    ],
+    "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "51% chance of rain, which also tends to slow scoring.",
+     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Recent headlines mention an injury or absence for the Steelers.",
+     "Recent headlines mention an injury or absence for the Jaguars."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 38.67
   }
  }
 }
