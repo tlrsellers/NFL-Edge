@@ -1,34 +1,34 @@
 {
  "summary": {
-  "graded": 131,
-  "pending": 18,
+  "graded": 132,
+  "pending": 17,
   "overall": {
-   "wins": 70,
+   "wins": 71,
    "losses": 60,
    "pushes": 1,
-   "win_pct": 0.538,
-   "units": 3.64,
-   "avg_clv": 0.23,
-   "beat_close": 0.489
+   "win_pct": 0.542,
+   "units": 4.55,
+   "avg_clv": 0.24,
+   "beat_close": 0.492
   },
   "by_tier": {
    "spread:model": {
-    "wins": 25,
+    "wins": 26,
     "losses": 31,
     "pushes": 0,
-    "win_pct": 0.446,
-    "units": -8.27,
-    "avg_clv": 0.26,
-    "beat_close": 0.429
+    "win_pct": 0.456,
+    "units": -7.36,
+    "avg_clv": 0.29,
+    "beat_close": 0.439
    },
    "spread:all": {
-    "wins": 25,
+    "wins": 26,
     "losses": 31,
     "pushes": 0,
-    "win_pct": 0.446,
-    "units": -8.27,
-    "avg_clv": 0.26,
-    "beat_close": 0.429
+    "win_pct": 0.456,
+    "units": -7.36,
+    "avg_clv": 0.29,
+    "beat_close": 0.439
    },
    "total:lean": {
     "wins": 13,
@@ -103,6 +103,15 @@
     "units": 4.0,
     "avg_clv": 0.31,
     "beat_close": 0.588
+   },
+   "14": {
+    "wins": 1,
+    "losses": 0,
+    "pushes": 0,
+    "win_pct": 1.0,
+    "units": 0.91,
+    "avg_clv": 2.0,
+    "beat_close": 1.0
    },
    "6": {
     "wins": 6,
@@ -8303,7 +8312,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 4.5
+   "close": 4.5,
+   "final": {
+    "home": 9,
+    "away": 10
+   },
+   "margin": 5.5,
+   "result": "win",
+   "clv": 2.0
   },
   "2026_14_TB_BAL:spread": {
    "game": "2026_14_TB_BAL",
@@ -8629,7 +8645,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.5
+   "close": 43.33
   },
   "2026_14_NYG_SEA:spread": {
    "game": "2026_14_NYG_SEA",
@@ -8683,7 +8699,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -7.5
+   "close": -8.17
   },
   "2026_13_DAL_SEA:total": {
    "game": "2026_13_DAL_SEA",
@@ -8857,7 +8873,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 35.67
+   "close": 36.0
   },
   "2026_14_DEN_NYJ:total": {
    "game": "2026_14_DEN_NYJ",
@@ -8965,7 +8981,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 49.5
+   "close": 50.67
   },
   "2026_14_TEN_DET:total": {
    "game": "2026_14_TEN_DET",
@@ -9019,7 +9035,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 54.33
+   "close": 53.5
   },
   "2026_14_CHI_MIA:total": {
    "game": "2026_14_CHI_MIA",
@@ -9075,7 +9091,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 40.5
+   "close": 40.67
   },
   "2026_14_IND_PHI:total": {
    "game": "2026_14_IND_PHI",
@@ -9303,7 +9319,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 38.67
+   "close": 38.5
   }
  }
 }
