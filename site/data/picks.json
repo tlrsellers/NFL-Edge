@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 132,
-  "pending": 17,
+  "pending": 18,
   "overall": {
    "wins": 71,
    "losses": 60,
@@ -8534,7 +8534,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -9.5
+   "close": -9.83
   },
   "2026_14_CHI_MIA:spread": {
    "game": "2026_14_CHI_MIA",
@@ -8645,7 +8645,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.33
+   "close": 43.5
   },
   "2026_14_NYG_SEA:spread": {
    "game": "2026_14_NYG_SEA",
@@ -8699,7 +8699,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -8.17
+   "close": -9.17
   },
   "2026_13_DAL_SEA:total": {
    "game": "2026_13_DAL_SEA",
@@ -8981,7 +8981,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 50.67
+   "close": 50.5
   },
   "2026_14_TEN_DET:total": {
    "game": "2026_14_TEN_DET",
@@ -9045,25 +9045,25 @@
    "away": "Bears",
    "bet": "total",
    "side": "Under",
-   "line": 43.5,
+   "line": 40.5,
    "book": "draftkings",
-   "edge": -0.2,
-   "tier": "strong",
+   "edge": -3.3,
+   "tier": "lock",
    "pattern": "wind15",
    "cover": 0.57,
-   "called": "2026-12-08T03:23Z",
+   "called": "2026-12-12T06:57Z",
    "projection": {
-    "home": 17.0,
+    "home": 17.1,
     "away": 26.8,
-    "total": 43.7
+    "total": 43.8
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 15.0,
+    "wind": 20.0,
     "side_is_home": null,
-    "moved_against": -0.5,
-    "note": "Wind forecast of 15 mph, but kickoff is 135 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
+    "moved_against": -3.5,
+    "note": null,
     "factors": [
      {
       "label": "Dolphins offense",
@@ -9071,7 +9071,7 @@
      },
      {
       "label": "Bears offense",
-      "points": -2.2
+      "points": -2.3
      },
      {
       "label": "Bears defense",
@@ -9079,19 +9079,20 @@
      },
      {
       "label": "Dolphins defense",
-      "points": -1.7
+      "points": -1.8
      }
     ],
     "risks": [
-     "Recent headlines mention a quarterback issue for the Dolphins. Read them below before betting.",
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "50% chance of rain, which also tends to slow scoring.",
      "The Dolphins' most recent starter, K.McCord, isn't the QB who played most of the season (M.Willis). The grades still mostly reflect M.Willis.",
-     "Recent headlines mention an injury or absence for the Bears."
+     "Recent headlines mention an injury or absence for the Bears.",
+     "Recent headlines mention an injury or absence for the Dolphins."
     ],
-    "news_qb": true,
+    "news_qb": false,
     "news_injury": true
    },
-   "close": 40.67
+   "close": 40.5
   },
   "2026_14_IND_PHI:total": {
    "game": "2026_14_IND_PHI",
@@ -9262,7 +9263,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 44.83
+   "close": 45.33
   },
   "2026_14_PIT_JAX:total": {
    "game": "2026_14_PIT_JAX",
@@ -9320,6 +9321,60 @@
     "news_injury": true
    },
    "close": 38.5
+  },
+  "2026_15_CHI_BUF:total": {
+   "game": "2026_15_CHI_BUF",
+   "week": 15,
+   "start": "2026-12-20T01:20Z",
+   "home": "Bills",
+   "away": "Bears",
+   "bet": "total",
+   "side": "Under",
+   "line": 52.5,
+   "book": "draftkings",
+   "edge": 4.5,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.507,
+   "called": "2026-12-12T06:57Z",
+   "projection": {
+    "home": 24.7,
+    "away": 23.3,
+    "total": 48.0
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Bills offense",
+      "points": -3.6
+     },
+     {
+      "label": "Bears offense",
+      "points": -2.4
+     },
+     {
+      "label": "Bears defense",
+      "points": 2.1
+     },
+     {
+      "label": "Bills defense",
+      "points": 1.8
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Bears.",
+     "Recent headlines mention an injury or absence for the Bills."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 52.5
   }
  }
 }
