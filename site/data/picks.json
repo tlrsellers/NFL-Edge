@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 132,
-  "pending": 18,
+  "pending": 24,
   "overall": {
    "wins": 71,
    "losses": 60,
@@ -8372,7 +8372,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -2.5
+   "close": -2.33
   },
   "2026_14_NO_CAR:spread": {
    "game": "2026_14_NO_CAR",
@@ -8534,7 +8534,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -9.83
+   "close": -9.5
   },
   "2026_14_CHI_MIA:spread": {
    "game": "2026_14_CHI_MIA",
@@ -8589,7 +8589,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 15.33
+   "close": 16.67
   },
   "2026_14_LAC_LV:total": {
    "game": "2026_14_LAC_LV",
@@ -8699,7 +8699,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -9.17
+   "close": -9.0
   },
   "2026_13_DAL_SEA:total": {
    "game": "2026_13_DAL_SEA",
@@ -8873,7 +8873,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 35.67
+   "close": 36.17
   },
   "2026_14_DEN_NYJ:total": {
    "game": "2026_14_DEN_NYJ",
@@ -8927,7 +8927,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.0
+   "close": 43.33
   },
   "2026_14_BUF_GB:total": {
    "game": "2026_14_BUF_GB",
@@ -9035,7 +9035,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 53.5
+   "close": 53.67
   },
   "2026_14_CHI_MIA:total": {
    "game": "2026_14_CHI_MIA",
@@ -9092,7 +9092,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 40.5
+   "close": 39.83
   },
   "2026_14_IND_PHI:total": {
    "game": "2026_14_IND_PHI",
@@ -9207,7 +9207,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -6.0
+   "close": -5.5
   },
   "2026_14_HOU_WAS:total": {
    "game": "2026_14_HOU_WAS",
@@ -9320,7 +9320,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 38.5
+   "close": 37.67
   },
   "2026_15_CHI_BUF:total": {
    "game": "2026_15_CHI_BUF",
@@ -9375,6 +9375,351 @@
     "news_injury": true
    },
    "close": 52.5
+  },
+  "2026_15_MIA_GB:spread": {
+   "game": "2026_15_MIA_GB",
+   "week": 15,
+   "start": "2026-12-20T18:00Z",
+   "home": "Packers",
+   "away": "Dolphins",
+   "bet": "spread",
+   "side": "Dolphins",
+   "line": 14.5,
+   "book": "draftkings",
+   "edge": 7.0,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.511,
+   "called": "2026-12-13T05:31Z",
+   "projection": {
+    "home": 25.1,
+    "away": 17.6,
+    "total": 42.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Dolphins offense",
+      "points": -4.0
+     },
+     {
+      "label": "Dolphins defense",
+      "points": -1.7
+     },
+     {
+      "label": "Packers defense",
+      "points": -1.1
+     },
+     {
+      "label": "Home field",
+      "points": -0.5
+     },
+     {
+      "label": "Packers offense",
+      "points": -0.2
+     }
+    ],
+    "risks": [
+     "A 7.0 point gap with an NFL line is unusually large. It usually means the market knows something the stats don't (an injury, a QB change). Check the injury report.",
+     "The Dolphins' most recent starter, K.McCord, isn't the QB who played most of the season (M.Willis). The grades still mostly reflect M.Willis.",
+     "Recent headlines mention an injury or absence for the Dolphins.",
+     "Recent headlines mention an injury or absence for the Packers."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -14.5
+  },
+  "2026_15_JAX_HOU:spread": {
+   "game": "2026_15_JAX_HOU",
+   "week": 15,
+   "start": "2026-12-20T18:00Z",
+   "home": "Texans",
+   "away": "Jaguars",
+   "bet": "spread",
+   "side": "Jaguars",
+   "line": -1.5,
+   "book": "draftkings",
+   "edge": 3.2,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-13T05:31Z",
+   "projection": {
+    "home": 20.4,
+    "away": 25.1,
+    "total": 45.4
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jaguars defense",
+      "points": 3.6
+     },
+     {
+      "label": "Jaguars offense",
+      "points": 3.0
+     },
+     {
+      "label": "Texans offense",
+      "points": -0.8
+     },
+     {
+      "label": "Texans defense",
+      "points": -0.6
+     },
+     {
+      "label": "Home field",
+      "points": -0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Jaguars.",
+     "Recent headlines mention an injury or absence for the Texans."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 1.5
+  },
+  "2026_15_BAL_PIT:total": {
+   "game": "2026_15_BAL_PIT",
+   "week": 15,
+   "start": "2026-12-20T18:00Z",
+   "home": "Steelers",
+   "away": "Ravens",
+   "bet": "total",
+   "side": "Over",
+   "line": 40.5,
+   "book": "draftkings",
+   "edge": 3.1,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-13T05:31Z",
+   "projection": {
+    "home": 23.6,
+    "away": 19.9,
+    "total": 43.6
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Steelers defense",
+      "points": -2.2
+     },
+     {
+      "label": "Ravens defense",
+      "points": 1.4
+     },
+     {
+      "label": "Steelers offense",
+      "points": -0.9
+     },
+     {
+      "label": "Ravens offense",
+      "points": -0.6
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Ravens. Read them below before betting.",
+     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Recent headlines mention an injury or absence for the Steelers."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 40.5
+  },
+  "2026_15_ATL_WAS:spread": {
+   "game": "2026_15_ATL_WAS",
+   "week": 15,
+   "start": "2026-12-20T18:00Z",
+   "home": "Commanders",
+   "away": "Falcons",
+   "bet": "spread",
+   "side": "Falcons",
+   "line": 5.5,
+   "book": "draftkings",
+   "edge": 3.5,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-13T05:31Z",
+   "projection": {
+    "home": 22.6,
+    "away": 20.6,
+    "total": 43.2
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Falcons offense",
+      "points": -2.6
+     },
+     {
+      "label": "Commanders offense",
+      "points": 1.3
+     },
+     {
+      "label": "Falcons defense",
+      "points": -0.7
+     },
+     {
+      "label": "Commanders defense",
+      "points": 0.5
+     },
+     {
+      "label": "Home field",
+      "points": -0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Falcons. Read them below before betting.",
+     "The Commanders' most recent starter, M.Mariota, isn't the QB who played most of the season (J.Daniels). The grades still mostly reflect J.Daniels.",
+     "The Falcons' most recent starter, A.Dalton, isn't the QB who played most of the season (M.Penix). The grades still mostly reflect M.Penix."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": -5.5
+  },
+  "2026_15_DEN_LV:total": {
+   "game": "2026_15_DEN_LV",
+   "week": 15,
+   "start": "2026-12-20T21:25Z",
+   "home": "Raiders",
+   "away": "Broncos",
+   "bet": "total",
+   "side": "Over",
+   "line": 43.5,
+   "book": "draftkings",
+   "edge": 5.7,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.508,
+   "called": "2026-12-13T05:31Z",
+   "projection": {
+    "home": 22.3,
+    "away": 26.9,
+    "total": 49.2
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Raiders defense",
+      "points": 3.9
+     },
+     {
+      "label": "Broncos defense",
+      "points": -1.5
+     },
+     {
+      "label": "Raiders offense",
+      "points": 0.6
+     },
+     {
+      "label": "Broncos offense",
+      "points": 0.4
+     }
+    ],
+    "risks": [
+     "The Raiders' most recent starter, F.Mendoza, isn't the QB who played most of the season (K.Cousins). The grades still mostly reflect K.Cousins.",
+     "Recent headlines mention an injury or absence for the Raiders."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 43.5
+  },
+  "2026_15_DET_MIN:spread": {
+   "game": "2026_15_DET_MIN",
+   "week": 15,
+   "start": "2026-12-21T01:20Z",
+   "home": "Vikings",
+   "away": "Lions",
+   "bet": "spread",
+   "side": "Lions",
+   "line": 2.5,
+   "book": "draftkings",
+   "edge": 3.2,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-13T05:31Z",
+   "projection": {
+    "home": 21.1,
+    "away": 21.8,
+    "total": 43.0
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Vikings defense",
+      "points": -4.3
+     },
+     {
+      "label": "Lions offense",
+      "points": 3.4
+     },
+     {
+      "label": "Vikings offense",
+      "points": 2.3
+     },
+     {
+      "label": "Home field",
+      "points": -0.5
+     },
+     {
+      "label": "Lions defense",
+      "points": -0.2
+     }
+    ],
+    "risks": [
+     "The Vikings' most recent starter, K.Cousins, isn't the QB who played most of the season (K.Murray). The grades still mostly reflect K.Murray.",
+     "Recent headlines mention an injury or absence for the Lions.",
+     "Recent headlines mention an injury or absence for the Vikings."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -2.0
   }
  }
 }
