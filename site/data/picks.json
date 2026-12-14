@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 148,
-  "pending": 12,
+  "pending": 13,
   "overall": {
    "wins": 80,
    "losses": 67,
@@ -9495,7 +9495,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 52.5
+   "close": 53.0
   },
   "2026_15_MIA_GB:spread": {
    "game": "2026_15_MIA_GB",
@@ -9555,7 +9555,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -14.5
+   "close": -13.75
   },
   "2026_15_JAX_HOU:spread": {
    "game": "2026_15_JAX_HOU",
@@ -9613,7 +9613,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 2.5
+   "close": 2.75
   },
   "2026_15_BAL_PIT:total": {
    "game": "2026_15_BAL_PIT",
@@ -9622,14 +9622,14 @@
    "home": "Steelers",
    "away": "Ravens",
    "bet": "total",
-   "side": "Over",
+   "side": "Under",
    "line": 40.5,
    "book": "draftkings",
-   "edge": 3.1,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.505,
-   "called": "2026-12-13T05:31Z",
+   "edge": -3.1,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-14T05:49Z",
    "projection": {
     "home": 23.6,
     "away": 19.9,
@@ -9638,34 +9638,35 @@
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": null,
+    "wind": 10.0,
     "side_is_home": null,
-    "moved_against": 0.0,
+    "moved_against": -1.0,
     "note": null,
     "factors": [
      {
       "label": "Steelers defense",
-      "points": -2.2
+      "points": 2.2
      },
      {
       "label": "Ravens defense",
-      "points": 1.4
+      "points": -1.4
      },
      {
       "label": "Steelers offense",
-      "points": -0.9
+      "points": 0.9
      },
      {
       "label": "Ravens offense",
-      "points": -0.6
+      "points": 0.6
      }
     ],
     "risks": [
-     "Recent headlines mention a quarterback issue for the Ravens. Read them below before betting.",
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
      "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Recent headlines mention an injury or absence for the Ravens.",
      "Recent headlines mention an injury or absence for the Steelers."
     ],
-    "news_qb": true,
+    "news_qb": false,
     "news_injury": true
    },
    "close": 39.5
@@ -10057,6 +10058,62 @@
     "news_injury": false
    },
    "close": 39.0
+  },
+  "2026_15_MIA_GB:total": {
+   "game": "2026_15_MIA_GB",
+   "week": 15,
+   "start": "2026-12-20T18:00Z",
+   "home": "Packers",
+   "away": "Dolphins",
+   "bet": "total",
+   "side": "Under",
+   "line": 43.5,
+   "book": "draftkings",
+   "edge": 0.8,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-14T05:49Z",
+   "projection": {
+    "home": 25.1,
+    "away": 17.6,
+    "total": 42.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 10.0,
+    "side_is_home": null,
+    "moved_against": 0.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Dolphins offense",
+      "points": 4.0
+     },
+     {
+      "label": "Dolphins defense",
+      "points": -1.7
+     },
+     {
+      "label": "Packers defense",
+      "points": 1.1
+     },
+     {
+      "label": "Packers offense",
+      "points": -0.2
+     }
+    ],
+    "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "The Dolphins' most recent starter, K.McCord, isn't the QB who played most of the season (M.Willis). The grades still mostly reflect M.Willis.",
+     "Recent headlines mention an injury or absence for the Dolphins.",
+     "Recent headlines mention an injury or absence for the Packers."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 43.0
   }
  }
 }
