@@ -1,70 +1,79 @@
 {
  "summary": {
-  "graded": 132,
-  "pending": 24,
+  "graded": 148,
+  "pending": 12,
   "overall": {
-   "wins": 71,
-   "losses": 60,
+   "wins": 80,
+   "losses": 67,
    "pushes": 1,
-   "win_pct": 0.542,
-   "units": 4.55,
-   "avg_clv": 0.24,
-   "beat_close": 0.492
+   "win_pct": 0.544,
+   "units": 5.73,
+   "avg_clv": 0.28,
+   "beat_close": 0.514
   },
   "by_tier": {
    "spread:model": {
-    "wins": 26,
-    "losses": 31,
+    "wins": 29,
+    "losses": 35,
     "pushes": 0,
-    "win_pct": 0.456,
-    "units": -7.36,
-    "avg_clv": 0.29,
-    "beat_close": 0.439
+    "win_pct": 0.453,
+    "units": -8.64,
+    "avg_clv": 0.28,
+    "beat_close": 0.453
    },
    "spread:all": {
-    "wins": 26,
-    "losses": 31,
+    "wins": 29,
+    "losses": 35,
     "pushes": 0,
-    "win_pct": 0.456,
-    "units": -7.36,
-    "avg_clv": 0.29,
-    "beat_close": 0.439
+    "win_pct": 0.453,
+    "units": -8.64,
+    "avg_clv": 0.28,
+    "beat_close": 0.453
    },
    "total:lean": {
-    "wins": 13,
+    "wins": 15,
     "losses": 7,
     "pushes": 0,
-    "win_pct": 0.65,
-    "units": 4.82,
-    "avg_clv": 0.84,
-    "beat_close": 0.45
+    "win_pct": 0.682,
+    "units": 6.64,
+    "avg_clv": 0.79,
+    "beat_close": 0.5
    },
    "total:all": {
-    "wins": 45,
-    "losses": 29,
+    "wins": 51,
+    "losses": 32,
     "pushes": 1,
-    "win_pct": 0.608,
-    "units": 11.91,
-    "avg_clv": 0.2,
-    "beat_close": 0.533
+    "win_pct": 0.614,
+    "units": 14.36,
+    "avg_clv": 0.27,
+    "beat_close": 0.56
    },
    "total:model": {
-    "wins": 25,
-    "losses": 19,
+    "wins": 29,
+    "losses": 20,
     "pushes": 1,
-    "win_pct": 0.568,
-    "units": 3.73,
-    "avg_clv": -0.16,
-    "beat_close": 0.533
+    "win_pct": 0.592,
+    "units": 6.36,
+    "avg_clv": -0.01,
+    "beat_close": 0.56
    },
    "total:lock": {
     "wins": 7,
-    "losses": 3,
+    "losses": 4,
     "pushes": 0,
-    "win_pct": 0.7,
-    "units": 3.36,
-    "avg_clv": 0.56,
-    "beat_close": 0.7
+    "win_pct": 0.636,
+    "units": 2.36,
+    "avg_clv": 0.57,
+    "beat_close": 0.727
+   },
+   "total:strong": {
+    "wins": 0,
+    "losses": 1,
+    "pushes": 0,
+    "win_pct": 0.0,
+    "units": -1.0,
+    "avg_clv": -0.2,
+    "beat_close": 0.0
    }
   },
   "by_week": {
@@ -105,13 +114,13 @@
     "beat_close": 0.588
    },
    "14": {
-    "wins": 1,
-    "losses": 0,
+    "wins": 10,
+    "losses": 7,
     "pushes": 0,
-    "win_pct": 1.0,
-    "units": 0.91,
-    "avg_clv": 2.0,
-    "beat_close": 1.0
+    "win_pct": 0.588,
+    "units": 2.09,
+    "avg_clv": 0.64,
+    "beat_close": 0.706
    },
    "6": {
     "wins": 6,
@@ -8372,7 +8381,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -2.33
+   "close": -2.33,
+   "final": {
+    "home": 32,
+    "away": 33
+   },
+   "margin": 2.5,
+   "result": "win",
+   "clv": -0.8
   },
   "2026_14_NO_CAR:spread": {
    "game": "2026_14_NO_CAR",
@@ -8426,7 +8442,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -5.5
+   "close": -5.5,
+   "final": {
+    "home": 52,
+    "away": 35
+   },
+   "margin": -10.5,
+   "result": "loss",
+   "clv": 1.0
   },
   "2026_14_NO_CAR:total": {
    "game": "2026_14_NO_CAR",
@@ -8480,7 +8503,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 45.5
+   "close": 45.5,
+   "final": {
+    "home": 52,
+    "away": 35
+   },
+   "margin": 42.5,
+   "result": "win",
+   "clv": 1.0
   },
   "2026_14_TEN_DET:spread": {
    "game": "2026_14_TEN_DET",
@@ -8534,7 +8564,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -9.5
+   "close": -9.5,
+   "final": {
+    "home": 31,
+    "away": 24
+   },
+   "margin": 5.5,
+   "result": "win",
+   "clv": 3.0
   },
   "2026_14_CHI_MIA:spread": {
    "game": "2026_14_CHI_MIA",
@@ -8589,7 +8626,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 16.67
+   "close": 16.67,
+   "final": {
+    "home": 23,
+    "away": 29
+   },
+   "margin": 9.5,
+   "result": "win",
+   "clv": -1.2
   },
   "2026_14_LAC_LV:total": {
    "game": "2026_14_LAC_LV",
@@ -8645,7 +8689,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.5
+   "close": 43.5,
+   "final": {
+    "home": 18,
+    "away": 41
+   },
+   "margin": 16.5,
+   "result": "win",
+   "clv": 1.0
   },
   "2026_14_NYG_SEA:spread": {
    "game": "2026_14_NYG_SEA",
@@ -8699,7 +8750,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -9.0
+   "close": -9.0,
+   "final": {
+    "home": 38,
+    "away": 10
+   },
+   "margin": -21.0,
+   "result": "loss",
+   "clv": -2.0
   },
   "2026_13_DAL_SEA:total": {
    "game": "2026_13_DAL_SEA",
@@ -8815,7 +8873,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -3.17
+   "close": -3.17,
+   "final": {
+    "home": 27,
+    "away": 13
+   },
+   "margin": -10.5,
+   "result": "loss",
+   "clv": 0.3
   },
   "2026_14_ATL_CLE:total": {
    "game": "2026_14_ATL_CLE",
@@ -8873,7 +8938,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 36.17
+   "close": 36.17,
+   "final": {
+    "home": 27,
+    "away": 13
+   },
+   "margin": -4.0,
+   "result": "loss",
+   "clv": -0.2
   },
   "2026_14_DEN_NYJ:total": {
    "game": "2026_14_DEN_NYJ",
@@ -8927,7 +8999,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.33
+   "close": 43.33,
+   "final": {
+    "home": 22,
+    "away": 24
+   },
+   "margin": 5.5,
+   "result": "win",
+   "clv": 2.8
   },
   "2026_14_BUF_GB:total": {
    "game": "2026_14_BUF_GB",
@@ -8981,7 +9060,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 50.5
+   "close": 50.5,
+   "final": {
+    "home": 37,
+    "away": 40
+   },
+   "margin": -26.5,
+   "result": "loss",
+   "clv": 0.0
   },
   "2026_14_TEN_DET:total": {
    "game": "2026_14_TEN_DET",
@@ -9035,7 +9121,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 53.67
+   "close": 53.67,
+   "final": {
+    "home": 31,
+    "away": 24
+   },
+   "margin": 0.5,
+   "result": "win",
+   "clv": 1.8
   },
   "2026_14_CHI_MIA:total": {
    "game": "2026_14_CHI_MIA",
@@ -9092,7 +9185,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.83
+   "close": 39.83,
+   "final": {
+    "home": 23,
+    "away": 29
+   },
+   "margin": -11.5,
+   "result": "loss",
+   "clv": 0.7
   },
   "2026_14_IND_PHI:total": {
    "game": "2026_14_IND_PHI",
@@ -9149,7 +9249,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 42.33
+   "close": 42.33,
+   "final": {
+    "home": 0,
+    "away": 27
+   },
+   "margin": 15.5,
+   "result": "win",
+   "clv": 0.2
   },
   "2026_14_LA_SF:spread": {
    "game": "2026_14_LA_SF",
@@ -9207,7 +9314,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -5.5
+   "close": -5.5,
+   "final": {
+    "home": 27,
+    "away": 12
+   },
+   "margin": -8.5,
+   "result": "loss",
+   "clv": 1.0
   },
   "2026_14_HOU_WAS:total": {
    "game": "2026_14_HOU_WAS",
@@ -9263,7 +9377,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 45.33
+   "close": 45.33,
+   "final": {
+    "home": 22,
+    "away": 19
+   },
+   "margin": 4.5,
+   "result": "win",
+   "clv": 0.2
   },
   "2026_14_PIT_JAX:total": {
    "game": "2026_14_PIT_JAX",
@@ -9320,7 +9441,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 37.67
+   "close": 37.5
   },
   "2026_15_CHI_BUF:total": {
    "game": "2026_15_CHI_BUF",
@@ -9492,7 +9613,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 1.5
+   "close": 2.5
   },
   "2026_15_BAL_PIT:total": {
    "game": "2026_15_BAL_PIT",
@@ -9547,7 +9668,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 40.5
+   "close": 39.5
   },
   "2026_15_ATL_WAS:spread": {
    "game": "2026_15_ATL_WAS",
@@ -9606,7 +9727,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -5.5
+   "close": -5.83
   },
   "2026_15_DEN_LV:total": {
    "game": "2026_15_DEN_LV",
@@ -9660,7 +9781,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.5
+   "close": 44.0
   },
   "2026_15_DET_MIN:spread": {
    "game": "2026_15_DET_MIN",
@@ -9719,7 +9840,223 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -2.0
+   "close": -3.5
+  },
+  "2026_15_CLE_NYG:total": {
+   "game": "2026_15_CLE_NYG",
+   "week": 15,
+   "start": "2026-12-20T18:00Z",
+   "home": "Giants",
+   "away": "Browns",
+   "bet": "total",
+   "side": "Over",
+   "line": 38.5,
+   "book": "draftkings",
+   "edge": 3.5,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-14T04:52Z",
+   "projection": {
+    "home": 21.9,
+    "away": 20.1,
+    "total": 42.0
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 6.0,
+    "side_is_home": null,
+    "moved_against": 2.2,
+    "note": null,
+    "factors": [
+     {
+      "label": "Browns offense",
+      "points": -2.9
+     },
+     {
+      "label": "Browns defense",
+      "points": -1.1
+     },
+     {
+      "label": "Giants defense",
+      "points": 0.3
+     },
+     {
+      "label": "Giants offense",
+      "points": -0.1
+     }
+    ],
+    "risks": [
+     "The Browns' most recent starter, S.Sanders, isn't the QB who played most of the season (D.Watson). The grades still mostly reflect D.Watson."
+    ],
+    "news_qb": false,
+    "news_injury": false
+   },
+   "close": 38.83
+  },
+  "2026_15_DET_MIN:total": {
+   "game": "2026_15_DET_MIN",
+   "week": 15,
+   "start": "2026-12-21T01:20Z",
+   "home": "Vikings",
+   "away": "Lions",
+   "bet": "total",
+   "side": "Under",
+   "line": 46.5,
+   "book": "draftkings",
+   "edge": 3.5,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-14T04:52Z",
+   "projection": {
+    "home": 21.1,
+    "away": 21.8,
+    "total": 43.0
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.8,
+    "note": null,
+    "factors": [
+     {
+      "label": "Vikings defense",
+      "points": 4.3
+     },
+     {
+      "label": "Lions offense",
+      "points": -3.4
+     },
+     {
+      "label": "Vikings offense",
+      "points": 2.3
+     },
+     {
+      "label": "Lions defense",
+      "points": -0.2
+     }
+    ],
+    "risks": [
+     "The Vikings' most recent starter, K.Cousins, isn't the QB who played most of the season (K.Murray). The grades still mostly reflect K.Murray."
+    ],
+    "news_qb": false,
+    "news_injury": false
+   },
+   "close": 46.33
+  },
+  "2026_15_NE_KC:spread": {
+   "game": "2026_15_NE_KC",
+   "week": 15,
+   "start": "2026-12-22T01:15Z",
+   "home": "Chiefs",
+   "away": "Patriots",
+   "bet": "spread",
+   "side": "Patriots",
+   "line": 10.5,
+   "book": "fanduel",
+   "edge": 5.5,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.508,
+   "called": "2026-12-14T04:52Z",
+   "projection": {
+    "home": 25.0,
+    "away": 20.0,
+    "total": 45.0
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Chiefs defense",
+      "points": -3.2
+     },
+     {
+      "label": "Chiefs offense",
+      "points": -2.1
+     },
+     {
+      "label": "Home field",
+      "points": -0.5
+     },
+     {
+      "label": "Patriots offense",
+      "points": 0.5
+     },
+     {
+      "label": "Patriots defense",
+      "points": 0.3
+     }
+    ],
+    "risks": [
+     "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye."
+    ],
+    "news_qb": false,
+    "news_injury": false
+   },
+   "close": -10.25
+  },
+  "2026_15_NE_KC:total": {
+   "game": "2026_15_NE_KC",
+   "week": 15,
+   "start": "2026-12-22T01:15Z",
+   "home": "Chiefs",
+   "away": "Patriots",
+   "bet": "total",
+   "side": "Over",
+   "line": 38.5,
+   "book": "fanduel",
+   "edge": 6.5,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.51,
+   "called": "2026-12-14T04:52Z",
+   "projection": {
+    "home": 25.0,
+    "away": 20.0,
+    "total": 45.0
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Chiefs defense",
+      "points": -3.2
+     },
+     {
+      "label": "Chiefs offense",
+      "points": 2.1
+     },
+     {
+      "label": "Patriots offense",
+      "points": 0.5
+     },
+     {
+      "label": "Patriots defense",
+      "points": -0.3
+     }
+    ],
+    "risks": [
+     "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye."
+    ],
+    "news_qb": false,
+    "news_injury": false
+   },
+   "close": 39.0
   }
  }
 }
