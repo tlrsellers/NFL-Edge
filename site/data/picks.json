@@ -9502,7 +9502,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 56.33
+   "close": 56.67
   },
   "2026_15_MIA_GB:spread": {
    "game": "2026_15_MIA_GB",
@@ -9620,7 +9620,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -1.33
+   "close": -3.5
   },
   "2026_15_BAL_PIT:total": {
    "game": "2026_15_BAL_PIT",
@@ -9676,7 +9676,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.0
+   "close": 38.67
   },
   "2026_15_ATL_WAS:spread": {
    "game": "2026_15_ATL_WAS",
@@ -9789,7 +9789,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 45.0
+   "close": 44.67
   },
   "2026_15_DET_MIN:spread": {
    "game": "2026_15_DET_MIN",
@@ -9848,7 +9848,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.67
+   "close": -3.5
   },
   "2026_15_CLE_NYG:total": {
    "game": "2026_15_CLE_NYG",
@@ -10020,49 +10020,52 @@
    "home": "Chiefs",
    "away": "Patriots",
    "bet": "total",
-   "side": "Over",
-   "line": 38.5,
-   "book": "fanduel",
-   "edge": 6.5,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.51,
-   "called": "2026-12-14T04:52Z",
+   "side": "Under",
+   "line": 39.0,
+   "book": "bovada",
+   "edge": -5.9,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-15T16:06Z",
    "projection": {
     "home": 25.0,
-    "away": 20.0,
-    "total": 45.0
+    "away": 19.9,
+    "total": 44.9
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": null,
+    "wind": 14.0,
     "side_is_home": null,
-    "moved_against": 0.0,
+    "moved_against": -0.3,
     "note": null,
     "factors": [
      {
       "label": "Chiefs defense",
-      "points": -3.2
+      "points": 3.2
      },
      {
       "label": "Chiefs offense",
-      "points": 2.1
-     },
-     {
-      "label": "Patriots offense",
-      "points": 0.5
+      "points": -2.0
      },
      {
       "label": "Patriots defense",
+      "points": 0.5
+     },
+     {
+      "label": "Patriots offense",
       "points": -0.3
      }
     ],
     "risks": [
+     "Recent headlines mention a quarterback issue for the Chiefs. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Patriots. Read them below before betting.",
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
      "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye."
     ],
-    "news_qb": false,
-    "news_injury": false
+    "news_qb": true,
+    "news_injury": true
    },
    "close": 38.67
   },
@@ -10120,7 +10123,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.17
+   "close": 42.5
   },
   "2026_15_NO_TB:total": {
    "game": "2026_15_NO_TB",
@@ -10285,7 +10288,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 44.0
+   "close": 43.67
   }
  }
 }
