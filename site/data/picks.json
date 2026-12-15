@@ -1,15 +1,15 @@
 {
  "summary": {
-  "graded": 148,
-  "pending": 14,
+  "graded": 149,
+  "pending": 15,
   "overall": {
-   "wins": 80,
+   "wins": 81,
    "losses": 67,
    "pushes": 1,
-   "win_pct": 0.544,
-   "units": 5.73,
-   "avg_clv": 0.28,
-   "beat_close": 0.514
+   "win_pct": 0.547,
+   "units": 6.64,
+   "avg_clv": 0.29,
+   "beat_close": 0.517
   },
   "by_tier": {
    "spread:model": {
@@ -31,22 +31,22 @@
     "beat_close": 0.453
    },
    "total:lean": {
-    "wins": 15,
+    "wins": 16,
     "losses": 7,
     "pushes": 0,
-    "win_pct": 0.682,
-    "units": 6.64,
-    "avg_clv": 0.79,
-    "beat_close": 0.5
+    "win_pct": 0.696,
+    "units": 7.55,
+    "avg_clv": 0.84,
+    "beat_close": 0.522
    },
    "total:all": {
-    "wins": 51,
+    "wins": 52,
     "losses": 32,
     "pushes": 1,
-    "win_pct": 0.614,
-    "units": 14.36,
-    "avg_clv": 0.27,
-    "beat_close": 0.56
+    "win_pct": 0.619,
+    "units": 15.27,
+    "avg_clv": 0.29,
+    "beat_close": 0.565
    },
    "total:model": {
     "wins": 29,
@@ -114,13 +114,13 @@
     "beat_close": 0.588
    },
    "14": {
-    "wins": 10,
+    "wins": 11,
     "losses": 7,
     "pushes": 0,
-    "win_pct": 0.588,
-    "units": 2.09,
-    "avg_clv": 0.64,
-    "beat_close": 0.706
+    "win_pct": 0.611,
+    "units": 3.0,
+    "avg_clv": 0.71,
+    "beat_close": 0.722
    },
    "6": {
     "wins": 6,
@@ -9441,7 +9441,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 37.5
+   "close": 37.5,
+   "final": {
+    "home": 27,
+    "away": 9
+   },
+   "margin": 3.5,
+   "result": "win",
+   "clv": 2.0
   },
   "2026_15_CHI_BUF:total": {
    "game": "2026_15_CHI_BUF",
@@ -9495,7 +9502,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 53.0
+   "close": 56.33
   },
   "2026_15_MIA_GB:spread": {
    "game": "2026_15_MIA_GB",
@@ -9555,7 +9562,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -13.75
+   "close": -13.5
   },
   "2026_15_JAX_HOU:spread": {
    "game": "2026_15_JAX_HOU",
@@ -9613,7 +9620,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 2.75
+   "close": -1.33
   },
   "2026_15_BAL_PIT:total": {
    "game": "2026_15_BAL_PIT",
@@ -9669,7 +9676,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.5
+   "close": 39.0
   },
   "2026_15_ATL_WAS:spread": {
    "game": "2026_15_ATL_WAS",
@@ -9728,7 +9735,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -5.83
+   "close": -5.5
   },
   "2026_15_DEN_LV:total": {
    "game": "2026_15_DEN_LV",
@@ -9782,7 +9789,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 44.5
+   "close": 45.0
   },
   "2026_15_DET_MIN:spread": {
    "game": "2026_15_DET_MIN",
@@ -9841,7 +9848,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.5
+   "close": -3.67
   },
   "2026_15_CLE_NYG:total": {
    "game": "2026_15_CLE_NYG",
@@ -9894,7 +9901,7 @@
     "news_qb": false,
     "news_injury": false
    },
-   "close": 38.83
+   "close": 39.5
   },
   "2026_15_DET_MIN:total": {
    "game": "2026_15_DET_MIN",
@@ -9947,7 +9954,7 @@
     "news_qb": false,
     "news_injury": false
    },
-   "close": 46.33
+   "close": 45.5
   },
   "2026_15_NE_KC:spread": {
    "game": "2026_15_NE_KC",
@@ -10057,7 +10064,7 @@
     "news_qb": false,
     "news_injury": false
    },
-   "close": 39.0
+   "close": 38.67
   },
   "2026_15_MIA_GB:total": {
    "game": "2026_15_MIA_GB",
@@ -10113,7 +10120,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.0
+   "close": 43.17
   },
   "2026_15_NO_TB:total": {
    "game": "2026_15_NO_TB",
@@ -10168,7 +10175,117 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 45.0
+   "close": 42.83
+  },
+  "2026_15_IND_TEN:total": {
+   "game": "2026_15_IND_TEN",
+   "week": 15,
+   "start": "2026-12-20T18:00Z",
+   "home": "Titans",
+   "away": "Colts",
+   "bet": "total",
+   "side": "Under",
+   "line": 48.5,
+   "book": "fanduel",
+   "edge": 1.0,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-15T11:13Z",
+   "projection": {
+    "home": 23.3,
+    "away": 24.2,
+    "total": 47.5
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 10.0,
+    "side_is_home": null,
+    "moved_against": 1.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Titans defense",
+      "points": -3.9
+     },
+     {
+      "label": "Colts offense",
+      "points": 2.5
+     },
+     {
+      "label": "Titans offense",
+      "points": 1.5
+     },
+     {
+      "label": "Colts defense",
+      "points": -1.4
+     }
+    ],
+    "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "The Colts' most recent starter, A.Richardson, isn't the QB who played most of the season (D.Jones). The grades still mostly reflect D.Jones.",
+     "Recent headlines mention an injury or absence for the Colts.",
+     "Recent headlines mention an injury or absence for the Titans."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 48.0
+  },
+  "2026_15_NYJ_ARI:total": {
+   "game": "2026_15_NYJ_ARI",
+   "week": 15,
+   "start": "2026-12-20T21:05Z",
+   "home": "Cardinals",
+   "away": "Jets",
+   "bet": "total",
+   "side": "Over",
+   "line": 43.5,
+   "book": "draftkings",
+   "edge": 3.1,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-15T11:13Z",
+   "projection": {
+    "home": 21.9,
+    "away": 24.7,
+    "total": 46.6
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 1.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Cardinals defense",
+      "points": 3.3
+     },
+     {
+      "label": "Cardinals offense",
+      "points": -2.4
+     },
+     {
+      "label": "Jets offense",
+      "points": -1.4
+     },
+     {
+      "label": "Jets defense",
+      "points": 0.8
+     }
+    ],
+    "risks": [
+     "The Cardinals' most recent starter, K.Slovis, isn't the QB who played most of the season (J.Brissett). The grades still mostly reflect J.Brissett.",
+     "Recent headlines mention an injury or absence for the Jets."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 44.0
   }
  }
 }
