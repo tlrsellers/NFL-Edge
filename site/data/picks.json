@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 149,
-  "pending": 15,
+  "pending": 16,
   "overall": {
    "wins": 81,
    "losses": 67,
@@ -9502,7 +9502,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 56.67
+   "close": 56.5
   },
   "2026_15_MIA_GB:spread": {
    "game": "2026_15_MIA_GB",
@@ -9630,48 +9630,47 @@
    "away": "Ravens",
    "bet": "total",
    "side": "Under",
-   "line": 40.5,
-   "book": "draftkings",
-   "edge": -3.1,
-   "tier": "lean",
-   "pattern": "wind10",
-   "cover": 0.538,
-   "called": "2026-12-14T05:49Z",
+   "line": 39.0,
+   "book": "bovada",
+   "edge": -4.9,
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-16T06:54Z",
    "projection": {
     "home": 23.6,
-    "away": 19.9,
-    "total": 43.6
+    "away": 20.3,
+    "total": 43.9
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 10.0,
+    "wind": 16.0,
     "side_is_home": null,
-    "moved_against": -1.0,
-    "note": null,
+    "moved_against": -1.8,
+    "note": "Wind forecast of 16 mph, but kickoff is 107 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
     "factors": [
      {
       "label": "Steelers defense",
-      "points": 2.2
+      "points": 2.1
      },
      {
       "label": "Ravens defense",
-      "points": -1.4
+      "points": -1.5
      },
      {
       "label": "Steelers offense",
-      "points": 0.9
+      "points": 1.4
      },
      {
       "label": "Ravens offense",
-      "points": 0.6
+      "points": 0.4
      }
     ],
     "risks": [
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
      "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
-     "Recent headlines mention an injury or absence for the Ravens.",
-     "Recent headlines mention an injury or absence for the Steelers."
+     "Recent headlines mention an injury or absence for the Ravens."
     ],
     "news_qb": false,
     "news_injury": true
@@ -9848,7 +9847,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.5
+   "close": -4.5
   },
   "2026_15_CLE_NYG:total": {
    "game": "2026_15_CLE_NYG",
@@ -9901,7 +9900,7 @@
     "news_qb": false,
     "news_injury": false
    },
-   "close": 39.5
+   "close": 41.5
   },
   "2026_15_DET_MIN:total": {
    "game": "2026_15_DET_MIN",
@@ -10024,10 +10023,10 @@
    "line": 39.0,
    "book": "bovada",
    "edge": -5.9,
-   "tier": "lean",
-   "pattern": "wind10",
-   "cover": 0.538,
-   "called": "2026-12-15T16:06Z",
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-16T06:54Z",
    "projection": {
     "home": 25.0,
     "away": 19.9,
@@ -10036,10 +10035,10 @@
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 14.0,
+    "wind": 15.0,
     "side_is_home": null,
     "moved_against": -0.3,
-    "note": null,
+    "note": "Wind forecast of 15 mph, but kickoff is 138 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
     "factors": [
      {
       "label": "Chiefs defense",
@@ -10178,7 +10177,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 42.83
+   "close": 42.5
   },
   "2026_15_IND_TEN:total": {
    "game": "2026_15_IND_TEN",
@@ -10234,7 +10233,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 48.0
+   "close": 47.67
   },
   "2026_15_NYJ_ARI:total": {
    "game": "2026_15_NYJ_ARI",
@@ -10288,7 +10287,60 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.67
+   "close": 43.5
+  },
+  "2026_15_JAX_HOU:total": {
+   "game": "2026_15_JAX_HOU",
+   "week": 15,
+   "start": "2026-12-20T18:00Z",
+   "home": "Texans",
+   "away": "Jaguars",
+   "bet": "total",
+   "side": "Over",
+   "line": 42.0,
+   "book": "bovada",
+   "edge": 3.2,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-16T06:54Z",
+   "projection": {
+    "home": 20.0,
+    "away": 25.3,
+    "total": 45.2
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 5.2,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jaguars defense",
+      "points": -4.1
+     },
+     {
+      "label": "Jaguars offense",
+      "points": 3.1
+     },
+     {
+      "label": "Texans offense",
+      "points": 0.6
+     },
+     {
+      "label": "Texans defense",
+      "points": -0.6
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Texans."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 42.33
   }
  }
 }
