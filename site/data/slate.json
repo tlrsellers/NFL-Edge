@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:39Z",
+ "updated": "2026-12-18T01:58Z",
  "week": 15,
  "season": 2026,
  "sample": false,
@@ -19,28 +19,25 @@
    "weather": null,
    "lines": {
     "draftkings": {
-     "spread_home": 10.5,
-     "spread_home_price": -113,
-     "spread_away_price": -116,
-     "total": 54.5,
-     "over_price": -118,
-     "under_price": -111
+     "spread_home": 15.5,
+     "spread_home_price": -116,
+     "spread_away_price": -114,
+     "total": 60.5,
+     "over_price": -112,
+     "under_price": -118
     },
     "fanduel": {
-     "spread_home": 10.5,
-     "spread_home_price": -108,
-     "spread_away_price": -122,
-     "total": 57.5,
-     "over_price": 100,
-     "under_price": -132
+     "spread_home": 15.5,
+     "spread_home_price": -118,
+     "spread_away_price": -112,
+     "total": 59.5,
+     "over_price": -112,
+     "under_price": -118
     },
     "bovada": {
-     "spread_home": 11.0,
-     "spread_home_price": -120,
-     "spread_away_price": -110,
-     "total": 56.5,
-     "over_price": -115,
-     "under_price": -115
+     "spread_home": 15.0,
+     "spread_home_price": -115,
+     "spread_away_price": -115
     }
    },
    "open": {
@@ -123,6 +120,11 @@
      "2026-12-18T01:39Z",
      10.67,
      56.17
+    ],
+    [
+     "2026-12-18T01:58Z",
+     15.33,
+     60.0
     ]
    ],
    "projection": {
@@ -134,40 +136,40 @@
    "picks": {
     "spread": {
      "bet": "spread",
-     "side": "49ers",
-     "line": -10.5,
+     "side": "Chargers",
+     "line": 15.5,
      "book": "draftkings",
-     "edge": 1.9,
-     "label": "49ers -10.5",
-     "cover": 0.503,
-     "tier": "pass",
-     "moved_against": 2.8,
+     "edge": 3.1,
+     "label": "Chargers +15.5",
+     "cover": 0.505,
+     "tier": "model",
+     "moved_against": 1.8,
      "pattern": null
     },
     "total": {
      "bet": "total",
      "side": "Under",
-     "line": 57.5,
-     "book": "fanduel",
-     "edge": 8.5,
-     "label": "Under 57.5",
-     "cover": 0.513,
+     "line": 60.5,
+     "book": "draftkings",
+     "edge": 11.5,
+     "label": "Under 60.5",
+     "cover": 0.517,
      "pattern": null,
      "tier": "model",
-     "moved_against": 9.7
+     "moved_against": 13.5
     }
    },
    "best": {
     "bet": "total",
     "side": "Under",
-    "line": 57.5,
-    "book": "fanduel",
-    "edge": 8.5,
-    "label": "Under 57.5",
-    "cover": 0.513,
+    "line": 60.5,
+    "book": "draftkings",
+    "edge": 11.5,
+    "label": "Under 60.5",
+    "cover": 0.517,
     "pattern": null,
     "tier": "model",
-    "moved_against": 9.7
+    "moved_against": 13.5
    },
    "news": {
     "49ers": {
@@ -182,11 +184,11 @@
        "flag": "injury"
       },
       {
-       "title": "49ers injury report vs. Chargers: Mike Evans, Deebo Samuel among 4 players questionable with 1 player ruled out",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2xnNkk5MVRyeloxTkE4XzUzMHhNSFEwWjFVMEpYLXFxVVItaGxpZHoxdHR0TUxtZDhmMXp1VXVoTGtmWlQtMEktbDZ6bDVtdjBiRm9seEdRaEVITEhWLUgtV2JwXzhJZHVSeEN4bTUyTzVJSkFSRHcza01lR0UxelJoWC13Z1NUemJaeA?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-17T16:41+00:00",
-       "flag": "injury"
+       "title": "49ers-Chargers: Niners playing prime-time game at Levi\u2019s South",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0V6Q2tpdERWUXhRMXpKTVFrTXV0VG1SWm91YXdEbUFNS2IxRXIwdU5lZ2psOHZOU1B5RG9RcDZ0aWpRMXBRdG01bTZpdzFGWnBuZUg5RkQ0RUczcXp2VVgyV09zWTBqMkt3WG8xN0pRQk5PbXNTdGJ4SHROV0c0dE1nNkxtYkpMRnBmOVRtV3ctSGZsYmdvVU9oc0hmckFVRmNpWlE3S194dw?oc=5",
+       "source": "The Press Democrat",
+       "published": "2026-12-18T01:37+00:00",
+       "flag": null
       },
       {
        "title": "49ers fans completely take over SoFi Stadium for Chargers game",
@@ -230,32 +232,32 @@
        "flag": "injury"
       },
       {
+       "title": "49ers-Chargers: Niners playing prime-time game at Levi\u2019s South",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0V6Q2tpdERWUXhRMXpKTVFrTXV0VG1SWm91YXdEbUFNS2IxRXIwdU5lZ2psOHZOU1B5RG9RcDZ0aWpRMXBRdG01bTZpdzFGWnBuZUg5RkQ0RUczcXp2VVgyV09zWTBqMkt3WG8xN0pRQk5PbXNTdGJ4SHROV0c0dE1nNkxtYkpMRnBmOVRtV3ctSGZsYmdvVU9oc0hmckFVRmNpWlE3S194dw?oc=5",
+       "source": "The Press Democrat",
+       "published": "2026-12-18T01:37+00:00",
+       "flag": null
+      },
+      {
+       "title": "WATCH: Christian McCaffrey scores 50-yard TD vs Chargers on TNF",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaTZaeXlsX1ZqeEo4OHhCbmk5bGxSMHhWYlJSNThjX3ZHQjJhc2xCT2l2VkVWZE5XUmZ2bXlyMEpvZ0EzRUFVLUR2ZWlQRHYzVkNEMHhUM3lvYnRGdjFBT0hjR1p5LW5yZVM4clRoenJRRWNEOXNPZnBoQ3J6MDU1LUlwOGYzOHZ5blVmYXNiUWNXUQ?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-18T01:36+00:00",
+       "flag": null
+      },
+      {
        "title": "49ers Chargers Football",
        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTlNqYnFVekVPZHhQdWxfVldaZGN1Mi0yRnZVa0t3LXFCT0pRY0pOOE9YV0YzUURuRFV5Z3BVd3ljR19wQ2o1UmYwTlhfa2RNejFMNXh4R3dhd1dXaUNUQlBHNVNaWWNjd2hMSUNPbVdoNC1KakdGRThBSUVnb1NYVHpBQ01Ob21MOFZKNTJJRHkzV3drbWlQWk5Hek0ta1lZVTN6aGF3VTlhb1M0ejcyVUxGVjU5dDU0T0hNeWtzb0E?oc=5",
        "source": "chronicleonline.com",
        "published": "2026-12-18T01:33+00:00",
-       "flag": null
-      },
-      {
-       "title": "Thursday Night Football live discussion: 49ers at Chargers",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2NqWHZuRGdONXRsellZRzZ5S0FUdzl2XzZBdHQzanUxeDgzYjFGaG9DNmxKZUVkQzJwaDFtcWNfd1V4UVpBVks1YVYtNlNpZWJIYlQwX19FWVRRR1BtSW5NVzZISGd2YWxoTlZvMjJhd3dpWDhRVk8zcEYxUTBtN2JqMVhrNUhrcEpQSWhsN2ROODdkVGdV?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-18T01:16+00:00",
-       "flag": null
-      },
-      {
-       "title": "San Francisco 49ers vs Los Angeles Chargers Thursday Night Football Open Thread!",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOFZJcVU1MUNnUWhpdGhtWmlsQWV6cTdlM1liMUl4dElESDFQS2NOWEhUZjc1Z05TWWRUR3dYbV9pbG9nSWtVb2wwdzc3eHRDbC0wNlhCdmhicUpyLV8wd1pZMHAzS2ZxaWotd0taYTl0bmw3NnJabUwxM0hUbER1alIzV2FkZw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-18T01:15+00:00",
        "flag": null
       }
      ]
     }
    },
    "why": {
-    "total": {
-     "summary": "The model projects 49.0 total points; the best Under number is 57.5. That's a 8.5 point gap.",
+    "spread": {
+     "summary": "The model has the 49ers by 12.4; the market has the 49ers by 15.5. That's a 3.1 point gap on Chargers +15.5 at DraftKings.",
      "factors": [
       {
        "label": "49ers offense",
@@ -263,7 +265,7 @@
       },
       {
        "label": "Chargers offense",
-       "points": 3.7
+       "points": -3.7
       },
       {
        "label": "Chargers defense",
@@ -271,19 +273,26 @@
       },
       {
        "label": "49ers defense",
-       "points": 1.4
+       "points": -1.4
+      },
+      {
+       "label": "Home field",
+       "points": 0.6
       }
      ],
-     "factor_note": "Points each unit adds to (or takes from) the Under, compared with two average teams.",
+     "factor_note": "How the model gets to its number, in points for the Chargers. Built only from this season's games, opponent-adjusted; pace is 50 plays a side.",
      "reasons": [
       "Model leans are shown so you can see what the numbers say, but they're unproven: in 27 seasons of week-by-week replays, the model's side against the closing line won about 50%.",
-      "The 49ers offense works against the Under by 6.1 points.",
-      "The Chargers offense pushes toward the Under by 3.7 points."
+      "The 49ers offense is better than average, worth 6.1 points against the Chargers.",
+      "The Chargers offense is worse than average, worth 3.7 points against the Chargers.",
+      "The Chargers defense is worse than average, worth 1.8 points against the Chargers.",
+      "The 49ers pass offense (10.0) should beat the Chargers pass defense (3.5).",
+      "The 49ers run offense (8.7) should beat the Chargers run defense (3.2)."
      ],
      "checks": [
       {
        "ok": true,
-       "text": "Model edge of 8.5 points (over the 3-point bar for a model lean)."
+       "text": "Model edge of 3.1 points (over the 3-point bar for a model lean)."
       },
       {
        "ok": false,
@@ -291,11 +300,11 @@
       },
       {
        "ok": null,
-       "text": "Estimated chance to win: 51.3%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
+       "text": "Estimated chance to win: 50.5%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
       },
       {
        "ok": null,
-       "text": "The line has moved 9.7 against this side since it opened."
+       "text": "The line has moved 1.8 against this side since it opened."
       },
       {
        "ok": null,
@@ -303,12 +312,11 @@
       }
      ],
      "risks": [
-      "A 8.5 point gap on an NFL total is far outside what the model gets right. Treat it as a sign the model is missing something.",
       "Recent headlines mention an injury or absence for the 49ers.",
       "Recent headlines mention an injury or absence for the Chargers."
      ],
      "evidence": [
-      "Live this season: 29-20-1 (59%), beating the closing line by -0.0 points on average."
+      "Live this season: 29-35 (45%), beating the closing line by +0.3 points on average."
      ],
      "news": [
       {
@@ -320,11 +328,11 @@
        "team": "49ers"
       },
       {
-       "title": "49ers injury report vs. Chargers: Mike Evans, Deebo Samuel among 4 players questionable with 1 player ruled out",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2xnNkk5MVRyeloxTkE4XzUzMHhNSFEwWjFVMEpYLXFxVVItaGxpZHoxdHR0TUxtZDhmMXp1VXVoTGtmWlQtMEktbDZ6bDVtdjBiRm9seEdRaEVITEhWLUgtV2JwXzhJZHVSeEN4bTUyTzVJSkFSRHcza01lR0UxelJoWC13Z1NUemJaeA?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-17T16:41+00:00",
-       "flag": "injury",
+       "title": "49ers-Chargers: Niners playing prime-time game at Levi\u2019s South",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0V6Q2tpdERWUXhRMXpKTVFrTXV0VG1SWm91YXdEbUFNS2IxRXIwdU5lZ2psOHZOU1B5RG9RcDZ0aWpRMXBRdG01bTZpdzFGWnBuZUg5RkQ0RUczcXp2VVgyV09zWTBqMkt3WG8xN0pRQk5PbXNTdGJ4SHROV0c0dE1nNkxtYkpMRnBmOVRtV3ctSGZsYmdvVU9oc0hmckFVRmNpWlE3S194dw?oc=5",
+       "source": "The Press Democrat",
+       "published": "2026-12-18T01:37+00:00",
+       "flag": null,
        "team": "49ers"
       },
       {
@@ -368,12 +376,111 @@
        "team": "Chargers"
       },
       {
+       "title": "49ers-Chargers: Niners playing prime-time game at Levi\u2019s South",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0V6Q2tpdERWUXhRMXpKTVFrTXV0VG1SWm91YXdEbUFNS2IxRXIwdU5lZ2psOHZOU1B5RG9RcDZ0aWpRMXBRdG01bTZpdzFGWnBuZUg5RkQ0RUczcXp2VVgyV09zWTBqMkt3WG8xN0pRQk5PbXNTdGJ4SHROV0c0dE1nNkxtYkpMRnBmOVRtV3ctSGZsYmdvVU9oc0hmckFVRmNpWlE3S194dw?oc=5",
+       "source": "The Press Democrat",
+       "published": "2026-12-18T01:37+00:00",
+       "flag": null,
+       "team": "Chargers"
+      },
+      {
+       "title": "WATCH: Christian McCaffrey scores 50-yard TD vs Chargers on TNF",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaTZaeXlsX1ZqeEo4OHhCbmk5bGxSMHhWYlJSNThjX3ZHQjJhc2xCT2l2VkVWZE5XUmZ2bXlyMEpvZ0EzRUFVLUR2ZWlQRHYzVkNEMHhUM3lvYnRGdjFBT0hjR1p5LW5yZVM4clRoenJRRWNEOXNPZnBoQ3J6MDU1LUlwOGYzOHZ5blVmYXNiUWNXUQ?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-18T01:36+00:00",
+       "flag": null,
+       "team": "Chargers"
+      },
+      {
        "title": "49ers Chargers Football",
        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTlNqYnFVekVPZHhQdWxfVldaZGN1Mi0yRnZVa0t3LXFCT0pRY0pOOE9YV0YzUURuRFV5Z3BVd3ljR19wQ2o1UmYwTlhfa2RNejFMNXh4R3dhd1dXaUNUQlBHNVNaWWNjd2hMSUNPbVdoNC1KakdGRThBSUVnb1NYVHpBQ01Ob21MOFZKNTJJRHkzV3drbWlQWk5Hek0ta1lZVTN6aGF3VTlhb1M0ejcyVUxGVjU5dDU0T0hNeWtzb0E?oc=5",
        "source": "chronicleonline.com",
        "published": "2026-12-18T01:33+00:00",
        "flag": null,
        "team": "Chargers"
+      }
+     ]
+    },
+    "total": {
+     "summary": "The model projects 49.0 total points; the best Under number is 60.5. That's a 11.5 point gap.",
+     "factors": [
+      {
+       "label": "49ers offense",
+       "points": -6.1
+      },
+      {
+       "label": "Chargers offense",
+       "points": 3.7
+      },
+      {
+       "label": "Chargers defense",
+       "points": -1.8
+      },
+      {
+       "label": "49ers defense",
+       "points": 1.4
+      }
+     ],
+     "factor_note": "Points each unit adds to (or takes from) the Under, compared with two average teams.",
+     "reasons": [
+      "Model leans are shown so you can see what the numbers say, but they're unproven: in 27 seasons of week-by-week replays, the model's side against the closing line won about 50%.",
+      "The 49ers offense works against the Under by 6.1 points.",
+      "The Chargers offense pushes toward the Under by 3.7 points."
+     ],
+     "checks": [
+      {
+       "ok": true,
+       "text": "Model edge of 11.5 points (over the 3-point bar for a model lean)."
+      },
+      {
+       "ok": false,
+       "text": "Matches a pattern that has beaten the closing line over many seasons."
+      },
+      {
+       "ok": null,
+       "text": "Estimated chance to win: 51.7%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
+      },
+      {
+       "ok": null,
+       "text": "The line has moved 13.5 against this side since it opened."
+      },
+      {
+       "ok": null,
+       "text": "Check the official injury report for both starting quarterbacks before betting."
+      }
+     ],
+     "risks": [
+      "A 11.5 point gap on an NFL total is far outside what the model gets right. Treat it as a sign the model is missing something.",
+      "Recent headlines mention an injury or absence for the 49ers.",
+      "Recent headlines mention an injury or absence for the Chargers."
+     ],
+     "evidence": [
+      "Live this season: 29-20-1 (59%), beating the closing line by -0.0 points on average."
+     ],
+     "news": [
+      {
+       "title": "San Francisco 49ers face injury risks with NFL player contract insurance",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWDg5ejVOU2ttbnM1bU5XQno5VEVETVZXOXBjRXJLcWxnazVhbjYydlVlWEVqYmpCbm1LVlNEUi03UTZhamhmRktpSUdzYW5LYUhicHR0NlBIRzVOMkRxMU9XVjBneS10N3FEaE5ZWHVCdDd5Q1RNNlVvUm5OTF9faHZR?oc=5",
+       "source": "Beinsure",
+       "published": "2026-12-17T19:18+00:00",
+       "flag": "injury",
+       "team": "49ers"
+      },
+      {
+       "title": "49ers-Chargers: Niners playing prime-time game at Levi\u2019s South",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0V6Q2tpdERWUXhRMXpKTVFrTXV0VG1SWm91YXdEbUFNS2IxRXIwdU5lZ2psOHZOU1B5RG9RcDZ0aWpRMXBRdG01bTZpdzFGWnBuZUg5RkQ0RUczcXp2VVgyV09zWTBqMkt3WG8xN0pRQk5PbXNTdGJ4SHROV0c0dE1nNkxtYkpMRnBmOVRtV3ctSGZsYmdvVU9oc0hmckFVRmNpWlE3S194dw?oc=5",
+       "source": "The Press Democrat",
+       "published": "2026-12-18T01:37+00:00",
+       "flag": null,
+       "team": "49ers"
+      },
+      {
+       "title": "49ers fans completely take over SoFi Stadium for Chargers game",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ybnhCX0R2OHhmMlI4ejRFam85Nmx0Sl8yaGJVa3VWM25qVGh6S3VUMXlPeEhSWnBMbjFTUm1Qc2FOQUtDWVpnenBtTFRMS2UxamU3S3FlTlYzTWJhSlc2MkRlWHNQVC1CS3lxNm42N2U0NGRoOFVTbk9qY2hJNEU?oc=5",
+       "source": "SFGATE",
+       "published": "2026-12-18T01:24+00:00",
+       "flag": null,
+       "team": "49ers"
       },
       {
        "title": "Thursday Night Football live discussion: 49ers at Chargers",
@@ -381,13 +488,53 @@
        "source": "Yahoo Sports",
        "published": "2026-12-18T01:16+00:00",
        "flag": null,
-       "team": "Chargers"
+       "team": "49ers"
       },
       {
        "title": "San Francisco 49ers vs Los Angeles Chargers Thursday Night Football Open Thread!",
        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOFZJcVU1MUNnUWhpdGhtWmlsQWV6cTdlM1liMUl4dElESDFQS2NOWEhUZjc1Z05TWWRUR3dYbV9pbG9nSWtVb2wwdzc3eHRDbC0wNlhCdmhicUpyLV8wd1pZMHAzS2ZxaWotd0taYTl0bmw3NnJabUwxM0hUbER1alIzV2FkZw?oc=5",
        "source": "Yahoo Sports",
        "published": "2026-12-18T01:15+00:00",
+       "flag": null,
+       "team": "49ers"
+      },
+      {
+       "title": "Chargers veteran makes long-awaited return from injury in primetime matchup vs 49ers",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMm9XQmV5YlZ2elRIOGpZdUE0bkFRZjNwanhDelNhRkFMbUVmWW04V05tR2ttUGQ1ZzBNaHZLMGpRZzNOS2p2RDN0bHBEalRoUVd6Ujc1UHotS25tVWVlbEQtejdPZEJ4SEIzd01lZENyaEVNa2ZzVF9uMUs2VEQ1eFZpQl9kYThIWVR2N2FIX2lsdw?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-17T22:15+00:00",
+       "flag": "injury",
+       "team": "Chargers"
+      },
+      {
+       "title": "This Chargers\u2019 Tre Harris injury update will catch Justin Herbert\u2019s attention for 49ers clash",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXhXVXI1T2d6Mm9kcG02OFlxajRSN1dzSElWZmVMY3RONHpzaUp4R2xwSmlYbEgtV0NRTzE4QzlfUkhEc2dOYkVaQ09Bak5MN0hNcEhFX3Z3OWVkRGhMeWdMdkJDdm1TTmNMbjdmblNpd08zaXppQnhEeS05eVhJc0REVThxMzMydUZsVWZ3?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-17T21:20+00:00",
+       "flag": "injury",
+       "team": "Chargers"
+      },
+      {
+       "title": "49ers-Chargers: Niners playing prime-time game at Levi\u2019s South",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0V6Q2tpdERWUXhRMXpKTVFrTXV0VG1SWm91YXdEbUFNS2IxRXIwdU5lZ2psOHZOU1B5RG9RcDZ0aWpRMXBRdG01bTZpdzFGWnBuZUg5RkQ0RUczcXp2VVgyV09zWTBqMkt3WG8xN0pRQk5PbXNTdGJ4SHROV0c0dE1nNkxtYkpMRnBmOVRtV3ctSGZsYmdvVU9oc0hmckFVRmNpWlE3S194dw?oc=5",
+       "source": "The Press Democrat",
+       "published": "2026-12-18T01:37+00:00",
+       "flag": null,
+       "team": "Chargers"
+      },
+      {
+       "title": "WATCH: Christian McCaffrey scores 50-yard TD vs Chargers on TNF",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaTZaeXlsX1ZqeEo4OHhCbmk5bGxSMHhWYlJSNThjX3ZHQjJhc2xCT2l2VkVWZE5XUmZ2bXlyMEpvZ0EzRUFVLUR2ZWlQRHYzVkNEMHhUM3lvYnRGdjFBT0hjR1p5LW5yZVM4clRoenJRRWNEOXNPZnBoQ3J6MDU1LUlwOGYzOHZ5blVmYXNiUWNXUQ?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-18T01:36+00:00",
+       "flag": null,
+       "team": "Chargers"
+      },
+      {
+       "title": "49ers Chargers Football",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTlNqYnFVekVPZHhQdWxfVldaZGN1Mi0yRnZVa0t3LXFCT0pRY0pOOE9YV0YzUURuRFV5Z3BVd3ljR19wQ2o1UmYwTlhfa2RNejFMNXh4R3dhd1dXaUNUQlBHNVNaWWNjd2hMSUNPbVdoNC1KakdGRThBSUVnb1NYVHpBQ01Ob21MOFZKNTJJRHkzV3drbWlQWk5Hek0ta1lZVTN6aGF3VTlhb1M0ejcyVUxGVjU5dDU0T0hNeWtzb0E?oc=5",
+       "source": "chronicleonline.com",
+       "published": "2026-12-18T01:33+00:00",
        "flag": null,
        "team": "Chargers"
       }
@@ -412,7 +559,7 @@
     "temp": 39,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -505,6 +652,11 @@
      "2026-12-18T01:39Z",
      11.33,
      39.0
+    ],
+    [
+     "2026-12-18T01:58Z",
+     11.33,
+     39.0
     ]
    ],
    "projection": {
@@ -570,7 +722,7 @@
     "temp": 31,
     "short": "Mostly Cloudy",
     "rain": 11,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -656,6 +808,11 @@
     ],
     [
      "2026-12-18T01:39Z",
+     -3.0,
+     56.5
+    ],
+    [
+     "2026-12-18T01:58Z",
      -3.0,
      56.5
     ]
@@ -765,6 +922,13 @@
        "flag": "injury"
       },
       {
+       "title": "Buffalo Bills' Dee Alford sends message after injury designation news",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFBmSU5aaENreDhPNmdHemI5ZFliR2FNMWROOG9peWFfOVlvaUdLVzNmUF9ab3ZUN2ZOcF8tLTFTNHJna09Dc0lqTU0tTUEzMkFrR0NYdTBYYS0tX3FWOGxmSHhiOG5jclMzS3lZRzRneGxyallfanBsRi1GVTRXaWpLVDN3RmpUd1JQUDExYW9HV2t2OHhsT0tKdVpJbFhuNjBBOHhXMGQxYkUzODR0QVNteHMtV3Y3bkVOREJjZ3gxUXdQYTgtb1E3S3FaUFdlc0x5aHN5TQ?oc=5",
+       "source": "Bills Wire",
+       "published": "2026-12-17T12:45+00:00",
+       "flag": "injury"
+      },
+      {
        "title": "Buffalo Bills host Chicago Bears in top game of Week 15 | Pro Football Talk",
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXJ5RGlmMjE0UmhKclJxTkpvRlE3U0F5UUlRUkJrVEVCdHZwdzRIMzdCSXZkUEFZRW9fSWg3alJFOTdEU25nUUVlU3FUMzZGbm5UWWg3TG5sQWNaOXlkVjJGYTAwY2Y5TVVwem43SWlMNzNXRllHZkJuWkhHQ3JoWmloNkNqOFUxOVRSM0IyaUlFdHNETk9kM3o3dzNvQl9SUTF2bnBWbkNKbkk?oc=5",
        "source": "BVM Sports",
@@ -776,13 +940,6 @@
        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZalozSnJqTlJUdzBPdkdOVDFVVnJwV3ZoVlluWVI0WmdMNkxrNHpTQzYxeVIzeFFKUEVZclBlZmNMNnV6RTlSWlQ0NzhSdXZCNTdKVEFMNjZvTzVGTTZrcGpGanBYbFlI?oc=5",
        "source": "NFL.com",
        "published": "2026-12-17T23:09+00:00",
-       "flag": null
-      },
-      {
-       "title": "Bills largely healthy as they prepare to face Chicago",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45ck12OFZPVWZ4akhEa3dPdXV0TlVGMG9mX2lISUR0LTRMMG1vdGJxd2RYR28tSTZiYzJLbGxxbU5BLXNoUzVxN1VSekhpMzl5NF9ZM19zeTdUb1BLUmhFWEtnNTl6dw?oc=5",
-       "source": "Audacy",
-       "published": "2026-12-17T23:03+00:00",
        "flag": null
       }
      ]
@@ -903,6 +1060,14 @@
        "team": "Bills"
       },
       {
+       "title": "Buffalo Bills' Dee Alford sends message after injury designation news",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFBmSU5aaENreDhPNmdHemI5ZFliR2FNMWROOG9peWFfOVlvaUdLVzNmUF9ab3ZUN2ZOcF8tLTFTNHJna09Dc0lqTU0tTUEzMkFrR0NYdTBYYS0tX3FWOGxmSHhiOG5jclMzS3lZRzRneGxyallfanBsRi1GVTRXaWpLVDN3RmpUd1JQUDExYW9HV2t2OHhsT0tKdVpJbFhuNjBBOHhXMGQxYkUzODR0QVNteHMtV3Y3bkVOREJjZ3gxUXdQYTgtb1E3S3FaUFdlc0x5aHN5TQ?oc=5",
+       "source": "Bills Wire",
+       "published": "2026-12-17T12:45+00:00",
+       "flag": "injury",
+       "team": "Bills"
+      },
+      {
        "title": "Buffalo Bills host Chicago Bears in top game of Week 15 | Pro Football Talk",
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXJ5RGlmMjE0UmhKclJxTkpvRlE3U0F5UUlRUkJrVEVCdHZwdzRIMzdCSXZkUEFZRW9fSWg3alJFOTdEU25nUUVlU3FUMzZGbm5UWWg3TG5sQWNaOXlkVjJGYTAwY2Y5TVVwem43SWlMNzNXRllHZkJuWkhHQ3JoWmloNkNqOFUxOVRSM0IyaUlFdHNETk9kM3o3dzNvQl9SUTF2bnBWbkNKbkk?oc=5",
        "source": "BVM Sports",
@@ -915,14 +1080,6 @@
        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZalozSnJqTlJUdzBPdkdOVDFVVnJwV3ZoVlluWVI0WmdMNkxrNHpTQzYxeVIzeFFKUEVZclBlZmNMNnV6RTlSWlQ0NzhSdXZCNTdKVEFMNjZvTzVGTTZrcGpGanBYbFlI?oc=5",
        "source": "NFL.com",
        "published": "2026-12-17T23:09+00:00",
-       "flag": null,
-       "team": "Bills"
-      },
-      {
-       "title": "Bills largely healthy as they prepare to face Chicago",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45ck12OFZPVWZ4akhEa3dPdXV0TlVGMG9mX2lISUR0LTRMMG1vdGJxd2RYR28tSTZiYzJLbGxxbU5BLXNoUzVxN1VSekhpMzl5NF9ZM19zeTdUb1BLUmhFWEtnNTl6dw?oc=5",
-       "source": "Audacy",
-       "published": "2026-12-17T23:03+00:00",
        "flag": null,
        "team": "Bills"
       }
@@ -947,7 +1104,7 @@
     "temp": 53,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -1035,6 +1192,11 @@
      "2026-12-18T01:39Z",
      3.5,
      55.67
+    ],
+    [
+     "2026-12-18T01:58Z",
+     3.5,
+     55.67
     ]
    ],
    "projection": {
@@ -1100,7 +1262,7 @@
     "temp": 38,
     "short": "Partly Sunny",
     "rain": 1,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -1181,6 +1343,11 @@
     ],
     [
      "2026-12-18T01:39Z",
+     -13.5,
+     42.5
+    ],
+    [
+     "2026-12-18T01:58Z",
      -13.5,
      42.5
     ]
@@ -1278,6 +1445,13 @@
      "injury": true,
      "headlines": [
       {
+       "title": "Packers news: Tucker Kraft injury update is good news for 2027 season",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdm82Y1V0dmlwNmdlWXVyU3cyVXBDdWJ1RVBhdFU0ZU01cEgtdmFqeGFaa3h5cmtWTWhYaV95b2txbktGWjdETFFqRHR5ZGNMY1lld25jUElnQWVlSk5ubjIwcjllU0d1MEVHaXJMdkZyekxpYTVJaXR1ejlobXlNM0pDQ3V5Vy0zNEZWZnRwakk3clNXNFdXUGRLb1lkVFJpSW1FdzluaFFyZ3Ix?oc=5",
+       "source": "ClutchPoints",
+       "published": "2026-12-18T01:35+00:00",
+       "flag": "injury"
+      },
+      {
        "title": "Packers\u2019 Christian Watson gets massive injury update for crucial Dolphins game",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmhvWm5oOGlBQjNPVzBUd0R6b3VSeGhuOXVqaG9QQWFrY1kzSFVFcVJIVmdvNG5oMEJubTRyZWJKc1FkQkF5TDl5cFZfQmhEQmF6UXNpX212Wk5KNnBfS2ExZVZMcHJkTGJPVWhHYWJkWmF0UlNyUElZeVBIWktNYWVvSlU3QmtQVEczRVB2Z2RLTXl2?oc=5",
        "source": "Yahoo Sports",
@@ -1303,13 +1477,6 @@
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVEVNWVhsa0ZYaVREU3dwSDdHSThLY2M4SklRVllHdk1nWGRzb2dEN0R6Ti1PLVdCOGJqRVZDaEwycU1vYkI0VUswc0RpQTk0NTg1Wm5nUkQzSGtBUFo2OU90bXFIa3U1em9zeUxFeDlWdk1tMm9CN3N1MTA0N21VTXloZU93a05PNmRvZk14cEpBNnk4?oc=5",
        "source": "Yahoo Sports",
        "published": "2026-12-17T14:30+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Dion Dawkins gives verdict on Micah Parsons after facing Packers star following ACL injury",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHhZLVh5UDhycTlIS0kyVHIzcGI5SFk0ZW5CcjJqMk5tS2pyN0gwZF80eXM3MExIaGE2T09XcVFxQTdYZ1VhWXBrZjdpQkswREtLbUNSX3UyYVZad2hWQnJ5Y3l1Q1NncndpczBiSm1DWFdTNVFWdVBCdm5BZDlNa3ZSNzk0V0dNNmJUdmZR?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-16T10:10+00:00",
        "flag": "injury"
       }
      ]
@@ -1421,6 +1588,14 @@
        "team": "Dolphins"
       },
       {
+       "title": "Packers news: Tucker Kraft injury update is good news for 2027 season",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdm82Y1V0dmlwNmdlWXVyU3cyVXBDdWJ1RVBhdFU0ZU01cEgtdmFqeGFaa3h5cmtWTWhYaV95b2txbktGWjdETFFqRHR5ZGNMY1lld25jUElnQWVlSk5ubjIwcjllU0d1MEVHaXJMdkZyekxpYTVJaXR1ejlobXlNM0pDQ3V5Vy0zNEZWZnRwakk3clNXNFdXUGRLb1lkVFJpSW1FdzluaFFyZ3Ix?oc=5",
+       "source": "ClutchPoints",
+       "published": "2026-12-18T01:35+00:00",
+       "flag": "injury",
+       "team": "Packers"
+      },
+      {
        "title": "Packers\u2019 Christian Watson gets massive injury update for crucial Dolphins game",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmhvWm5oOGlBQjNPVzBUd0R6b3VSeGhuOXVqaG9QQWFrY1kzSFVFcVJIVmdvNG5oMEJubTRyZWJKc1FkQkF5TDl5cFZfQmhEQmF6UXNpX212Wk5KNnBfS2ExZVZMcHJkTGJPVWhHYWJkWmF0UlNyUElZeVBIWktNYWVvSlU3QmtQVEczRVB2Z2RLTXl2?oc=5",
        "source": "Yahoo Sports",
@@ -1449,14 +1624,6 @@
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVEVNWVhsa0ZYaVREU3dwSDdHSThLY2M4SklRVllHdk1nWGRzb2dEN0R6Ti1PLVdCOGJqRVZDaEwycU1vYkI0VUswc0RpQTk0NTg1Wm5nUkQzSGtBUFo2OU90bXFIa3U1em9zeUxFeDlWdk1tMm9CN3N1MTA0N21VTXloZU93a05PNmRvZk14cEpBNnk4?oc=5",
        "source": "Yahoo Sports",
        "published": "2026-12-17T14:30+00:00",
-       "flag": "injury",
-       "team": "Packers"
-      },
-      {
-       "title": "Dion Dawkins gives verdict on Micah Parsons after facing Packers star following ACL injury",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHhZLVh5UDhycTlIS0kyVHIzcGI5SFk0ZW5CcjJqMk5tS2pyN0gwZF80eXM3MExIaGE2T09XcVFxQTdYZ1VhWXBrZjdpQkswREtLbUNSX3UyYVZad2hWQnJ5Y3l1Q1NncndpczBiSm1DWFdTNVFWdVBCdm5BZDlNa3ZSNzk0V0dNNmJUdmZR?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-16T10:10+00:00",
        "flag": "injury",
        "team": "Packers"
       }
@@ -1563,6 +1730,14 @@
        "team": "Dolphins"
       },
       {
+       "title": "Packers news: Tucker Kraft injury update is good news for 2027 season",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdm82Y1V0dmlwNmdlWXVyU3cyVXBDdWJ1RVBhdFU0ZU01cEgtdmFqeGFaa3h5cmtWTWhYaV95b2txbktGWjdETFFqRHR5ZGNMY1lld25jUElnQWVlSk5ubjIwcjllU0d1MEVHaXJMdkZyekxpYTVJaXR1ejlobXlNM0pDQ3V5Vy0zNEZWZnRwakk3clNXNFdXUGRLb1lkVFJpSW1FdzluaFFyZ3Ix?oc=5",
+       "source": "ClutchPoints",
+       "published": "2026-12-18T01:35+00:00",
+       "flag": "injury",
+       "team": "Packers"
+      },
+      {
        "title": "Packers\u2019 Christian Watson gets massive injury update for crucial Dolphins game",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmhvWm5oOGlBQjNPVzBUd0R6b3VSeGhuOXVqaG9QQWFrY1kzSFVFcVJIVmdvNG5oMEJubTRyZWJKc1FkQkF5TDl5cFZfQmhEQmF6UXNpX212Wk5KNnBfS2ExZVZMcHJkTGJPVWhHYWJkWmF0UlNyUElZeVBIWktNYWVvSlU3QmtQVEczRVB2Z2RLTXl2?oc=5",
        "source": "Yahoo Sports",
@@ -1591,14 +1766,6 @@
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVEVNWVhsa0ZYaVREU3dwSDdHSThLY2M4SklRVllHdk1nWGRzb2dEN0R6Ti1PLVdCOGJqRVZDaEwycU1vYkI0VUswc0RpQTk0NTg1Wm5nUkQzSGtBUFo2OU90bXFIa3U1em9zeUxFeDlWdk1tMm9CN3N1MTA0N21VTXloZU93a05PNmRvZk14cEpBNnk4?oc=5",
        "source": "Yahoo Sports",
        "published": "2026-12-17T14:30+00:00",
-       "flag": "injury",
-       "team": "Packers"
-      },
-      {
-       "title": "Dion Dawkins gives verdict on Micah Parsons after facing Packers star following ACL injury",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHhZLVh5UDhycTlIS0kyVHIzcGI5SFk0ZW5CcjJqMk5tS2pyN0gwZF80eXM3MExIaGE2T09XcVFxQTdYZ1VhWXBrZjdpQkswREtLbUNSX3UyYVZad2hWQnJ5Y3l1Q1NncndpczBiSm1DWFdTNVFWdVBCdm5BZDlNa3ZSNzk0V0dNNmJUdmZR?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-16T10:10+00:00",
        "flag": "injury",
        "team": "Packers"
       }
@@ -1704,6 +1871,11 @@
      "2026-12-18T01:39Z",
      -3.33,
      41.5
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -3.33,
+     41.5
     ]
    ],
    "projection": {
@@ -1793,7 +1965,7 @@
      ]
     },
     "Texans": {
-     "qb_alert": false,
+     "qb_alert": true,
      "injury": true,
      "headlines": [
       {
@@ -1890,9 +2062,9 @@
       }
      ],
      "risks": [
+      "Recent headlines mention a quarterback issue for the Texans. Read them below before betting.",
       "Recent headlines mention a quarterback issue for the Jaguars. Read them below before betting.",
-      "A 8.8 point gap with an NFL line is unusually large. It usually means the market knows something the stats don't (an injury, a QB change). Check the injury report.",
-      "Recent headlines mention an injury or absence for the Texans."
+      "A 8.8 point gap with an NFL line is unusually large. It usually means the market knows something the stats don't (an injury, a QB change). Check the injury report."
      ],
      "evidence": [
       "Live this season: 29-35 (45%), beating the closing line by +0.3 points on average."
@@ -2029,8 +2201,8 @@
       }
      ],
      "risks": [
-      "Recent headlines mention a quarterback issue for the Jaguars. Read them below before betting.",
-      "Recent headlines mention an injury or absence for the Texans."
+      "Recent headlines mention a quarterback issue for the Texans. Read them below before betting.",
+      "Recent headlines mention a quarterback issue for the Jaguars. Read them below before betting."
      ],
      "evidence": [
       "Live this season: 29-20-1 (59%), beating the closing line by -0.0 points on average."
@@ -2137,7 +2309,7 @@
     "temp": 42,
     "short": "Sunny",
     "rain": 2,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -2225,6 +2397,11 @@
      "2026-12-18T01:39Z",
      -3.0,
      41.5
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -3.0,
+     41.5
     ]
    ],
    "projection": {
@@ -2290,7 +2467,7 @@
     "temp": 42,
     "short": "Partly Sunny",
     "rain": 2,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -2378,6 +2555,11 @@
      "2026-12-18T01:39Z",
      -2.5,
      39.5
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -2.5,
+     39.5
     ]
    ],
    "projection": {
@@ -2455,18 +2637,18 @@
        "flag": "injury"
       },
       {
-       "title": "Ravens\u2019 John Simpson expects to undergo offseason surgery for injury",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGhOQW9kMnNLS0l5aXVMZDJSM0tseE1weWk4M2RaYVVla195Y2FNVWNjZTNZZTg1eFNRZ0lzR0RBUFRIMC1FVGJVVlhPam8zYi0td19IQnl6Z2pnU3Y4OFVOTXRNRlQ1RVdhM05sX3JQbk8xN1RjM3gwbGw2Umc2dWEySjM?oc=5",
-       "source": "Baltimore Sun",
-       "published": "2026-12-16T23:16+00:00",
-       "flag": "injury"
-      },
-      {
        "title": "TV Map: Many Will Miss Steelers vs. Ravens",
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzNaZF9jSGtySlNTVXJTeUZ4cWNHdE1XeVdxYVJOVTJ3bmJJdkJLWmZlNl9KR0R3YXpBMldPRURoVVJOT0pTeklKV0pINWlQcW5rQmhkdnhKTk5jdG13TzBpRmhwT0g4RE9IS0FoSkphdnVmY1RNcWNUc01NN3ZKcndlVnM?oc=5",
        "source": "Yahoo Sports",
        "published": "2026-12-16T16:49+00:00",
        "flag": "injury"
+      },
+      {
+       "title": "Baltimore Ravens vs Pittsburgh Steelers: previous stats",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMF9xYWJfYm9lV3AxUFlicDBSNGljcDRuNWFISW4tdHNUaFp6SEhWMWdFaFVsN2M1cW5uT2J3bS1ZZGhPdG83VnMwSUlmZzFyRl9XV1NhV0gzdEI5Rkpuc256a0YwTnM5ODI1NjZrUkYwM1BPemVkdGo2N05qZlY2NG1xRG94ZXNx?oc=5",
+       "source": "Diario AS",
+       "published": "2026-12-18T00:17+00:00",
+       "flag": null
       }
      ]
     },
@@ -2601,19 +2783,19 @@
        "team": "Ravens"
       },
       {
-       "title": "Ravens\u2019 John Simpson expects to undergo offseason surgery for injury",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGhOQW9kMnNLS0l5aXVMZDJSM0tseE1weWk4M2RaYVVla195Y2FNVWNjZTNZZTg1eFNRZ0lzR0RBUFRIMC1FVGJVVlhPam8zYi0td19IQnl6Z2pnU3Y4OFVOTXRNRlQ1RVdhM05sX3JQbk8xN1RjM3gwbGw2Umc2dWEySjM?oc=5",
-       "source": "Baltimore Sun",
-       "published": "2026-12-16T23:16+00:00",
-       "flag": "injury",
-       "team": "Ravens"
-      },
-      {
        "title": "TV Map: Many Will Miss Steelers vs. Ravens",
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzNaZF9jSGtySlNTVXJTeUZ4cWNHdE1XeVdxYVJOVTJ3bmJJdkJLWmZlNl9KR0R3YXpBMldPRURoVVJOT0pTeklKV0pINWlQcW5rQmhkdnhKTk5jdG13TzBpRmhwT0g4RE9IS0FoSkphdnVmY1RNcWNUc01NN3ZKcndlVnM?oc=5",
        "source": "Yahoo Sports",
        "published": "2026-12-16T16:49+00:00",
        "flag": "injury",
+       "team": "Ravens"
+      },
+      {
+       "title": "Baltimore Ravens vs Pittsburgh Steelers: previous stats",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMF9xYWJfYm9lV3AxUFlicDBSNGljcDRuNWFISW4tdHNUaFp6SEhWMWdFaFVsN2M1cW5uT2J3bS1ZZGhPdG83VnMwSUlmZzFyRl9XV1NhV0gzdEI5Rkpuc256a0YwTnM5ODI1NjZrUkYwM1BPemVkdGo2N05qZlY2NG1xRG94ZXNx?oc=5",
+       "source": "Diario AS",
+       "published": "2026-12-18T00:17+00:00",
+       "flag": null,
        "team": "Ravens"
       },
       {
@@ -2677,7 +2859,7 @@
     "temp": 63,
     "short": "Partly Sunny",
     "rain": 0,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -2765,6 +2947,11 @@
      "2026-12-18T01:39Z",
      -6.5,
      42.5
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -6.5,
+     42.5
     ]
    ],
    "projection": {
@@ -2830,7 +3017,7 @@
     "temp": 53,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -2916,6 +3103,11 @@
     ],
     [
      "2026-12-18T01:39Z",
+     1.33,
+     48.0
+    ],
+    [
+     "2026-12-18T01:58Z",
      1.33,
      48.0
     ]
@@ -3211,7 +3403,7 @@
     "temp": 48,
     "short": "Mostly Sunny",
     "rain": 0,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -3297,6 +3489,11 @@
     ],
     [
      "2026-12-18T01:39Z",
+     -5.5,
+     41.5
+    ],
+    [
+     "2026-12-18T01:58Z",
      -5.5,
      41.5
     ]
@@ -3445,6 +3642,11 @@
      "2026-12-18T01:39Z",
      5.5,
      43.0
+    ],
+    [
+     "2026-12-18T01:58Z",
+     5.5,
+     43.0
     ]
    ],
    "projection": {
@@ -3498,9 +3700,9 @@
      "headlines": [
       {
        "title": "Jets\u2019 Adonai Mitchell gets notable injury upgrade before Cardinals game",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3NaeU5kSGp2RUdTSHRPQmFYU0EwQWpKaG5Na3Jkb21jWXlhZEUwN1IyNVNfbWFjbWQ3cWd5Z2MxSzNfSzZJVDVySDluc0JfT2d1UzlfNWdxLVZNaHpkMUF6RjFQcTFpUWpZdnI5RnJpSzF3VlA0a3pKcExKU252a1RjZVA3SThPS2RPeUdHWHRxQmRxTlQ3RFFwWHM1blZnZ1B6WlkxODJuQ0FyZ0FQdzhlbw?oc=5",
-       "source": "ClutchPoints",
-       "published": "2026-12-18T00:00+00:00",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSk9kamZDWUNSNm1iWUhTOTIxZDdPd1hkaE12UVh3TldtV1JCTDZfcHhUemIwSjFwaWJQNVN6WTdVbjluaTZ0dllyWnJjVGp1aFJ1dFF4bUE1UURQME1kUkdYSy13Qmx6STlhbVh0RlFwNXAyM2RNc05teWtnVW5mVUZLbklwcFhNR2FfbUtRMA?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-18T00:17+00:00",
        "flag": "injury"
       },
       {
@@ -3526,8 +3728,8 @@
       },
       {
        "title": "Arizona Cardinals have 2 player connections to New York Jets",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZnh1YngwUEVGRWdJN29KamdadC1fV3FoanJIMXJzYkFLRExaWV9fQkJjMkUyYjRpVGlSdVVFOFkyY1hBVXdPR25oem9LemlTSkpNWGVNT3ZJSzFvYjBsSGNTT1d4bThvY2h4blJaY3NCcGFaSnptMHVIOFV2TkQwSmZOTW5fV0MxbDB3T3hieGdNNEFYcXc?oc=5",
-       "source": "Yahoo Sports",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdU41SUh5eFgyaTFJd3pPX0hXOXhuckJYeW51bWtNMGhaRWtZYjR6bDFHZHJ3N2l0N1dneDdaZWJNVjJieldFNGc1b0VCcGVveGpiNVhVUTZrR2pGdnRWVVRvNWFESk54dWVIbVFpRUtWc1Z2NEhIcnJJZGk2Q3hXLXFvU2ZHbDdqT0tOWjUtT1dpTzhpSTlYVmFuaGp3R3RRZzhKYzNaNnhHUUdXVmxrY2FWZ0JueWgtaDRKalVPQmFBbEJQdERZZndNLXROVVBPc3FEYTJDOVhKUQ?oc=5",
+       "source": "USA Today",
        "published": "2026-12-18T00:18+00:00",
        "flag": null
       }
@@ -3635,9 +3837,9 @@
      "news": [
       {
        "title": "Jets\u2019 Adonai Mitchell gets notable injury upgrade before Cardinals game",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3NaeU5kSGp2RUdTSHRPQmFYU0EwQWpKaG5Na3Jkb21jWXlhZEUwN1IyNVNfbWFjbWQ3cWd5Z2MxSzNfSzZJVDVySDluc0JfT2d1UzlfNWdxLVZNaHpkMUF6RjFQcTFpUWpZdnI5RnJpSzF3VlA0a3pKcExKU252a1RjZVA3SThPS2RPeUdHWHRxQmRxTlQ3RFFwWHM1blZnZ1B6WlkxODJuQ0FyZ0FQdzhlbw?oc=5",
-       "source": "ClutchPoints",
-       "published": "2026-12-18T00:00+00:00",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSk9kamZDWUNSNm1iWUhTOTIxZDdPd1hkaE12UVh3TldtV1JCTDZfcHhUemIwSjFwaWJQNVN6WTdVbjluaTZ0dllyWnJjVGp1aFJ1dFF4bUE1UURQME1kUkdYSy13Qmx6STlhbVh0RlFwNXAyM2RNc05teWtnVW5mVUZLbklwcFhNR2FfbUtRMA?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-18T00:17+00:00",
        "flag": "injury",
        "team": "Jets"
       },
@@ -3667,8 +3869,8 @@
       },
       {
        "title": "Arizona Cardinals have 2 player connections to New York Jets",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZnh1YngwUEVGRWdJN29KamdadC1fV3FoanJIMXJzYkFLRExaWV9fQkJjMkUyYjRpVGlSdVVFOFkyY1hBVXdPR25oem9LemlTSkpNWGVNT3ZJSzFvYjBsSGNTT1d4bThvY2h4blJaY3NCcGFaSnptMHVIOFV2TkQwSmZOTW5fV0MxbDB3T3hieGdNNEFYcXc?oc=5",
-       "source": "Yahoo Sports",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdU41SUh5eFgyaTFJd3pPX0hXOXhuckJYeW51bWtNMGhaRWtZYjR6bDFHZHJ3N2l0N1dneDdaZWJNVjJieldFNGc1b0VCcGVveGpiNVhVUTZrR2pGdnRWVVRvNWFESk54dWVIbVFpRUtWc1Z2NEhIcnJJZGk2Q3hXLXFvU2ZHbDdqT0tOWjUtT1dpTzhpSTlYVmFuaGp3R3RRZzhKYzNaNnhHUUdXVmxrY2FWZ0JueWgtaDRKalVPQmFBbEJQdERZZndNLXROVVBPc3FEYTJDOVhKUQ?oc=5",
+       "source": "USA Today",
        "published": "2026-12-18T00:18+00:00",
        "flag": null,
        "team": "Jets"
@@ -3815,6 +4017,11 @@
      "2026-12-18T01:39Z",
      -3.5,
      51.5
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -3.5,
+     51.5
     ]
    ],
    "projection": {
@@ -3959,6 +4166,11 @@
     ],
     [
      "2026-12-18T01:39Z",
+     6.83,
+     45.17
+    ],
+    [
+     "2026-12-18T01:58Z",
      6.83,
      45.17
     ]
@@ -4330,6 +4542,11 @@
      "2026-12-18T01:39Z",
      -4.33,
      44.83
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -4.33,
+     44.83
     ]
    ],
    "projection": {
@@ -4620,7 +4837,7 @@
     "temp": 59,
     "short": "Partly Cloudy",
     "rain": 0,
-    "checked": "2026-12-18T01:39Z"
+    "checked": "2026-12-18T01:58Z"
    },
    "lines": {
     "draftkings": {
@@ -4703,6 +4920,11 @@
      "2026-12-18T01:39Z",
      -10.5,
      37.5
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -10.5,
+     37.5
     ]
    ],
    "projection": {
@@ -4736,7 +4958,7 @@
      "wind": 20.0,
      "moved_against": -1.5,
      "tier": "strong",
-     "note": "Wind forecast of 20 mph, but kickoff is 96 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours."
+     "note": "Wind forecast of 20 mph, but kickoff is 95 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours."
     }
    },
    "best": {
@@ -4751,7 +4973,7 @@
     "wind": 20.0,
     "moved_against": -1.5,
     "tier": "strong",
-    "note": "Wind forecast of 20 mph, but kickoff is 96 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours."
+    "note": "Wind forecast of 20 mph, but kickoff is 95 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours."
    },
    "news": {
     "Patriots": {
@@ -5021,7 +5243,7 @@
       },
       {
        "ok": false,
-       "text": "Forecast read 96 hours before kickoff (LOCK needs 36 or fewer)."
+       "text": "Forecast read 95 hours before kickoff (LOCK needs 36 or fewer)."
       },
       {
        "ok": null,
@@ -5180,6 +5402,11 @@
      "2026-12-18T01:39Z",
      6.5,
      41.0
+    ],
+    [
+     "2026-12-18T01:58Z",
+     6.5,
+     41.0
     ]
    ],
    "projection": {
@@ -5228,7 +5455,7 @@
    },
    "news": {
     "Texans": {
-     "qb_alert": false,
+     "qb_alert": true,
      "injury": true,
      "headlines": [
       {
@@ -5361,8 +5588,8 @@
      ],
      "risks": [
       "Recent headlines mention a quarterback issue for the Eagles. Read them below before betting.",
-      "The Eagles' most recent starter, J.Milton, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
-      "Recent headlines mention an injury or absence for the Texans."
+      "Recent headlines mention a quarterback issue for the Texans. Read them below before betting.",
+      "The Eagles' most recent starter, J.Milton, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts."
      ],
      "evidence": [
       "Live this season: 29-20-1 (59%), beating the closing line by -0.0 points on average."
@@ -5497,6 +5724,11 @@
      "2026-12-18T01:39Z",
      -5.0,
      49.0
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -5.0,
+     49.0
     ]
    ],
    "projection": {
@@ -5583,6 +5815,11 @@
    "history": [
     [
      "2026-12-18T01:39Z",
+     2.5,
+     47.5
+    ],
+    [
+     "2026-12-18T01:58Z",
      2.5,
      47.5
     ]
@@ -5673,6 +5910,11 @@
      "2026-12-18T01:39Z",
      -4.5,
      40.5
+    ],
+    [
+     "2026-12-18T01:58Z",
+     -4.5,
+     40.5
     ]
    ],
    "projection": {
@@ -5722,7 +5964,7 @@
    "why": {}
   }
  ],
- "credits_remaining": 370,
+ "credits_remaining": 368,
  "record": {
   "graded": 149,
   "pending": 17,
@@ -5885,6 +6127,18 @@
   }
  },
  "feed": [
+  {
+   "t": "2026-12-18T01:58Z",
+   "kind": "move",
+   "game": "2026_15_SF_LAC",
+   "text": "Chargers moved +10.67 to +15.33 against the 49ers."
+  },
+  {
+   "t": "2026-12-18T01:58Z",
+   "kind": "move",
+   "game": "2026_15_SF_LAC",
+   "text": "49ers @ Chargers total moved 56.17 to 60."
+  },
   {
    "t": "2026-12-18T01:39Z",
    "kind": "move",
@@ -6233,18 +6487,6 @@
    "kind": "move",
    "game": "2026_14_CHI_MIA",
    "text": "Dolphins moved +15.5 to +16.5 against the Bears."
-  },
-  {
-   "t": "2026-12-07T00:39Z",
-   "kind": "move",
-   "game": "2026_14_DEN_NYJ",
-   "text": "Broncos @ Jets total moved 42.5 to 41."
-  },
-  {
-   "t": "2026-12-07T00:39Z",
-   "kind": "move",
-   "game": "2026_14_HOU_WAS",
-   "text": "Commanders moved +2 to +3.5 against the Texans."
   }
  ]
 }
