@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 149,
-  "pending": 16,
+  "pending": 17,
   "overall": {
    "wins": 81,
    "losses": 67,
@@ -9620,7 +9620,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -2.83
+   "close": -3.33
   },
   "2026_15_BAL_PIT:total": {
    "game": "2026_15_BAL_PIT",
@@ -9847,7 +9847,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -4.5
+   "close": -4.33
   },
   "2026_15_CLE_NYG:total": {
    "game": "2026_15_CLE_NYG",
@@ -10177,7 +10177,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 42.67
+   "close": 42.5
   },
   "2026_15_IND_TEN:total": {
    "game": "2026_15_IND_TEN",
@@ -10287,7 +10287,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.33
+   "close": 43.0
   },
   "2026_15_JAX_HOU:total": {
    "game": "2026_15_JAX_HOU",
@@ -10340,7 +10340,62 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 42.5
+   "close": 41.5
+  },
+  "2026_16_HOU_PHI:total": {
+   "game": "2026_16_HOU_PHI",
+   "week": 16,
+   "start": "2026-12-25T01:15Z",
+   "home": "Eagles",
+   "away": "Texans",
+   "bet": "total",
+   "side": "Over",
+   "line": 40.5,
+   "book": "fanduel",
+   "edge": 3.7,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-18T01:39Z",
+   "projection": {
+    "home": 18.9,
+    "away": 25.3,
+    "total": 44.2
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Eagles offense",
+      "points": -3.9
+     },
+     {
+      "label": "Eagles defense",
+      "points": 1.8
+     },
+     {
+      "label": "Texans offense",
+      "points": 0.6
+     },
+     {
+      "label": "Texans defense",
+      "points": -0.6
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Eagles. Read them below before betting.",
+     "The Eagles' most recent starter, J.Milton, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
+     "Recent headlines mention an injury or absence for the Texans."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 41.0
   }
  }
 }
