@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 149,
-  "pending": 17,
+  "pending": 18,
   "overall": {
    "wins": 81,
    "losses": 67,
@@ -9620,7 +9620,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.33
+   "close": -3.5
   },
   "2026_15_BAL_PIT:total": {
    "game": "2026_15_BAL_PIT",
@@ -9847,7 +9847,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -4.33
+   "close": -4.5
   },
   "2026_15_CLE_NYG:total": {
    "game": "2026_15_CLE_NYG",
@@ -10340,7 +10340,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 41.5
+   "close": 40.5
   },
   "2026_16_HOU_PHI:total": {
    "game": "2026_16_HOU_PHI",
@@ -10396,6 +10396,63 @@
     "news_injury": true
    },
    "close": 41.0
+  },
+  "2026_16_LA_SEA:spread": {
+   "game": "2026_16_LA_SEA",
+   "week": 16,
+   "start": "2026-12-26T01:15Z",
+   "home": "Seahawks",
+   "away": "Rams",
+   "bet": "spread",
+   "side": "Rams",
+   "line": 5.5,
+   "book": "fanduel",
+   "edge": 3.7,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-18T18:40Z",
+   "projection": {
+    "home": 20.8,
+    "away": 19.0,
+    "total": 39.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Seahawks defense",
+      "points": -4.4
+     },
+     {
+      "label": "Rams defense",
+      "points": 3.1
+     },
+     {
+      "label": "Home field",
+      "points": -0.6
+     },
+     {
+      "label": "Rams offense",
+      "points": 0.5
+     },
+     {
+      "label": "Seahawks offense",
+      "points": -0.4
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Rams."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -5.0
   }
  }
 }
