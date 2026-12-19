@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 149,
-  "pending": 20,
+  "pending": 26,
   "overall": {
    "wins": 81,
    "losses": 67,
@@ -9502,7 +9502,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 56.5
+   "close": 56.0
   },
   "2026_15_MIA_GB:spread": {
    "game": "2026_15_MIA_GB",
@@ -9562,7 +9562,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -13.67
+   "close": -13.83
   },
   "2026_15_JAX_HOU:spread": {
    "game": "2026_15_JAX_HOU",
@@ -9620,7 +9620,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.5
+   "close": -3.67
   },
   "2026_15_BAL_PIT:total": {
    "game": "2026_15_BAL_PIT",
@@ -9953,7 +9953,7 @@
     "news_qb": false,
     "news_injury": false
    },
-   "close": 44.83
+   "close": 44.5
   },
   "2026_15_NE_KC:spread": {
    "game": "2026_15_NE_KC",
@@ -10340,7 +10340,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 40.5
+   "close": 40.17
   },
   "2026_16_HOU_PHI:total": {
    "game": "2026_16_HOU_PHI",
@@ -10557,6 +10557,345 @@
      "The Vikings' most recent starter, K.Cousins, isn't the QB who played most of the season (K.Murray). The grades still mostly reflect K.Murray.",
      "Recent headlines mention an injury or absence for the Commanders.",
      "Recent headlines mention an injury or absence for the Vikings."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 43.0
+  },
+  "2026_16_GB_CHI:total": {
+   "game": "2026_16_GB_CHI",
+   "week": 16,
+   "start": "2026-12-25T18:00Z",
+   "home": "Bears",
+   "away": "Packers",
+   "bet": "total",
+   "side": "Under",
+   "line": 49.5,
+   "book": "draftkings",
+   "edge": 2.7,
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-19T18:09Z",
+   "projection": {
+    "home": 24.9,
+    "away": 21.8,
+    "total": 46.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 15.0,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": "Wind forecast of 15 mph, but kickoff is 144 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
+    "factors": [
+     {
+      "label": "Bears offense",
+      "points": -2.2
+     },
+     {
+      "label": "Bears defense",
+      "points": 1.8
+     },
+     {
+      "label": "Packers offense",
+      "points": -0.8
+     },
+     {
+      "label": "Packers defense",
+      "points": 0.7
+     }
+    ],
+    "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "Recent headlines mention an injury or absence for the Packers.",
+     "Recent headlines mention an injury or absence for the Bears."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 49.0
+  },
+  "2026_16_LAC_MIA:spread": {
+   "game": "2026_16_LAC_MIA",
+   "week": 16,
+   "start": "2026-12-27T18:00Z",
+   "home": "Dolphins",
+   "away": "Chargers",
+   "bet": "spread",
+   "side": "Dolphins",
+   "line": 3.5,
+   "book": "draftkings",
+   "edge": 4.3,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-19T18:09Z",
+   "projection": {
+    "home": 21.6,
+    "away": 20.8,
+    "total": 42.4
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": true,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Dolphins offense",
+      "points": -3.8
+     },
+     {
+      "label": "Chargers offense",
+      "points": 3.8
+     },
+     {
+      "label": "Chargers defense",
+      "points": 2.0
+     },
+     {
+      "label": "Dolphins defense",
+      "points": -1.7
+     },
+     {
+      "label": "Home field",
+      "points": 0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Dolphins. Read them below before betting.",
+     "The Dolphins' most recent starter, K.McCord, isn't the QB who played most of the season (M.Willis). The grades still mostly reflect M.Willis.",
+     "Recent headlines mention an injury or absence for the Chargers."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 3.5
+  },
+  "2026_16_ARI_NO:total": {
+   "game": "2026_16_ARI_NO",
+   "week": 16,
+   "start": "2026-12-27T18:00Z",
+   "home": "Saints",
+   "away": "Cardinals",
+   "bet": "total",
+   "side": "Over",
+   "line": 43.5,
+   "book": "draftkings",
+   "edge": 4.3,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-19T18:09Z",
+   "projection": {
+    "home": 25.1,
+    "away": 22.7,
+    "total": 47.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Cardinals defense",
+      "points": 3.3
+     },
+     {
+      "label": "Cardinals offense",
+      "points": -2.4
+     },
+     {
+      "label": "Saints defense",
+      "points": 2.2
+     },
+     {
+      "label": "Saints offense",
+      "points": -1.6
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Saints. Read them below before betting.",
+     "The Saints' most recent starter, S.Rattler, isn't the QB who played most of the season (T.Shough). The grades still mostly reflect T.Shough.",
+     "The Cardinals' most recent starter, K.Slovis, isn't the QB who played most of the season (J.Brissett). The grades still mostly reflect J.Brissett.",
+     "Recent headlines mention an injury or absence for the Cardinals."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 44.0
+  },
+  "2026_16_NE_NYJ:spread": {
+   "game": "2026_16_NE_NYJ",
+   "week": 16,
+   "start": "2026-12-27T18:00Z",
+   "home": "Jets",
+   "away": "Patriots",
+   "bet": "spread",
+   "side": "Patriots",
+   "line": 2.5,
+   "book": "draftkings",
+   "edge": 4.9,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.507,
+   "called": "2026-12-19T18:09Z",
+   "projection": {
+    "home": 21.5,
+    "away": 23.9,
+    "total": 45.4
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jets offense",
+      "points": 1.4
+     },
+     {
+      "label": "Jets defense",
+      "points": 0.8
+     },
+     {
+      "label": "Home field",
+      "points": -0.6
+     },
+     {
+      "label": "Patriots defense",
+      "points": 0.5
+     },
+     {
+      "label": "Patriots offense",
+      "points": 0.3
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Patriots. Read them below before betting.",
+     "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye.",
+     "Recent headlines mention an injury or absence for the Jets."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": -2.5
+  },
+  "2026_16_NE_NYJ:total": {
+   "game": "2026_16_NE_NYJ",
+   "week": 16,
+   "start": "2026-12-27T18:00Z",
+   "home": "Jets",
+   "away": "Patriots",
+   "bet": "total",
+   "side": "Over",
+   "line": 41.5,
+   "book": "draftkings",
+   "edge": 3.9,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-19T18:09Z",
+   "projection": {
+    "home": 21.5,
+    "away": 23.9,
+    "total": 45.4
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jets offense",
+      "points": -1.4
+     },
+     {
+      "label": "Jets defense",
+      "points": 0.8
+     },
+     {
+      "label": "Patriots defense",
+      "points": -0.5
+     },
+     {
+      "label": "Patriots offense",
+      "points": 0.3
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Patriots. Read them below before betting.",
+     "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye.",
+     "Recent headlines mention an injury or absence for the Jets."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 41.5
+  },
+  "2026_16_CAR_PIT:total": {
+   "game": "2026_16_CAR_PIT",
+   "week": 16,
+   "start": "2026-12-27T18:00Z",
+   "home": "Steelers",
+   "away": "Panthers",
+   "bet": "total",
+   "side": "Over",
+   "line": 42.5,
+   "book": "fanduel",
+   "edge": 5.2,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.508,
+   "called": "2026-12-19T18:09Z",
+   "projection": {
+    "home": 24.7,
+    "away": 23.0,
+    "total": 47.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Panthers defense",
+      "points": 2.7
+     },
+     {
+      "label": "Panthers offense",
+      "points": 2.2
+     },
+     {
+      "label": "Steelers defense",
+      "points": -2.2
+     },
+     {
+      "label": "Steelers offense",
+      "points": -1.4
+     }
+    ],
+    "risks": [
+     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Recent headlines mention an injury or absence for the Panthers.",
+     "Recent headlines mention an injury or absence for the Steelers."
     ],
     "news_qb": false,
     "news_injury": true
