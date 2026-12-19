@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 149,
-  "pending": 18,
+  "pending": 20,
   "overall": {
    "wins": 81,
    "losses": 67,
@@ -9562,7 +9562,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -13.5
+   "close": -13.67
   },
   "2026_15_JAX_HOU:spread": {
    "game": "2026_15_JAX_HOU",
@@ -9675,7 +9675,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.5
+   "close": 39.67
   },
   "2026_15_ATL_WAS:spread": {
    "game": "2026_15_ATL_WAS",
@@ -10453,6 +10453,115 @@
     "news_injury": true
    },
    "close": -5.0
+  },
+  "2026_16_CIN_IND:total": {
+   "game": "2026_16_CIN_IND",
+   "week": 16,
+   "start": "2026-12-26T21:30Z",
+   "home": "Colts",
+   "away": "Bengals",
+   "bet": "total",
+   "side": "Under",
+   "line": 51.5,
+   "book": "draftkings",
+   "edge": 3.0,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.504,
+   "called": "2026-12-19T01:55Z",
+   "projection": {
+    "home": 20.6,
+    "away": 27.9,
+    "total": 48.5
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Bengals offense",
+      "points": -3.6
+     },
+     {
+      "label": "Colts offense",
+      "points": 2.6
+     },
+     {
+      "label": "Colts defense",
+      "points": -1.5
+     },
+     {
+      "label": "Bengals defense",
+      "points": 0.3
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Colts. Read them below before betting.",
+     "The Colts' most recent starter, A.Richardson, isn't the QB who played most of the season (D.Jones). The grades still mostly reflect D.Jones."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 51.5
+  },
+  "2026_16_WAS_MIN:total": {
+   "game": "2026_16_WAS_MIN",
+   "week": 16,
+   "start": "2026-12-27T01:00Z",
+   "home": "Vikings",
+   "away": "Commanders",
+   "bet": "total",
+   "side": "Under",
+   "line": 43.5,
+   "book": "draftkings",
+   "edge": 5.3,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.508,
+   "called": "2026-12-19T01:55Z",
+   "projection": {
+    "home": 21.2,
+    "away": 17.0,
+    "total": 38.2
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Vikings defense",
+      "points": 4.6
+     },
+     {
+      "label": "Vikings offense",
+      "points": 2.5
+     },
+     {
+      "label": "Commanders offense",
+      "points": 1.3
+     },
+     {
+      "label": "Commanders defense",
+      "points": -0.3
+     }
+    ],
+    "risks": [
+     "The Vikings' most recent starter, K.Cousins, isn't the QB who played most of the season (K.Murray). The grades still mostly reflect K.Murray.",
+     "Recent headlines mention an injury or absence for the Commanders.",
+     "Recent headlines mention an injury or absence for the Vikings."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 43.0
   }
  }
 }
