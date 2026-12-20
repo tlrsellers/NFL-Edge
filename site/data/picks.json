@@ -1,15 +1,15 @@
 {
  "summary": {
-  "graded": 149,
-  "pending": 28,
+  "graded": 150,
+  "pending": 27,
   "overall": {
    "wins": 81,
-   "losses": 67,
+   "losses": 68,
    "pushes": 1,
-   "win_pct": 0.547,
-   "units": 6.64,
-   "avg_clv": 0.29,
-   "beat_close": 0.517
+   "win_pct": 0.544,
+   "units": 5.64,
+   "avg_clv": 0.26,
+   "beat_close": 0.513
   },
   "by_tier": {
    "spread:model": {
@@ -41,21 +41,21 @@
    },
    "total:all": {
     "wins": 52,
-    "losses": 32,
+    "losses": 33,
     "pushes": 1,
-    "win_pct": 0.619,
-    "units": 15.27,
-    "avg_clv": 0.29,
-    "beat_close": 0.565
+    "win_pct": 0.612,
+    "units": 14.27,
+    "avg_clv": 0.25,
+    "beat_close": 0.558
    },
    "total:model": {
     "wins": 29,
-    "losses": 20,
+    "losses": 21,
     "pushes": 1,
-    "win_pct": 0.592,
-    "units": 6.36,
-    "avg_clv": -0.01,
-    "beat_close": 0.56
+    "win_pct": 0.58,
+    "units": 5.36,
+    "avg_clv": -0.08,
+    "beat_close": 0.549
    },
    "total:lock": {
     "wins": 7,
@@ -121,6 +121,15 @@
     "units": 3.0,
     "avg_clv": 0.71,
     "beat_close": 0.722
+   },
+   "15": {
+    "wins": 0,
+    "losses": 1,
+    "pushes": 0,
+    "win_pct": 0.0,
+    "units": -1.0,
+    "avg_clv": -3.5,
+    "beat_close": 0.0
    },
    "6": {
     "wins": 6,
@@ -9502,7 +9511,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 56.0
+   "close": 56.0,
+   "final": {
+    "home": 34,
+    "away": 28
+   },
+   "margin": -9.5,
+   "result": "loss",
+   "clv": -3.5
   },
   "2026_15_MIA_GB:spread": {
    "game": "2026_15_MIA_GB",
@@ -9788,7 +9804,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 45.17
+   "close": 44.5
   },
   "2026_15_DET_MIN:spread": {
    "game": "2026_15_DET_MIN",
@@ -9847,7 +9863,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -4.33
+   "close": -3.5
   },
   "2026_15_CLE_NYG:total": {
    "game": "2026_15_CLE_NYG",
@@ -9956,7 +9972,7 @@
     "news_qb": false,
     "news_injury": false
    },
-   "close": 44.5
+   "close": 45.5
   },
   "2026_15_NE_KC:spread": {
    "game": "2026_15_NE_KC",
@@ -10023,25 +10039,25 @@
    "away": "Patriots",
    "bet": "total",
    "side": "Under",
-   "line": 39.0,
+   "line": 37.0,
    "book": "bovada",
-   "edge": -5.9,
-   "tier": "strong",
+   "edge": -7.9,
+   "tier": "lock",
    "pattern": "wind15",
    "cover": 0.57,
-   "called": "2026-12-16T06:54Z",
+   "called": "2026-12-20T18:11Z",
    "projection": {
-    "home": 25.0,
-    "away": 19.9,
+    "home": 24.9,
+    "away": 20.0,
     "total": 44.9
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 15.0,
+    "wind": 20.0,
     "side_is_home": null,
-    "moved_against": -0.3,
-    "note": "Wind forecast of 15 mph, but kickoff is 138 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
+    "moved_against": -2.3,
+    "note": null,
     "factors": [
      {
       "label": "Chiefs defense",
@@ -10069,7 +10085,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 37.5
+   "close": 36.67
   },
   "2026_15_MIA_GB:total": {
    "game": "2026_15_MIA_GB",
@@ -10290,7 +10306,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.17
+   "close": 43.0
   },
   "2026_15_JAX_HOU:total": {
    "game": "2026_15_JAX_HOU",
@@ -10398,7 +10414,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 41.0
+   "close": 39.5
   },
   "2026_16_LA_SEA:spread": {
    "game": "2026_16_LA_SEA",
@@ -10509,7 +10525,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 51.5
+   "close": 52.0
   },
   "2026_16_WAS_MIN:total": {
    "game": "2026_16_WAS_MIN",
@@ -10619,7 +10635,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 49.0
+   "close": 49.5
   },
   "2026_16_LAC_MIA:spread": {
    "game": "2026_16_LAC_MIA",
