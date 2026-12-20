@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 149,
-  "pending": 26,
+  "pending": 28,
   "overall": {
    "wins": 81,
    "losses": 67,
@@ -9562,7 +9562,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -13.83
+   "close": -13.5
   },
   "2026_15_JAX_HOU:spread": {
    "game": "2026_15_JAX_HOU",
@@ -9620,7 +9620,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -3.67
+   "close": -4.0
   },
   "2026_15_BAL_PIT:total": {
    "game": "2026_15_BAL_PIT",
@@ -9675,7 +9675,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.67
+   "close": 40.33
   },
   "2026_15_ATL_WAS:spread": {
    "game": "2026_15_ATL_WAS",
@@ -9734,7 +9734,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -5.5
+   "close": -5.33
   },
   "2026_15_DEN_LV:total": {
    "game": "2026_15_DEN_LV",
@@ -9847,7 +9847,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -4.5
+   "close": -4.33
   },
   "2026_15_CLE_NYG:total": {
    "game": "2026_15_CLE_NYG",
@@ -9856,49 +9856,52 @@
    "home": "Giants",
    "away": "Browns",
    "bet": "total",
-   "side": "Over",
-   "line": 38.5,
+   "side": "Under",
+   "line": 41.5,
    "book": "draftkings",
-   "edge": 3.5,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.505,
-   "called": "2026-12-14T04:52Z",
+   "edge": -1.4,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-20T01:43Z",
    "projection": {
     "home": 21.9,
-    "away": 20.1,
-    "total": 42.0
+    "away": 21.0,
+    "total": 42.9
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 6.0,
+    "wind": 12.0,
     "side_is_home": null,
-    "moved_against": 2.2,
+    "moved_against": 0.5,
     "note": null,
     "factors": [
      {
       "label": "Browns offense",
-      "points": -2.9
+      "points": 2.6
      },
      {
       "label": "Browns defense",
-      "points": -1.1
+      "points": 1.3
      },
      {
       "label": "Giants defense",
-      "points": 0.3
+      "points": -0.7
      },
      {
       "label": "Giants offense",
-      "points": -0.1
+      "points": 0.3
      }
     ],
     "risks": [
+     "Recent headlines mention a quarterback issue for the Giants. Read them below before betting.",
+     "Recent headlines mention a quarterback issue for the Browns. Read them below before betting.",
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
      "The Browns' most recent starter, S.Sanders, isn't the QB who played most of the season (D.Watson). The grades still mostly reflect D.Watson."
     ],
-    "news_qb": false,
-    "news_injury": false
+    "news_qb": true,
+    "news_injury": true
    },
    "close": 41.5
   },
@@ -10122,7 +10125,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 42.5
+   "close": 43.5
   },
   "2026_15_NO_TB:total": {
    "game": "2026_15_NO_TB",
@@ -10233,7 +10236,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 48.0
+   "close": 47.67
   },
   "2026_15_NYJ_ARI:total": {
    "game": "2026_15_NYJ_ARI",
@@ -10287,7 +10290,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.0
+   "close": 43.17
   },
   "2026_15_JAX_HOU:total": {
    "game": "2026_15_JAX_HOU",
@@ -10340,7 +10343,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 40.17
+   "close": 40.5
   },
   "2026_16_HOU_PHI:total": {
    "game": "2026_16_HOU_PHI",
@@ -10901,6 +10904,119 @@
     "news_injury": true
    },
    "close": 43.0
+  },
+  "2026_16_TEN_LV:total": {
+   "game": "2026_16_TEN_LV",
+   "week": 16,
+   "start": "2026-12-27T21:05Z",
+   "home": "Raiders",
+   "away": "Titans",
+   "bet": "total",
+   "side": "Over",
+   "line": 49.5,
+   "book": "draftkings",
+   "edge": 3.6,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-20T01:43Z",
+   "projection": {
+    "home": 27.3,
+    "away": 25.8,
+    "total": 53.1
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Raiders defense",
+      "points": 4.5
+     },
+     {
+      "label": "Titans defense",
+      "points": 3.8
+     },
+     {
+      "label": "Titans offense",
+      "points": -1.5
+     },
+     {
+      "label": "Raiders offense",
+      "points": 0.1
+     }
+    ],
+    "risks": [
+     "The Raiders' most recent starter, F.Mendoza, isn't the QB who played most of the season (K.Cousins). The grades still mostly reflect K.Cousins.",
+     "Recent headlines mention an injury or absence for the Titans.",
+     "Recent headlines mention an injury or absence for the Raiders."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 49.5
+  },
+  "2026_16_JAX_DAL:spread": {
+   "game": "2026_16_JAX_DAL",
+   "week": 16,
+   "start": "2026-12-28T01:20Z",
+   "home": "Cowboys",
+   "away": "Jaguars",
+   "bet": "spread",
+   "side": "Jaguars",
+   "line": -3.5,
+   "book": "draftkings",
+   "edge": 4.3,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-20T01:43Z",
+   "projection": {
+    "home": 22.8,
+    "away": 30.6,
+    "total": 53.4
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Cowboys defense",
+      "points": 4.7
+     },
+     {
+      "label": "Jaguars defense",
+      "points": 4.0
+     },
+     {
+      "label": "Cowboys offense",
+      "points": -3.4
+     },
+     {
+      "label": "Jaguars offense",
+      "points": 3.0
+     },
+     {
+      "label": "Home field",
+      "points": -0.6
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Jaguars. Read them below before betting.",
+     "Recent headlines mention an injury or absence for the Cowboys."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 3.5
   }
  }
 }
