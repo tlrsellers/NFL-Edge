@@ -1,13 +1,13 @@
 {
  "summary": {
-  "graded": 159,
+  "graded": 161,
   "pending": 18,
   "overall": {
-   "wins": 87,
+   "wins": 89,
    "losses": 71,
    "pushes": 1,
-   "win_pct": 0.551,
-   "units": 8.09,
+   "win_pct": 0.556,
+   "units": 9.91,
    "avg_clv": 0.23,
    "beat_close": 0.509
   },
@@ -40,22 +40,22 @@
     "beat_close": 0.5
    },
    "total:all": {
-    "wins": 56,
+    "wins": 58,
     "losses": 35,
     "pushes": 1,
-    "win_pct": 0.615,
-    "units": 15.91,
+    "win_pct": 0.624,
+    "units": 17.73,
     "avg_clv": 0.24,
     "beat_close": 0.543
    },
    "total:model": {
-    "wins": 29,
+    "wins": 31,
     "losses": 23,
     "pushes": 1,
-    "win_pct": 0.558,
-    "units": 3.36,
-    "avg_clv": -0.05,
-    "beat_close": 0.547
+    "win_pct": 0.574,
+    "units": 5.18,
+    "avg_clv": -0.03,
+    "beat_close": 0.545
    },
    "total:lock": {
     "wins": 7,
@@ -123,13 +123,13 @@
     "beat_close": 0.722
    },
    "15": {
-    "wins": 6,
+    "wins": 8,
     "losses": 4,
     "pushes": 0,
-    "win_pct": 0.6,
-    "units": 1.45,
-    "avg_clv": -0.68,
-    "beat_close": 0.4
+    "win_pct": 0.667,
+    "units": 3.27,
+    "avg_clv": -0.5,
+    "beat_close": 0.417
    },
    "6": {
     "wins": 6,
@@ -9832,7 +9832,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 44.5
+   "close": 44.5,
+   "final": {
+    "home": 30,
+    "away": 31
+   },
+   "margin": 17.5,
+   "result": "win",
+   "clv": 1.0
   },
   "2026_15_DET_MIN:spread": {
    "game": "2026_15_DET_MIN",
@@ -10120,7 +10127,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 36.67
+   "close": 37.0
   },
   "2026_15_MIA_GB:total": {
    "game": "2026_15_MIA_GB",
@@ -10362,7 +10369,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.33
+   "close": 43.33,
+   "final": {
+    "home": 14,
+    "away": 35
+   },
+   "margin": 5.5,
+   "result": "win",
+   "clv": -0.2
   },
   "2026_15_JAX_HOU:total": {
    "game": "2026_15_JAX_HOU",
@@ -10477,7 +10491,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 39.5
+   "close": 37.5
   },
   "2026_16_LA_SEA:spread": {
    "game": "2026_16_LA_SEA",
@@ -10588,7 +10602,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 52.0
+   "close": 53.0
   },
   "2026_16_WAS_MIN:total": {
    "game": "2026_16_WAS_MIN",
@@ -10698,7 +10712,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 49.5
+   "close": 48.0
   },
   "2026_16_LAC_MIA:spread": {
    "game": "2026_16_LAC_MIA",
@@ -10757,7 +10771,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 3.5
+   "close": 4.0
   },
   "2026_16_ARI_NO:total": {
    "game": "2026_16_ARI_NO",
@@ -10813,7 +10827,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 44.0
+   "close": 45.0
   },
   "2026_16_NE_NYJ:spread": {
    "game": "2026_16_NE_NYJ",
@@ -10872,7 +10886,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -2.5
+   "close": -3.0
   },
   "2026_16_NE_NYJ:total": {
    "game": "2026_16_NE_NYJ",
@@ -10927,7 +10941,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 41.5
+   "close": 40.5
   },
   "2026_16_CAR_PIT:total": {
    "game": "2026_16_CAR_PIT",
@@ -10982,7 +10996,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 43.0
+   "close": 43.5
   },
   "2026_16_TEN_LV:total": {
    "game": "2026_16_TEN_LV",
@@ -11037,7 +11051,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 49.5
+   "close": 51.5
   },
   "2026_16_JAX_DAL:spread": {
    "game": "2026_16_JAX_DAL",
@@ -11096,6 +11110,120 @@
     "news_injury": true
    },
    "close": 3.5
+  },
+  "2026_16_CLE_BAL:total": {
+   "game": "2026_16_CLE_BAL",
+   "week": 16,
+   "start": "2026-12-27T18:00Z",
+   "home": "Ravens",
+   "away": "Browns",
+   "bet": "total",
+   "side": "Over",
+   "line": 39.5,
+   "book": "fanduel",
+   "edge": 4.1,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-21T01:52Z",
+   "projection": {
+    "home": 21.8,
+    "away": 21.8,
+    "total": 43.6
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 2.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Browns offense",
+      "points": -2.6
+     },
+     {
+      "label": "Ravens defense",
+      "points": 1.5
+     },
+     {
+      "label": "Browns defense",
+      "points": -1.3
+     },
+     {
+      "label": "Ravens offense",
+      "points": -0.4
+     }
+    ],
+    "risks": [
+     "The Browns' most recent starter, S.Sanders, isn't the QB who played most of the season (D.Watson). The grades still mostly reflect D.Watson.",
+     "Recent headlines mention an injury or absence for the Browns.",
+     "Recent headlines mention an injury or absence for the Ravens."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 40.0
+  },
+  "2026_16_CAR_PIT:spread": {
+   "game": "2026_16_CAR_PIT",
+   "week": 16,
+   "start": "2026-12-27T18:00Z",
+   "home": "Steelers",
+   "away": "Panthers",
+   "bet": "spread",
+   "side": "Steelers",
+   "line": 2.5,
+   "book": "fanduel",
+   "edge": 4.2,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-21T01:52Z",
+   "projection": {
+    "home": 24.7,
+    "away": 23.0,
+    "total": 47.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": true,
+    "moved_against": 4.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Panthers defense",
+      "points": 2.7
+     },
+     {
+      "label": "Panthers offense",
+      "points": -2.2
+     },
+     {
+      "label": "Steelers defense",
+      "points": 2.2
+     },
+     {
+      "label": "Steelers offense",
+      "points": -1.4
+     },
+     {
+      "label": "Home field",
+      "points": 0.6
+     }
+    ],
+    "risks": [
+     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Recent headlines mention an injury or absence for the Panthers.",
+     "Recent headlines mention an injury or absence for the Steelers."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 2.0
   }
  }
 }
