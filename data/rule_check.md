@@ -6,9 +6,9 @@ Every NFL game since 1999, settled against the closing line at -110 (52.4% break
 
 | Rule | Status | Since 1999 | Last 5 seasons | Last 3 seasons | Seasons above 52.4% | Live this season |
 |---|---|---|---|---|---|---|
-| LOCK: Under, outdoor wind 15+ mph | 🟡 YELLOW | 371-279 (57.1%) | 36-25 (59.0%) | 18-17 (51.4%) | 15 of 27 | 7-5 (58.3%) |
+| LOCK: Under, outdoor wind 15+ mph | 🟡 YELLOW | 371-279 (57.1%) | 36-25 (59.0%) | 18-17 (51.4%) | 15 of 27 | 8-6 (57.1%) |
 | Strong: playoff underdog the model likes | 🟡 YELLOW | 136-109 (55.5%) | 21-15 (58.3%) | 9-9 (50.0%) | 16 of 27 | no bets |
-| Lean: Under, outdoor wind 10-14 mph | 🟡 YELLOW | 605-528 (53.4%) | 85-65 (56.7%) | 40-41 (49.4%) | 16 of 28 | 16-7 (69.6%) |
+| Lean: Under, outdoor wind 10-14 mph | 🟡 YELLOW | 605-528 (53.4%) | 85-65 (56.7%) | 40-41 (49.4%) | 16 of 28 | 19-7 (73.1%) |
 
 - **LOCK: Under, outdoor wind 15+ mph**: The last 3 seasons are under break-even. Worth watching, not yet a reason to change.
 - **Strong: playoff underdog the model likes**: Profitable long-run, but the sample is small enough that it could be luck. Keep it at a lower tier and watch it.
