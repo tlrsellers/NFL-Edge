@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 165,
-  "pending": 16,
+  "pending": 17,
   "overall": {
    "wins": 91,
    "losses": 73,
@@ -10473,53 +10473,55 @@
    "home": "Eagles",
    "away": "Texans",
    "bet": "total",
-   "side": "Over",
-   "line": 40.5,
-   "book": "fanduel",
-   "edge": 3.7,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.506,
-   "called": "2026-12-18T01:39Z",
+   "side": "Under",
+   "line": 36.5,
+   "book": "draftkings",
+   "edge": -7.2,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-22T20:15Z",
    "projection": {
     "home": 18.9,
-    "away": 25.3,
-    "total": 44.2
+    "away": 24.8,
+    "total": 43.7
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": null,
+    "wind": 10.0,
     "side_is_home": null,
-    "moved_against": 0.5,
+    "moved_against": -5.0,
     "note": null,
     "factors": [
      {
       "label": "Eagles offense",
-      "points": -3.9
+      "points": 3.5
      },
      {
       "label": "Eagles defense",
-      "points": 1.8
-     },
-     {
-      "label": "Texans offense",
-      "points": 0.6
+      "points": -1.9
      },
      {
       "label": "Texans defense",
-      "points": -0.6
+      "points": 1.0
+     },
+     {
+      "label": "Texans offense",
+      "points": -0.1
      }
     ],
     "risks": [
      "Recent headlines mention a quarterback issue for the Eagles. Read them below before betting.",
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "95% chance of rain, which also tends to slow scoring.",
      "The Eagles' most recent starter, J.Milton, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
      "Recent headlines mention an injury or absence for the Texans."
     ],
     "news_qb": true,
     "news_injury": true
    },
-   "close": 36.83
+   "close": 36.5
   },
   "2026_16_LA_SEA:spread": {
    "game": "2026_16_LA_SEA",
@@ -10685,7 +10687,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 41.5
+   "close": 42.33
   },
   "2026_16_GB_CHI:total": {
    "game": "2026_16_GB_CHI",
@@ -10740,7 +10742,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 49.67
+   "close": 48.5
   },
   "2026_16_LAC_MIA:spread": {
    "game": "2026_16_LAC_MIA",
@@ -10799,7 +10801,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 4.33
+   "close": 4.0
   },
   "2026_16_ARI_NO:total": {
    "game": "2026_16_ARI_NO",
@@ -10855,7 +10857,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 44.5
+   "close": 44.67
   },
   "2026_16_NE_NYJ:spread": {
    "game": "2026_16_NE_NYJ",
@@ -10914,7 +10916,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -3.0
+   "close": -2.17
   },
   "2026_16_NE_NYJ:total": {
    "game": "2026_16_NE_NYJ",
@@ -11192,7 +11194,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 40.67
+   "close": 41.0
   },
   "2026_16_CAR_PIT:spread": {
    "game": "2026_16_CAR_PIT",
@@ -11305,7 +11307,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 52.0
+   "close": 52.67
   },
   "2026_16_LAC_MIA:total": {
    "game": "2026_16_LAC_MIA",
@@ -11361,6 +11363,59 @@
     "news_injury": true
    },
    "close": 41.33
+  },
+  "2026_16_SF_KC:total": {
+   "game": "2026_16_SF_KC",
+   "week": 16,
+   "start": "2026-12-27T21:25Z",
+   "home": "Chiefs",
+   "away": "49ers",
+   "bet": "total",
+   "side": "Over",
+   "line": 46.5,
+   "book": "draftkings",
+   "edge": 3.0,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.504,
+   "called": "2026-12-22T20:15Z",
+   "projection": {
+    "home": 23.5,
+    "away": 26.0,
+    "total": 49.5
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 5.0,
+    "side_is_home": null,
+    "moved_against": 1.7,
+    "note": null,
+    "factors": [
+     {
+      "label": "49ers offense",
+      "points": 6.2
+     },
+     {
+      "label": "Chiefs defense",
+      "points": -3.0
+     },
+     {
+      "label": "Chiefs offense",
+      "points": 1.7
+     },
+     {
+      "label": "49ers defense",
+      "points": -1.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the 49ers."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 46.83
   }
  }
 }
