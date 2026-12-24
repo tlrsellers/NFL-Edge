@@ -10521,7 +10521,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 35.5
+   "close": 35.67
   },
   "2026_16_LA_SEA:spread": {
    "game": "2026_16_LA_SEA",
@@ -10632,7 +10632,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 53.67
+   "close": 53.33
   },
   "2026_16_WAS_MIN:total": {
    "game": "2026_16_WAS_MIN",
@@ -10687,7 +10687,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 42.33
+   "close": 42.67
   },
   "2026_16_GB_CHI:total": {
    "game": "2026_16_GB_CHI",
@@ -10697,41 +10697,41 @@
    "away": "Packers",
    "bet": "total",
    "side": "Under",
-   "line": 49.5,
+   "line": 48.5,
    "book": "draftkings",
-   "edge": 2.7,
-   "tier": "strong",
+   "edge": 1.2,
+   "tier": "lock",
    "pattern": "wind15",
    "cover": 0.57,
-   "called": "2026-12-19T18:09Z",
+   "called": "2026-12-24T19:49Z",
    "projection": {
-    "home": 24.9,
-    "away": 21.8,
-    "total": 46.8
+    "home": 25.0,
+    "away": 22.3,
+    "total": 47.3
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 15.0,
+    "wind": 20.0,
     "side_is_home": null,
-    "moved_against": 0.0,
-    "note": "Wind forecast of 15 mph, but kickoff is 144 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
+    "moved_against": -0.7,
+    "note": null,
     "factors": [
      {
       "label": "Bears offense",
-      "points": -2.2
+      "points": -2.6
      },
      {
       "label": "Bears defense",
-      "points": 1.8
-     },
-     {
-      "label": "Packers offense",
-      "points": -0.8
+      "points": 1.5
      },
      {
       "label": "Packers defense",
-      "points": 0.7
+      "points": 1.0
+     },
+     {
+      "label": "Packers offense",
+      "points": -1.0
      }
     ],
     "risks": [
@@ -10916,7 +10916,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -2.5
+   "close": -2.83
   },
   "2026_16_NE_NYJ:total": {
    "game": "2026_16_NE_NYJ",
@@ -11362,7 +11362,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 41.5
+   "close": 42.0
   },
   "2026_16_SF_KC:total": {
    "game": "2026_16_SF_KC",
