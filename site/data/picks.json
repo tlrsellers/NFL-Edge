@@ -1,15 +1,15 @@
 {
  "summary": {
-  "graded": 165,
-  "pending": 17,
+  "graded": 166,
+  "pending": 16,
   "overall": {
-   "wins": 91,
+   "wins": 92,
    "losses": 73,
    "pushes": 1,
-   "win_pct": 0.555,
-   "units": 9.73,
+   "win_pct": 0.558,
+   "units": 10.64,
    "avg_clv": 0.22,
-   "beat_close": 0.509
+   "beat_close": 0.512
   },
   "by_tier": {
    "spread:model": {
@@ -31,22 +31,22 @@
     "beat_close": 0.449
    },
    "total:lean": {
-    "wins": 19,
+    "wins": 20,
     "losses": 7,
     "pushes": 0,
-    "win_pct": 0.731,
-    "units": 10.27,
+    "win_pct": 0.741,
+    "units": 11.18,
     "avg_clv": 0.77,
-    "beat_close": 0.5
+    "beat_close": 0.519
    },
    "total:all": {
-    "wins": 58,
+    "wins": 59,
     "losses": 37,
     "pushes": 1,
-    "win_pct": 0.611,
-    "units": 15.73,
+    "win_pct": 0.615,
+    "units": 16.64,
     "avg_clv": 0.25,
-    "beat_close": 0.552
+    "beat_close": 0.557
    },
    "total:model": {
     "wins": 31,
@@ -130,6 +130,15 @@
     "units": 3.09,
     "avg_clv": -0.39,
     "beat_close": 0.438
+   },
+   "16": {
+    "wins": 1,
+    "losses": 0,
+    "pushes": 0,
+    "win_pct": 1.0,
+    "units": 0.91,
+    "avg_clv": 0.8,
+    "beat_close": 1.0
    },
    "6": {
     "wins": 6,
@@ -10521,7 +10530,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 35.67
+   "close": 35.67,
+   "final": {
+    "home": 13,
+    "away": 17
+   },
+   "margin": 6.5,
+   "result": "win",
+   "clv": 0.8
   },
   "2026_16_LA_SEA:spread": {
    "game": "2026_16_LA_SEA",
@@ -11307,7 +11323,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 52.5
+   "close": 53.0
   },
   "2026_16_LAC_MIA:total": {
    "game": "2026_16_LAC_MIA",
