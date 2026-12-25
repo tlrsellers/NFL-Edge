@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:43Z",
+ "updated": "2026-12-25T02:54Z",
  "week": 16,
  "season": 2026,
  "sample": false,
@@ -19,20 +19,20 @@
    "weather": null,
    "lines": {
     "draftkings": {
-     "spread_home": 6.5,
-     "spread_home_price": -129,
+     "spread_home": 7.5,
+     "spread_home_price": -130,
      "spread_away_price": -102,
-     "total": 30.5,
-     "over_price": -123,
-     "under_price": -107
+     "total": 31.5,
+     "over_price": -116,
+     "under_price": -113
     },
     "fanduel": {
      "spread_home": 6.5,
-     "spread_home_price": -132,
-     "spread_away_price": 100,
-     "total": 30.5,
-     "over_price": -132,
-     "under_price": 100
+     "spread_home_price": -110,
+     "spread_away_price": -118,
+     "total": 32.5,
+     "over_price": -108,
+     "under_price": -122
     },
     "bovada": {
      "spread_home": 6.5,
@@ -138,6 +138,11 @@
      "2026-12-25T02:43Z",
      6.5,
      30.83
+    ],
+    [
+     "2026-12-25T02:54Z",
+     6.83,
+     31.83
     ]
    ],
    "projection": {
@@ -150,45 +155,52 @@
     "spread": {
      "bet": "spread",
      "side": "Eagles",
-     "line": 6.5,
+     "line": 7.5,
      "book": "draftkings",
-     "edge": 0.6,
-     "label": "Eagles +6.5",
-     "cover": 0.501,
+     "edge": 1.6,
+     "label": "Eagles +7.5",
+     "cover": 0.502,
      "tier": "pass",
-     "moved_against": 0.0,
+     "moved_against": 0.3,
      "pattern": null
     },
     "total": {
      "bet": "total",
      "side": "Over",
-     "line": 30.5,
+     "line": 31.5,
      "book": "draftkings",
-     "edge": 13.2,
-     "label": "Over 30.5",
-     "cover": 0.52,
+     "edge": 12.2,
+     "label": "Over 31.5",
+     "cover": 0.518,
      "pattern": null,
      "tier": "model",
-     "moved_against": 10.7
+     "moved_against": 9.7
     }
    },
    "best": {
     "bet": "total",
     "side": "Over",
-    "line": 30.5,
+    "line": 31.5,
     "book": "draftkings",
-    "edge": 13.2,
-    "label": "Over 30.5",
-    "cover": 0.52,
+    "edge": 12.2,
+    "label": "Over 31.5",
+    "cover": 0.518,
     "pattern": null,
     "tier": "model",
-    "moved_against": 10.7
+    "moved_against": 9.7
    },
    "news": {
     "Texans": {
      "qb_alert": false,
      "injury": true,
      "headlines": [
+      {
+       "title": "Eagles vs. Texans: Live score updates, highlights, injury news",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnhPRzRUOXBTNzYwY0p2eDVMS21VcVBoTXZET01vNE9iZk5jaktuOGtfakFHeUtXZXZ1TDBnVTZHMmlBYmZJM2JRVms2WnA2cEh1eU5ZLVRTNzY1S2NmbEZlVU9tRXZpckdaTHlKOExGbXZtNFR6aDlKWjR3dzN6TDd6ekdiRGc?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-25T01:06+00:00",
+       "flag": "injury"
+      },
       {
        "title": "Texans versus Eagles Week 16: How to watch, injury news, top storylines, predictions",
        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlxRVItMXR5bTZ1WDMzSkU3eXlJZFozS1VHSTVER0U4SlEtLTBsdjBETGJnOHhUeE5rbG5WcDd3ODM3Nm5SdUE0bjFzTnoxeGxpbGpBYnR4Vm9jbV9MUkxsUHZ0aVB4NnpwRWFodTgtQXBKTnJ4UVlfaExDNWx0cXFseHQ0ei1aaUNGRl8tRERfT0tYOHE5eVVOTjhMRjBESXV6Uw?oc=5",
@@ -216,13 +228,6 @@
        "source": "Yahoo Sports",
        "published": "2026-12-25T02:00+00:00",
        "flag": null
-      },
-      {
-       "title": "WATCH: Texans strike first vs Eagles with toe-tap TD from TE Moreau",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNC1BUmdlZ1hnTjB5ZmVKRFNhczRvUTNNVDVsdmw2VmtWMGJ3Q0FxSURMVUVOLW1Ud3FZdkNnRWRxRlV6UHhJbTZGcGUxR3VQc3NiZHlrWWZMNlhQVjd2SHpISjNVQUtXQmtXRk1EWEVzYWxWeWtRMGVwMG8zM28zcVRtYzhFWWU2?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-25T01:58+00:00",
-       "flag": null
       }
      ]
     },
@@ -238,10 +243,17 @@
        "flag": "injury"
       },
       {
-       "title": "Eagles vs. Texans injury report: Tanner McKee starts, Saquon Barkley done for the year as Tank Dell stays questionable",
-       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWHlsdVVvTVdyTFpxNHdvQ0V5UE53eThzWHAyZmRBWFhpTkNtdnZFZnFTSXd0aGZlbW1qSGdSTUhXd0Y1MFA1d1gwTW93aGtETzJIOURSZUs5bWZoRmxFMUtVMC1qeTZTSmE3ckdxdjdDa3l1Mnc3Tk5IOFlQVGJnV3VkekhiLWl0ZWlPX0FmREpMOEpvZ3F0YXZJSjdLTkhoaUhfb0d2dkUzQ010YzBMY1pkRlVfMDRNdjFNVnRCQWUya0cxcGV4Rld4eXJoNzhiMlZxcnBPWm92a3dWN3JGOFBmVXhmR19NMkdCZDVEV3NtenNEQmk0?oc=5",
-       "source": "Lyndy's Sports Annuals",
-       "published": "2026-12-24T17:17+00:00",
+       "title": "Eagles suffer another injury scare as Jeremiah Trotter Jr. exits",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVJxazc4UFA4QXk3MGgxc0Y1aFZWNTlHMll2RnpKUjVudm05eUNMb3dxYUFjZ3hWNk1QQ2tnUVJpaXgtajVkTy0xQ2t2dnVoUDZJektVNkVwTVdPbVFvR2tJSjhfaGlWeGN3blJXWW1sVmpQelZIV0xFNDVMS2xsX0F4YzVrVFFlUTQyd01XQVc?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-25T02:06+00:00",
+       "flag": "injury"
+      },
+      {
+       "title": "Eagles vs. Texans: Live score updates, highlights, injury news",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnhPRzRUOXBTNzYwY0p2eDVMS21VcVBoTXZET01vNE9iZk5jaktuOGtfakFHeUtXZXZ1TDBnVTZHMmlBYmZJM2JRVms2WnA2cEh1eU5ZLVRTNzY1S2NmbEZlVU9tRXZpckdaTHlKOExGbXZtNFR6aDlKWjR3dzN6TDd6ekdiRGc?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-25T01:06+00:00",
        "flag": "injury"
       },
       {
@@ -252,17 +264,10 @@
        "flag": "injury"
       },
       {
-       "title": "Tank Bigsby's first TD run since Week 2 gets Eagles on the board against Texans",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEo2MGUwdUFkNUVaVHVCTDFYZEp1V1M3TDdjLWhtZERSb05pa1RnYjBQd3U1Ti0zMVFFQU92b2dERWtLUVJRbjJOVXZ6RnZ5UmN5cUlUOWlTVHI2Zm5KYm5UVGwzOEN4ekFSUGRsbjNUQ2RhcmhfbUgzeUJoVElRdnhTWmFTX0JrNG5iSHlPQS1Kd1pTdFdkZ0pYZUdWcjhCT2JBampMTEx5dw?oc=5",
-       "source": "NFL.com",
-       "published": "2026-12-25T02:17+00:00",
-       "flag": null
-      },
-      {
-       "title": "Texans vs. Eagles on Christmas Eve kicks off holiday week games",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGJMZC1rVUhBNTFPLUM1a1RnRG9aRlZFQXB4R2d3d3lJWjZJWGhWYzdwVVAzOVQ1eXFoU3d0bE8wMTRiUDlpamt5bEJsaVNHc2xFLTFjaE53M1JNaUJCQjd2OWNqOGh3VnFSbkVNYmlNVVJQMDJON1J4WVlqTmh5M18zVC1MWkZyMmpSalZqZ3liTDk2Ni1iTUc2Mlc4YTY4OWRTbDN6eFRhcTVBTlhsNFdpRTUySEU?oc=5",
-       "source": "USA Today",
-       "published": "2026-12-25T02:14+00:00",
+       "title": "Eagles and Texans, both eliminated from NFL playoffs, facing brutal Christmas Eve game forecast",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnl5eTByajh2a3R0TlJzYUwycjZXeXZZbXhVODk2ZFFIRF9zRFBmUnJPSDZjeklyVnRGOGQ1UVhZcS1lbWxjSTZGVXdvaWwxb2R5a3ZfMzdaOVdkQl9kR1lSZDBSa044YW5ZREQ5ZXRFSFl3VnlRM09VYlFkU3RSN3FWMnJMdW1LbGg5WFpGWFVoZ1JkaWl1MWlySnBDZy0xSU1oSWJFTFdOaWdncE1kZm5MaHJJVWxFUUE?oc=5",
+       "source": "Fox News",
+       "published": "2026-12-25T02:38+00:00",
        "flag": null
       }
      ]
@@ -270,7 +275,7 @@
    },
    "why": {
     "total": {
-     "summary": "The model projects 43.7 total points; the best Over number is 30.5. That's a 13.2 point gap.",
+     "summary": "The model projects 43.7 total points; the best Over number is 31.5. That's a 12.2 point gap.",
      "factors": [
       {
        "label": "Eagles offense",
@@ -298,7 +303,7 @@
      "checks": [
       {
        "ok": true,
-       "text": "Model edge of 13.2 points (over the 3-point bar for a model lean)."
+       "text": "Model edge of 12.2 points (over the 3-point bar for a model lean)."
       },
       {
        "ok": false,
@@ -306,11 +311,11 @@
       },
       {
        "ok": null,
-       "text": "Estimated chance to win: 52.0%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
+       "text": "Estimated chance to win: 51.8%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
       },
       {
        "ok": null,
-       "text": "The line has moved 10.7 against this side since it opened."
+       "text": "The line has moved 9.7 against this side since it opened."
       },
       {
        "ok": null,
@@ -318,7 +323,7 @@
       }
      ],
      "risks": [
-      "A 13.2 point gap on an NFL total is far outside what the model gets right. Treat it as a sign the model is missing something.",
+      "A 12.2 point gap on an NFL total is far outside what the model gets right. Treat it as a sign the model is missing something.",
       "The Eagles' most recent starter, J.Milton, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
       "Recent headlines mention an injury or absence for the Texans.",
       "Recent headlines mention an injury or absence for the Eagles."
@@ -327,6 +332,14 @@
       "Live this season: 31-24-1 (56%), beating the closing line by -0.0 points on average."
      ],
      "news": [
+      {
+       "title": "Eagles vs. Texans: Live score updates, highlights, injury news",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnhPRzRUOXBTNzYwY0p2eDVMS21VcVBoTXZET01vNE9iZk5jaktuOGtfakFHeUtXZXZ1TDBnVTZHMmlBYmZJM2JRVms2WnA2cEh1eU5ZLVRTNzY1S2NmbEZlVU9tRXZpckdaTHlKOExGbXZtNFR6aDlKWjR3dzN6TDd6ekdiRGc?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-25T01:06+00:00",
+       "flag": "injury",
+       "team": "Texans"
+      },
       {
        "title": "Texans versus Eagles Week 16: How to watch, injury news, top storylines, predictions",
        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlxRVItMXR5bTZ1WDMzSkU3eXlJZFozS1VHSTVER0U4SlEtLTBsdjBETGJnOHhUeE5rbG5WcDd3ODM3Nm5SdUE0bjFzTnoxeGxpbGpBYnR4Vm9jbV9MUkxsUHZ0aVB4NnpwRWFodTgtQXBKTnJ4UVlfaExDNWx0cXFseHQ0ei1aaUNGRl8tRERfT0tYOHE5eVVOTjhMRjBESXV6Uw?oc=5",
@@ -360,14 +373,6 @@
        "team": "Texans"
       },
       {
-       "title": "WATCH: Texans strike first vs Eagles with toe-tap TD from TE Moreau",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNC1BUmdlZ1hnTjB5ZmVKRFNhczRvUTNNVDVsdmw2VmtWMGJ3Q0FxSURMVUVOLW1Ud3FZdkNnRWRxRlV6UHhJbTZGcGUxR3VQc3NiZHlrWWZMNlhQVjd2SHpISjNVQUtXQmtXRk1EWEVzYWxWeWtRMGVwMG8zM28zcVRtYzhFWWU2?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-25T01:58+00:00",
-       "flag": null,
-       "team": "Texans"
-      },
-      {
        "title": "Eagles LB Jeremiah Trotter Jr. ruled out with knee injury",
        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWG1TQ29rcTh3elV1WE5TSTlvREhaV0NRNWVkM0NKZ2JBUlpTQ1NvaVZrNG1ia1hraURhNGcxTmZPQkFFOUFLbTR2QjdaU19BSVlKZFpGMXc1ZXRTRFNZOGpkV3JpekZRRWFCQTNSaEg1Tl9aNnBmUDZmOGoxRjNvY3BGd1lSdFM2NjNpUkZkUlVSMFVLNDB4TU1URGJxa2RnWUJuT0J5ZUtMTXByQVE5enpBcHBZYm5hR1BRUi1LWXRLNGPSAcsBQVVfeXFMUHRiNkgzSjlxNjR1SGhUdldjVXpuMnUyd24yblRPcHdydDV5VzBtLUJYVWVfUTVDdnhoVjRvdHc5U3ZqZWJFaEstUGxKSnIzSmd4Q2pIUHZVZkZ3VXZkVENMd1pXWDNwTWFqeTR2ZG5MNjVIT0ZDclRXNFNXV3NrdklTc21uNVNQS2d4UUhoS3RtLVNWNzFhbkVnLVBheEI2TThjLTJrSGpJUUlIbFloMGVZUFRiUURHVVZXd3p3YTM5TjdpVnlmY3l0eXM?oc=5",
        "source": "NBC Sports Philadelphia",
@@ -376,10 +381,18 @@
        "team": "Eagles"
       },
       {
-       "title": "Eagles vs. Texans injury report: Tanner McKee starts, Saquon Barkley done for the year as Tank Dell stays questionable",
-       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWHlsdVVvTVdyTFpxNHdvQ0V5UE53eThzWHAyZmRBWFhpTkNtdnZFZnFTSXd0aGZlbW1qSGdSTUhXd0Y1MFA1d1gwTW93aGtETzJIOURSZUs5bWZoRmxFMUtVMC1qeTZTSmE3ckdxdjdDa3l1Mnc3Tk5IOFlQVGJnV3VkekhiLWl0ZWlPX0FmREpMOEpvZ3F0YXZJSjdLTkhoaUhfb0d2dkUzQ010YzBMY1pkRlVfMDRNdjFNVnRCQWUya0cxcGV4Rld4eXJoNzhiMlZxcnBPWm92a3dWN3JGOFBmVXhmR19NMkdCZDVEV3NtenNEQmk0?oc=5",
-       "source": "Lyndy's Sports Annuals",
-       "published": "2026-12-24T17:17+00:00",
+       "title": "Eagles suffer another injury scare as Jeremiah Trotter Jr. exits",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVJxazc4UFA4QXk3MGgxc0Y1aFZWNTlHMll2RnpKUjVudm05eUNMb3dxYUFjZ3hWNk1QQ2tnUVJpaXgtajVkTy0xQ2t2dnVoUDZJektVNkVwTVdPbVFvR2tJSjhfaGlWeGN3blJXWW1sVmpQelZIV0xFNDVMS2xsX0F4YzVrVFFlUTQyd01XQVc?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-25T02:06+00:00",
+       "flag": "injury",
+       "team": "Eagles"
+      },
+      {
+       "title": "Eagles vs. Texans: Live score updates, highlights, injury news",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnhPRzRUOXBTNzYwY0p2eDVMS21VcVBoTXZET01vNE9iZk5jaktuOGtfakFHeUtXZXZ1TDBnVTZHMmlBYmZJM2JRVms2WnA2cEh1eU5ZLVRTNzY1S2NmbEZlVU9tRXZpckdaTHlKOExGbXZtNFR6aDlKWjR3dzN6TDd6ekdiRGc?oc=5",
+       "source": "Yahoo Sports",
+       "published": "2026-12-25T01:06+00:00",
        "flag": "injury",
        "team": "Eagles"
       },
@@ -392,18 +405,10 @@
        "team": "Eagles"
       },
       {
-       "title": "Tank Bigsby's first TD run since Week 2 gets Eagles on the board against Texans",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEo2MGUwdUFkNUVaVHVCTDFYZEp1V1M3TDdjLWhtZERSb05pa1RnYjBQd3U1Ti0zMVFFQU92b2dERWtLUVJRbjJOVXZ6RnZ5UmN5cUlUOWlTVHI2Zm5KYm5UVGwzOEN4ekFSUGRsbjNUQ2RhcmhfbUgzeUJoVElRdnhTWmFTX0JrNG5iSHlPQS1Kd1pTdFdkZ0pYZUdWcjhCT2JBampMTEx5dw?oc=5",
-       "source": "NFL.com",
-       "published": "2026-12-25T02:17+00:00",
-       "flag": null,
-       "team": "Eagles"
-      },
-      {
-       "title": "Texans vs. Eagles on Christmas Eve kicks off holiday week games",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGJMZC1rVUhBNTFPLUM1a1RnRG9aRlZFQXB4R2d3d3lJWjZJWGhWYzdwVVAzOVQ1eXFoU3d0bE8wMTRiUDlpamt5bEJsaVNHc2xFLTFjaE53M1JNaUJCQjd2OWNqOGh3VnFSbkVNYmlNVVJQMDJON1J4WVlqTmh5M18zVC1MWkZyMmpSalZqZ3liTDk2Ni1iTUc2Mlc4YTY4OWRTbDN6eFRhcTVBTlhsNFdpRTUySEU?oc=5",
-       "source": "USA Today",
-       "published": "2026-12-25T02:14+00:00",
+       "title": "Eagles and Texans, both eliminated from NFL playoffs, facing brutal Christmas Eve game forecast",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnl5eTByajh2a3R0TlJzYUwycjZXeXZZbXhVODk2ZFFIRF9zRFBmUnJPSDZjeklyVnRGOGQ1UVhZcS1lbWxjSTZGVXdvaWwxb2R5a3ZfMzdaOVdkQl9kR1lSZDBSa044YW5ZREQ5ZXRFSFl3VnlRM09VYlFkU3RSN3FWMnJMdW1LbGg5WFpGWFVoZ1JkaWl1MWlySnBDZy0xSU1oSWJFTFdOaWdncE1kZm5MaHJJVWxFUUE?oc=5",
+       "source": "Fox News",
+       "published": "2026-12-25T02:38+00:00",
        "flag": null,
        "team": "Eagles"
       }
@@ -428,7 +433,7 @@
     "temp": 29,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-25T02:43Z"
+    "checked": "2026-12-25T02:54Z"
    },
    "lines": {
     "draftkings": {
@@ -544,6 +549,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     -3.17,
+     48.0
+    ],
+    [
+     "2026-12-25T02:54Z",
      -3.17,
      48.0
     ]
@@ -842,7 +852,7 @@
     "temp": 53,
     "short": "Partly Sunny",
     "rain": 0,
-    "checked": "2026-12-25T02:43Z"
+    "checked": "2026-12-25T02:54Z"
    },
    "lines": {
     "draftkings": {
@@ -953,6 +963,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     3.0,
+     52.5
+    ],
+    [
+     "2026-12-25T02:54Z",
      3.0,
      52.5
     ]
@@ -1243,7 +1258,7 @@
     "temp": 47,
     "short": "Partly Sunny",
     "rain": 3,
-    "checked": "2026-12-25T02:43Z"
+    "checked": "2026-12-25T02:54Z"
    },
    "lines": {
     "draftkings": {
@@ -1354,6 +1369,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     -3.5,
+     38.67
+    ],
+    [
+     "2026-12-25T02:54Z",
      -3.5,
      38.67
     ]
@@ -1515,6 +1535,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     7.67,
+     53.5
+    ],
+    [
+     "2026-12-25T02:54Z",
      7.67,
      53.5
     ]
@@ -1897,6 +1922,11 @@
      "2026-12-25T02:43Z",
      -7.0,
      42.67
+    ],
+    [
+     "2026-12-25T02:54Z",
+     -7.0,
+     42.67
     ]
    ],
    "projection": {
@@ -1963,13 +1993,6 @@
        "flag": "injury"
       },
       {
-       "title": "Commanders place clutch rookie kicker on injured reserve",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS05uUkNfZGxpalVsaU1PZHYtcC1BVGxpa2FTblBPWjYxemExamswUnBndzZlWC1hRG1tVll2eXdFOTRZNU9zUUU1WlMtelNvZlRWeGVGbm03bHduVE5yYjJpXzNGeG5LNlBMVmlKSEtQLVVXRERfUVltcU5WQ1FlYW50WklYV1phTVBac0Z1VlE1d1hrRm9PY3R4UQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-21T21:53+00:00",
-       "flag": "injury"
-      },
-      {
        "title": "Commanders Under Fire From Danny Rouhier Over Desperate Pursuit of Brandon Aiyuk, Who Hasn't Played a Snap",
        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHVSRm1GNUQzemQtemMxY1p3MzQzT21pYmFrem0zNlJfYjdKTzBnMDg1YXQ2QmgwZzUxY2lRd05mVXY5Wk5GT1h0MkR2d05YZWxXMEdtckFibERtUW5mZDc0OHlkRDJORTU4MThaNHg5VURsWUhJY3dnV3JxN0NpdDREeVV6QVFP?oc=5",
        "source": "Pro Football Network",
@@ -1980,6 +2003,13 @@
        "title": "Minnesota Vikings vs Washington Commanders",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdm00R2pQazVIU0RkYnpIRGdqX19Lek8wdElXdFhWblotTmh2dlctZE5aN3l0S2RZY3RvTHRQb3lEU0tfMld4cS10dTNMUmhTQ211amE0RjRHVkRPR3o1ME5yYTJHaEgwdXdxdURMdU5MeF9RcW0yUHI1bWZGVmlzRU1TUjFCdG5kN2NaYjlIM0dGQ0U?oc=5",
        "source": "www.hitc.com",
+       "published": "2026-12-25T01:00+00:00",
+       "flag": null
+      },
+      {
+       "title": "The 6-7-1 Commanders make the trip to Minnesota, 10-4, at 8 PM ET in NFC play. Will Washington bounce back from last week?",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeElMd2J2QUVGRlF5SzM1djRwUUlZcDFBaWw3M3NpRkJFZGdHek50QVRQMWhNOVFvcjlxdjJQNDNuUkc5ek5HeGhuQ28xSG1qYzVkbVY4SGVINkZ6ODBuMGhwM3dEcmZucy0tWVo4SzdKZGJNQzB1ZXJmZElWYVRiNzMtWnJtaUtfbXNBQnJiQTZFX0E2c0FYX1JjZEszYmRNcm02ZDhTRXNRdE1FbHpv?oc=5",
+       "source": "hitc.com",
        "published": "2026-12-25T01:00+00:00",
        "flag": null
       }
@@ -2101,14 +2131,6 @@
        "team": "Commanders"
       },
       {
-       "title": "Commanders place clutch rookie kicker on injured reserve",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS05uUkNfZGxpalVsaU1PZHYtcC1BVGxpa2FTblBPWjYxemExamswUnBndzZlWC1hRG1tVll2eXdFOTRZNU9zUUU1WlMtelNvZlRWeGVGbm03bHduVE5yYjJpXzNGeG5LNlBMVmlKSEtQLVVXRERfUVltcU5WQ1FlYW50WklYV1phTVBac0Z1VlE1d1hrRm9PY3R4UQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-21T21:53+00:00",
-       "flag": "injury",
-       "team": "Commanders"
-      },
-      {
        "title": "Commanders Under Fire From Danny Rouhier Over Desperate Pursuit of Brandon Aiyuk, Who Hasn't Played a Snap",
        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHVSRm1GNUQzemQtemMxY1p3MzQzT21pYmFrem0zNlJfYjdKTzBnMDg1YXQ2QmgwZzUxY2lRd05mVXY5Wk5GT1h0MkR2d05YZWxXMEdtckFibERtUW5mZDc0OHlkRDJORTU4MThaNHg5VURsWUhJY3dnV3JxN0NpdDREeVV6QVFP?oc=5",
        "source": "Pro Football Network",
@@ -2120,6 +2142,14 @@
        "title": "Minnesota Vikings vs Washington Commanders",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdm00R2pQazVIU0RkYnpIRGdqX19Lek8wdElXdFhWblotTmh2dlctZE5aN3l0S2RZY3RvTHRQb3lEU0tfMld4cS10dTNMUmhTQ211amE0RjRHVkRPR3o1ME5yYTJHaEgwdXdxdURMdU5MeF9RcW0yUHI1bWZGVmlzRU1TUjFCdG5kN2NaYjlIM0dGQ0U?oc=5",
        "source": "www.hitc.com",
+       "published": "2026-12-25T01:00+00:00",
+       "flag": null,
+       "team": "Commanders"
+      },
+      {
+       "title": "The 6-7-1 Commanders make the trip to Minnesota, 10-4, at 8 PM ET in NFC play. Will Washington bounce back from last week?",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeElMd2J2QUVGRlF5SzM1djRwUUlZcDFBaWw3M3NpRkJFZGdHek50QVRQMWhNOVFvcjlxdjJQNDNuUkc5ek5HeGhuQ28xSG1qYzVkbVY4SGVINkZ6ODBuMGhwM3dEcmZucy0tWVo4SzdKZGJNQzB1ZXJmZElWYVRiNzMtWnJtaUtfbXNBQnJiQTZFX0E2c0FYX1JjZEszYmRNcm02ZDhTRXNRdE1FbHpv?oc=5",
+       "source": "hitc.com",
        "published": "2026-12-25T01:00+00:00",
        "flag": null,
        "team": "Commanders"
@@ -2276,6 +2306,11 @@
      "2026-12-25T02:43Z",
      3.0,
      42.5
+    ],
+    [
+     "2026-12-25T02:54Z",
+     3.0,
+     42.5
     ]
    ],
    "projection": {
@@ -2341,7 +2376,7 @@
     "temp": 46,
     "short": "Mostly Cloudy",
     "rain": 14,
-    "checked": "2026-12-25T02:43Z"
+    "checked": "2026-12-25T02:54Z"
    },
    "lines": {
     "draftkings": {
@@ -2439,6 +2474,11 @@
      "2026-12-25T02:43Z",
      -3.0,
      41.5
+    ],
+    [
+     "2026-12-25T02:54Z",
+     -3.0,
+     41.5
     ]
    ],
    "projection": {
@@ -2504,7 +2544,7 @@
     "temp": 77,
     "short": "Chance Rain Showers",
     "rain": 48,
-    "checked": "2026-12-25T02:43Z"
+    "checked": "2026-12-25T02:54Z"
    },
    "lines": {
     "draftkings": {
@@ -2600,6 +2640,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     4.0,
+     42.0
+    ],
+    [
+     "2026-12-25T02:54Z",
      4.0,
      42.0
     ]
@@ -2986,6 +3031,11 @@
      "2026-12-25T02:43Z",
      -6.5,
      44.67
+    ],
+    [
+     "2026-12-25T02:54Z",
+     -6.5,
+     44.67
     ]
    ],
    "projection": {
@@ -3051,7 +3101,7 @@
     "temp": 48,
     "short": "Mostly Cloudy",
     "rain": 9,
-    "checked": "2026-12-25T02:43Z"
+    "checked": "2026-12-25T02:54Z"
    },
    "lines": {
     "draftkings": {
@@ -3137,6 +3187,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     -2.83,
+     41.17
+    ],
+    [
+     "2026-12-25T02:54Z",
      -2.83,
      41.17
     ]
@@ -3572,7 +3627,7 @@
     "temp": 42,
     "short": "Chance Light Rain",
     "rain": 40,
-    "checked": "2026-12-25T02:43Z"
+    "checked": "2026-12-25T02:54Z"
    },
    "lines": {
     "draftkings": {
@@ -3668,6 +3723,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     3.0,
+     42.67
+    ],
+    [
+     "2026-12-25T02:54Z",
      3.0,
      42.67
     ]
@@ -3791,10 +3851,10 @@
        "flag": null
       },
       {
-       "title": "Carolina Panthers vs Pittsburgh Steelers: previous stats",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb05ZSkF6Mkc0VGJRWWt3Um9tNjQ2WXNEelN6N21XSHJzRzJKeGdVQXFORjlSSVRSblhLSTE3VjJ0SER2bmgzRENoTW9LbkY1blVNZ1ZFRWFVbXNQN2QwUnRFTkE1dnJLNmx1YzF0ejFVTlozWHlXczdueVprc1FQSkgzaXVTQjZC?oc=5",
-       "source": "Diario AS",
-       "published": "2026-12-25T00:55+00:00",
+       "title": "Former Ohio State quarterback Will Howard gets first NFL start with Steelers",
+       "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPTEpkTUZ3UC1ua3BiaWhQdVIza2JsWm9yaUtKVnotZ25kOVJEVmNhVFpkeldZMXRtMzgzOXRHZ2NqRjdET1lQWnpTa1l1bnl3X3J1TFNyYkxDUlpTdFctT01HYmRMWFFiOGJ0MUg4SDduOE9HLXB3Uzh2QzJ4Rzd3VlFuTVN3ZUdCZEViOHNmMkEyaFJ2Z3BxVTNYbUxFTHRlMkw0T1BGQU8zWnpucVM3NzdWY25wSmFJaUVMcUpkUW80TE1kS0h3b2ZlajljaFVGNm1SWm82NkJtcWI4VGFTN1lWU0h4d0xnX0xyaDY4a0c3dEd6c2puZFBpQ2JJUEN4cHc4czljN2JuNDBHYXNlak5ZUFNIelpLaXRab1E3SkxYQmNjcS1CNTg5Y203MkNuR1B2RWdjMDZRdWlT?oc=5",
+       "source": "myfox28columbus.com",
+       "published": "2026-12-25T01:15+00:00",
        "flag": null
       }
      ]
@@ -3937,10 +3997,10 @@
        "team": "Steelers"
       },
       {
-       "title": "Carolina Panthers vs Pittsburgh Steelers: previous stats",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb05ZSkF6Mkc0VGJRWWt3Um9tNjQ2WXNEelN6N21XSHJzRzJKeGdVQXFORjlSSVRSblhLSTE3VjJ0SER2bmgzRENoTW9LbkY1blVNZ1ZFRWFVbXNQN2QwUnRFTkE1dnJLNmx1YzF0ejFVTlozWHlXczdueVprc1FQSkgzaXVTQjZC?oc=5",
-       "source": "Diario AS",
-       "published": "2026-12-25T00:55+00:00",
+       "title": "Former Ohio State quarterback Will Howard gets first NFL start with Steelers",
+       "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPTEpkTUZ3UC1ua3BiaWhQdVIza2JsWm9yaUtKVnotZ25kOVJEVmNhVFpkeldZMXRtMzgzOXRHZ2NqRjdET1lQWnpTa1l1bnl3X3J1TFNyYkxDUlpTdFctT01HYmRMWFFiOGJ0MUg4SDduOE9HLXB3Uzh2QzJ4Rzd3VlFuTVN3ZUdCZEViOHNmMkEyaFJ2Z3BxVTNYbUxFTHRlMkw0T1BGQU8zWnpucVM3NzdWY25wSmFJaUVMcUpkUW80TE1kS0h3b2ZlajljaFVGNm1SWm82NkJtcWI4VGFTN1lWU0h4d0xnX0xyaDY4a0c3dEd6c2puZFBpQ2JJUEN4cHc4czljN2JuNDBHYXNlak5ZUFNIelpLaXRab1E3SkxYQmNjcS1CNTg5Y203MkNuR1B2RWdjMDZRdWlT?oc=5",
+       "source": "myfox28columbus.com",
+       "published": "2026-12-25T01:15+00:00",
        "flag": null,
        "team": "Steelers"
       }
@@ -4076,10 +4136,10 @@
        "team": "Steelers"
       },
       {
-       "title": "Carolina Panthers vs Pittsburgh Steelers: previous stats",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb05ZSkF6Mkc0VGJRWWt3Um9tNjQ2WXNEelN6N21XSHJzRzJKeGdVQXFORjlSSVRSblhLSTE3VjJ0SER2bmgzRENoTW9LbkY1blVNZ1ZFRWFVbXNQN2QwUnRFTkE1dnJLNmx1YzF0ejFVTlozWHlXczdueVprc1FQSkgzaXVTQjZC?oc=5",
-       "source": "Diario AS",
-       "published": "2026-12-25T00:55+00:00",
+       "title": "Former Ohio State quarterback Will Howard gets first NFL start with Steelers",
+       "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPTEpkTUZ3UC1ua3BiaWhQdVIza2JsWm9yaUtKVnotZ25kOVJEVmNhVFpkeldZMXRtMzgzOXRHZ2NqRjdET1lQWnpTa1l1bnl3X3J1TFNyYkxDUlpTdFctT01HYmRMWFFiOGJ0MUg4SDduOE9HLXB3Uzh2QzJ4Rzd3VlFuTVN3ZUdCZEViOHNmMkEyaFJ2Z3BxVTNYbUxFTHRlMkw0T1BGQU8zWnpucVM3NzdWY25wSmFJaUVMcUpkUW80TE1kS0h3b2ZlajljaFVGNm1SWm82NkJtcWI4VGFTN1lWU0h4d0xnX0xyaDY4a0c3dEd6c2puZFBpQ2JJUEN4cHc4czljN2JuNDBHYXNlak5ZUFNIelpLaXRab1E3SkxYQmNjcS1CNTg5Y203MkNuR1B2RWdjMDZRdWlT?oc=5",
+       "source": "myfox28columbus.com",
+       "published": "2026-12-25T01:15+00:00",
        "flag": null,
        "team": "Steelers"
       }
@@ -4190,6 +4250,11 @@
      "2026-12-25T02:43Z",
      -3.0,
      51.5
+    ],
+    [
+     "2026-12-25T02:54Z",
+     -3.0,
+     51.5
     ]
    ],
    "projection": {
@@ -4255,7 +4320,7 @@
     "temp": 50,
     "short": "Mostly Sunny",
     "rain": 0,
-    "checked": "2026-12-25T02:43Z"
+    "checked": "2026-12-25T02:54Z"
    },
    "lines": {
     "draftkings": {
@@ -4336,6 +4401,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     3.0,
+     47.33
+    ],
+    [
+     "2026-12-25T02:54Z",
      3.0,
      47.33
     ]
@@ -4489,6 +4559,11 @@
      "2026-12-25T02:43Z",
      3.67,
      54.67
+    ],
+    [
+     "2026-12-25T02:54Z",
+     3.67,
+     54.67
     ]
    ],
    "projection": {
@@ -4562,18 +4637,18 @@
        "flag": "qb"
       },
       {
+       "title": "Jaguars Get Exact Trevor Lawrence Injury Update They Wanted for Christmas Eve",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFB4N1hOckZPd04xV3BCdDFSeUJOMTlWelJudm16aXNDc1lzTXJxNVhwaU91UldYN1AyTlRUM1dtaVlJYk1MeFZ1ZWM5YmJwOGtLTVhJS3RRSjVLbTFEQjkzVkFrNDZKcExMUWJzczkwUFllcHBTMDl4UkU4SXB1dEJCdWZrUVVlTElueW1wdldIMFZFZDZj?oc=5",
+       "source": "Heavy.com",
+       "published": "2026-12-24T21:40+00:00",
+       "flag": "injury"
+      },
+      {
        "title": "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys",
        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkhJM3ZHM3JWeUJNQ092eEdwbDlwV3FHSDRjSVlRWlhwT3laRXoxci1XNE9VUVFmM2hhYkN5cU43ckR0MG42amlfVnZPRzM4eW5tU19NNExiQlZOVXdhU2tKaUZSTEJSa0w0NzZkQzFjN0x0VGU3REdGbU9teGFacDU2cTBfZjFCQWZYYWtRTlRfLXRLTWNxbXcxdUt0SnBkS2tUeDFnNXY4QQ?oc=5",
        "source": "Greenwich Time",
        "published": "2026-12-24T21:36+00:00",
        "flag": "qb"
-      },
-      {
-       "title": "Trevor Lawrence Clears Concussion Protocol, Will Start for Jaguars vs. Cowboys",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXpyZGNlVlE5bm9SUHN4UVQySFZTeHFSZ0haTk1STTJSWGlSbGdpak1wVUlwV0xtTlFxZmU4d3k1NHBPbm5KSm4zZEFkSDBqSHk2b05WV012RWFmWnRfbXZHd2ZBS3hoU3ppUlR2VEt4VTBPd3lmdmNvbWlTRDRRdXNybkozZEVHcEcxM1Q5em1CLXBNdHdIY245a1YxZw?oc=5",
-       "source": "Athlon Sports",
-       "published": "2026-12-24T21:26+00:00",
-       "flag": "injury"
       }
      ]
     },
@@ -4610,10 +4685,10 @@
        "flag": "injury"
       },
       {
-       "title": "Jaguars' Trevor Lawrence Gets Injury Clearance, Set to Start in SNF at Cowboys",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWdnRG5uRGZQSm1wdFg3UUNlLXFLeE0zdjhjVlpmeDVleE5tVmwzNks3M0IwYnhWSUZyRHpkeE4tTVMxblZQVUppWG4tLXFrbzVwdG9YM0RJMElUbFNUaDVHWnl0clItX1d5MDZOc1FMTm1XUEEybGtGeUF1N20wWnUzQTBGaWRrRlhuTmlod3ZRQQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-24T20:30+00:00",
+       "title": "3 Takeaways on Jaguars' Trevor Lawrence Clearing Concussion Protocol Ahead of Cowboys Battle",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdG1PVzVLU1NNWHJiRnNHTVk4cjN4T3NFNnVSSE1wQzVBV2JWSEJEbUR5NnNoMFY5ZFRJZ200TDVYalVaRlFkUHNHOHBlU1VqY1JMZ0tVRmVpeV9YRk85cXh5NEhVcmVmOW9SRkk4S1dPUkpaWVFaTXYxQklZNGRIanhtZDhMek8yTnF6eWpwOVRoVldzdHZhZ3EydS1vT0dTZGJLUU1xZlJBcE1ycmJUS1kybE5XYTJBY1BFWnlneGNHTkFzQ3ljVXIxekI?oc=5",
+       "source": "Sports Illustrated",
+       "published": "2026-12-24T20:50+00:00",
        "flag": "injury"
       }
      ]
@@ -4709,19 +4784,19 @@
        "team": "Jaguars"
       },
       {
+       "title": "Jaguars Get Exact Trevor Lawrence Injury Update They Wanted for Christmas Eve",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFB4N1hOckZPd04xV3BCdDFSeUJOMTlWelJudm16aXNDc1lzTXJxNVhwaU91UldYN1AyTlRUM1dtaVlJYk1MeFZ1ZWM5YmJwOGtLTVhJS3RRSjVLbTFEQjkzVkFrNDZKcExMUWJzczkwUFllcHBTMDl4UkU4SXB1dEJCdWZrUVVlTElueW1wdldIMFZFZDZj?oc=5",
+       "source": "Heavy.com",
+       "published": "2026-12-24T21:40+00:00",
+       "flag": "injury",
+       "team": "Jaguars"
+      },
+      {
        "title": "Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys",
        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkhJM3ZHM3JWeUJNQ092eEdwbDlwV3FHSDRjSVlRWlhwT3laRXoxci1XNE9VUVFmM2hhYkN5cU43ckR0MG42amlfVnZPRzM4eW5tU19NNExiQlZOVXdhU2tKaUZSTEJSa0w0NzZkQzFjN0x0VGU3REdGbU9teGFacDU2cTBfZjFCQWZYYWtRTlRfLXRLTWNxbXcxdUt0SnBkS2tUeDFnNXY4QQ?oc=5",
        "source": "Greenwich Time",
        "published": "2026-12-24T21:36+00:00",
        "flag": "qb",
-       "team": "Jaguars"
-      },
-      {
-       "title": "Trevor Lawrence Clears Concussion Protocol, Will Start for Jaguars vs. Cowboys",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXpyZGNlVlE5bm9SUHN4UVQySFZTeHFSZ0haTk1STTJSWGlSbGdpak1wVUlwV0xtTlFxZmU4d3k1NHBPbm5KSm4zZEFkSDBqSHk2b05WV012RWFmWnRfbXZHd2ZBS3hoU3ppUlR2VEt4VTBPd3lmdmNvbWlTRDRRdXNybkozZEVHcEcxM1Q5em1CLXBNdHdIY245a1YxZw?oc=5",
-       "source": "Athlon Sports",
-       "published": "2026-12-24T21:26+00:00",
-       "flag": "injury",
        "team": "Jaguars"
       },
       {
@@ -4757,10 +4832,10 @@
        "team": "Cowboys"
       },
       {
-       "title": "Jaguars' Trevor Lawrence Gets Injury Clearance, Set to Start in SNF at Cowboys",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWdnRG5uRGZQSm1wdFg3UUNlLXFLeE0zdjhjVlpmeDVleE5tVmwzNks3M0IwYnhWSUZyRHpkeE4tTVMxblZQVUppWG4tLXFrbzVwdG9YM0RJMElUbFNUaDVHWnl0clItX1d5MDZOc1FMTm1XUEEybGtGeUF1N20wWnUzQTBGaWRrRlhuTmlod3ZRQQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-24T20:30+00:00",
+       "title": "3 Takeaways on Jaguars' Trevor Lawrence Clearing Concussion Protocol Ahead of Cowboys Battle",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdG1PVzVLU1NNWHJiRnNHTVk4cjN4T3NFNnVSSE1wQzVBV2JWSEJEbUR5NnNoMFY5ZFRJZ200TDVYalVaRlFkUHNHOHBlU1VqY1JMZ0tVRmVpeV9YRk85cXh5NEhVcmVmOW9SRkk4S1dPUkpaWVFaTXYxQklZNGRIanhtZDhMek8yTnF6eWpwOVRoVldzdHZhZ3EydS1vT0dTZGJLUU1xZlJBcE1ycmJUS1kybE5XYTJBY1BFWnlneGNHTkFzQ3ljVXIxekI?oc=5",
+       "source": "Sports Illustrated",
+       "published": "2026-12-24T20:50+00:00",
        "flag": "injury",
        "team": "Cowboys"
       }
@@ -4854,6 +4929,11 @@
     ],
     [
      "2026-12-25T02:43Z",
+     -5.83,
+     50.0
+    ],
+    [
+     "2026-12-25T02:54Z",
      -5.83,
      50.0
     ]
@@ -4954,6 +5034,11 @@
      "2026-12-25T02:43Z",
      -7.0,
      51.0
+    ],
+    [
+     "2026-12-25T02:54Z",
+     -7.0,
+     51.0
     ]
    ],
    "projection": {
@@ -5003,7 +5088,7 @@
    "why": {}
   }
  ],
- "credits_remaining": 292,
+ "credits_remaining": 290,
  "record": {
   "graded": 165,
   "pending": 17,
@@ -5175,6 +5260,12 @@
   }
  },
  "feed": [
+  {
+   "t": "2026-12-25T02:54Z",
+   "kind": "move",
+   "game": "2026_16_HOU_PHI",
+   "text": "Texans @ Eagles total moved 30.83 to 31.83."
+  },
   {
    "t": "2026-12-25T02:43Z",
    "kind": "move",
@@ -5529,12 +5620,6 @@
    "kind": "move",
    "game": "2026_15_DET_MIN",
    "text": "Lions @ Vikings total moved 44.5 to 45.5."
-  },
-  {
-   "t": "2026-12-20T18:11Z",
-   "kind": "move",
-   "game": "2026_16_HOU_PHI",
-   "text": "Eagles moved +6.5 to +8.5 against the Texans."
   }
  ]
 }
