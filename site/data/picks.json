@@ -1,13 +1,13 @@
 {
  "summary": {
-  "graded": 166,
+  "graded": 168,
   "pending": 16,
   "overall": {
-   "wins": 92,
+   "wins": 94,
    "losses": 73,
    "pushes": 1,
-   "win_pct": 0.558,
-   "units": 10.64,
+   "win_pct": 0.563,
+   "units": 12.45,
    "avg_clv": 0.22,
    "beat_close": 0.512
   },
@@ -40,31 +40,31 @@
     "beat_close": 0.519
    },
    "total:all": {
-    "wins": 59,
+    "wins": 61,
     "losses": 37,
     "pushes": 1,
-    "win_pct": 0.615,
-    "units": 16.64,
+    "win_pct": 0.622,
+    "units": 18.45,
     "avg_clv": 0.25,
-    "beat_close": 0.557
+    "beat_close": 0.556
    },
    "total:model": {
-    "wins": 31,
+    "wins": 32,
     "losses": 24,
     "pushes": 1,
-    "win_pct": 0.564,
-    "units": 4.18,
-    "avg_clv": -0.03,
-    "beat_close": 0.554
+    "win_pct": 0.571,
+    "units": 5.09,
+    "avg_clv": -0.04,
+    "beat_close": 0.544
    },
    "total:lock": {
-    "wins": 7,
+    "wins": 8,
     "losses": 5,
     "pushes": 0,
-    "win_pct": 0.583,
-    "units": 1.36,
-    "avg_clv": 0.57,
-    "beat_close": 0.75
+    "win_pct": 0.615,
+    "units": 2.27,
+    "avg_clv": 0.56,
+    "beat_close": 0.769
    },
    "total:strong": {
     "wins": 1,
@@ -132,13 +132,13 @@
     "beat_close": 0.438
    },
    "16": {
-    "wins": 1,
+    "wins": 3,
     "losses": 0,
     "pushes": 0,
     "win_pct": 1.0,
-    "units": 0.91,
-    "avg_clv": 0.8,
-    "beat_close": 1.0
+    "units": 2.73,
+    "avg_clv": 0.27,
+    "beat_close": 0.667
    },
    "6": {
     "wins": 6,
@@ -10758,7 +10758,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 48.0
+   "close": 48.0,
+   "final": {
+    "home": 21,
+    "away": 19
+   },
+   "margin": 8.5,
+   "result": "win",
+   "clv": 0.5
   },
   "2026_16_LAC_MIA:spread": {
    "game": "2026_16_LAC_MIA",
@@ -11269,7 +11276,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 3.0
+   "close": 2.83
   },
   "2026_16_BUF_DEN:total": {
    "game": "2026_16_BUF_DEN",
@@ -11323,7 +11330,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 53.0
+   "close": 53.0,
+   "final": {
+    "home": 20,
+    "away": 24
+   },
+   "margin": 8.5,
+   "result": "win",
+   "clv": -0.5
   },
   "2026_16_LAC_MIA:total": {
    "game": "2026_16_LAC_MIA",
@@ -11431,7 +11445,116 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 47.33
+   "close": 47.0
+  },
+  "2026_17_WAS_JAX:total": {
+   "game": "2026_17_WAS_JAX",
+   "week": 17,
+   "start": "2027-01-02T21:30Z",
+   "home": "Jaguars",
+   "away": "Commanders",
+   "bet": "total",
+   "side": "Under",
+   "line": 46.5,
+   "book": "draftkings",
+   "edge": 3.0,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.504,
+   "called": "2026-12-26T02:47Z",
+   "projection": {
+    "home": 26.5,
+    "away": 17.0,
+    "total": 43.5
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Jaguars defense",
+      "points": 4.5
+     },
+     {
+      "label": "Jaguars offense",
+      "points": -2.6
+     },
+     {
+      "label": "Commanders offense",
+      "points": 1.4
+     },
+     {
+      "label": "Commanders defense",
+      "points": -0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Jaguars. Read them below before betting.",
+     "The Jaguars' most recent starter, Q.Ewers, isn't the QB who played most of the season (T.Lawrence). The grades still mostly reflect T.Lawrence.",
+     "Recent headlines mention an injury or absence for the Commanders."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 46.5
+  },
+  "2026_17_KC_LAC:total": {
+   "game": "2026_17_KC_LAC",
+   "week": 17,
+   "start": "2027-01-03T01:00Z",
+   "home": "Chargers",
+   "away": "Chiefs",
+   "bet": "total",
+   "side": "Under",
+   "line": 46.5,
+   "book": "fanduel",
+   "edge": 3.4,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-26T02:47Z",
+   "projection": {
+    "home": 16.5,
+    "away": 26.6,
+    "total": 43.1
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 0.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Chargers offense",
+      "points": 3.8
+     },
+     {
+      "label": "Chiefs defense",
+      "points": 3.0
+     },
+     {
+      "label": "Chargers defense",
+      "points": -2.1
+     },
+     {
+      "label": "Chiefs offense",
+      "points": -1.7
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Chiefs. Read them below before betting.",
+     "Recent headlines mention an injury or absence for the Chargers."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 46.0
   }
  }
 }
