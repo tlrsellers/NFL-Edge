@@ -1,15 +1,15 @@
 {
  "summary": {
-  "graded": 171,
+  "graded": 172,
   "pending": 25,
   "overall": {
-   "wins": 94,
+   "wins": 95,
    "losses": 76,
    "pushes": 1,
-   "win_pct": 0.553,
-   "units": 9.45,
-   "avg_clv": 0.22,
-   "beat_close": 0.509
+   "win_pct": 0.556,
+   "units": 10.36,
+   "avg_clv": 0.23,
+   "beat_close": 0.512
   },
   "by_tier": {
    "spread:model": {
@@ -40,22 +40,22 @@
     "beat_close": 0.519
    },
    "total:all": {
-    "wins": 61,
+    "wins": 62,
     "losses": 38,
     "pushes": 1,
-    "win_pct": 0.616,
-    "units": 17.45,
-    "avg_clv": 0.23,
-    "beat_close": 0.55
+    "win_pct": 0.62,
+    "units": 18.36,
+    "avg_clv": 0.24,
+    "beat_close": 0.554
    },
    "total:model": {
-    "wins": 32,
+    "wins": 33,
     "losses": 25,
     "pushes": 1,
-    "win_pct": 0.561,
-    "units": 4.09,
-    "avg_clv": -0.07,
-    "beat_close": 0.534
+    "win_pct": 0.569,
+    "units": 5.0,
+    "avg_clv": -0.04,
+    "beat_close": 0.542
    },
    "total:lock": {
     "wins": 8,
@@ -132,13 +132,13 @@
     "beat_close": 0.438
    },
    "16": {
-    "wins": 3,
+    "wins": 4,
     "losses": 3,
     "pushes": 0,
-    "win_pct": 0.5,
-    "units": -0.27,
-    "avg_clv": 0.13,
-    "beat_close": 0.5
+    "win_pct": 0.571,
+    "units": 0.64,
+    "avg_clv": 0.33,
+    "beat_close": 0.571
    },
    "6": {
     "wins": 6,
@@ -10717,7 +10717,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 42.0
+   "close": 42.0,
+   "final": {
+    "home": 10,
+    "away": 17
+   },
+   "margin": 16.5,
+   "result": "win",
+   "clv": 1.5
   },
   "2026_16_GB_CHI:total": {
    "game": "2026_16_GB_CHI",
@@ -11118,7 +11125,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 51.33
+   "close": 51.83
   },
   "2026_16_JAX_DAL:spread": {
    "game": "2026_16_JAX_DAL",
@@ -11176,7 +11183,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 3.5
+   "close": 3.17
   },
   "2026_16_CLE_BAL:total": {
    "game": "2026_16_CLE_BAL",
@@ -11459,7 +11466,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 47.0
+   "close": 47.5
   },
   "2026_17_WAS_JAX:total": {
    "game": "2026_17_WAS_JAX",
@@ -12256,6 +12263,61 @@
     "news_injury": true
    },
    "close": 39.5
+  },
+  "2026_16_JAX_DAL:total": {
+   "game": "2026_16_JAX_DAL",
+   "week": 16,
+   "start": "2026-12-28T01:20Z",
+   "home": "Cowboys",
+   "away": "Jaguars",
+   "bet": "total",
+   "side": "Under",
+   "line": 56.5,
+   "book": "draftkings",
+   "edge": 3.7,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.506,
+   "called": "2026-12-27T18:43Z",
+   "projection": {
+    "home": 22.5,
+    "away": 30.3,
+    "total": 52.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": null,
+    "moved_against": 1.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Cowboys defense",
+      "points": -4.9
+     },
+     {
+      "label": "Jaguars defense",
+      "points": 4.4
+     },
+     {
+      "label": "Cowboys offense",
+      "points": -3.6
+     },
+     {
+      "label": "Jaguars offense",
+      "points": -2.6
+     }
+    ],
+    "risks": [
+     "The Jaguars' most recent starter, Q.Ewers, isn't the QB who played most of the season (T.Lawrence). The grades still mostly reflect T.Lawrence.",
+     "Recent headlines mention an injury or absence for the Jaguars.",
+     "Recent headlines mention an injury or absence for the Cowboys."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 56.5
   }
  }
 }
