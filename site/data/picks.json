@@ -1,34 +1,34 @@
 {
  "summary": {
-  "graded": 182,
-  "pending": 18,
+  "graded": 184,
+  "pending": 21,
   "overall": {
-   "wins": 98,
+   "wins": 100,
    "losses": 83,
    "pushes": 1,
-   "win_pct": 0.541,
-   "units": 6.09,
-   "avg_clv": 0.24,
-   "beat_close": 0.511
+   "win_pct": 0.546,
+   "units": 7.91,
+   "avg_clv": 0.23,
+   "beat_close": 0.505
   },
   "by_tier": {
    "spread:model": {
-    "wins": 34,
+    "wins": 35,
     "losses": 40,
     "pushes": 0,
-    "win_pct": 0.459,
-    "units": -9.09,
-    "avg_clv": 0.19,
-    "beat_close": 0.432
+    "win_pct": 0.467,
+    "units": -8.18,
+    "avg_clv": 0.18,
+    "beat_close": 0.427
    },
    "spread:all": {
-    "wins": 34,
+    "wins": 35,
     "losses": 40,
     "pushes": 0,
-    "win_pct": 0.459,
-    "units": -9.09,
-    "avg_clv": 0.19,
-    "beat_close": 0.432
+    "win_pct": 0.467,
+    "units": -8.18,
+    "avg_clv": 0.18,
+    "beat_close": 0.427
    },
    "total:lean": {
     "wins": 20,
@@ -40,22 +40,22 @@
     "beat_close": 0.5
    },
    "total:all": {
-    "wins": 64,
+    "wins": 65,
     "losses": 43,
     "pushes": 1,
-    "win_pct": 0.598,
-    "units": 15.18,
-    "avg_clv": 0.28,
-    "beat_close": 0.565
+    "win_pct": 0.602,
+    "units": 16.09,
+    "avg_clv": 0.27,
+    "beat_close": 0.56
    },
    "total:model": {
-    "wins": 35,
+    "wins": 36,
     "losses": 29,
     "pushes": 1,
-    "win_pct": 0.547,
-    "units": 2.82,
-    "avg_clv": 0.06,
-    "beat_close": 0.569
+    "win_pct": 0.554,
+    "units": 3.73,
+    "avg_clv": 0.05,
+    "beat_close": 0.561
    },
    "total:lock": {
     "wins": 8,
@@ -132,13 +132,13 @@
     "beat_close": 0.438
    },
    "16": {
-    "wins": 7,
+    "wins": 9,
     "losses": 10,
     "pushes": 0,
-    "win_pct": 0.412,
-    "units": -3.64,
-    "avg_clv": 0.42,
-    "beat_close": 0.529
+    "win_pct": 0.474,
+    "units": -1.82,
+    "avg_clv": 0.35,
+    "beat_close": 0.474
    },
    "6": {
     "wins": 6,
@@ -11225,7 +11225,14 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 3.17
+   "close": 3.17,
+   "final": {
+    "home": 24,
+    "away": 30
+   },
+   "margin": 2.5,
+   "result": "win",
+   "clv": -0.3
   },
   "2026_16_CLE_BAL:total": {
    "game": "2026_16_CLE_BAL",
@@ -11591,7 +11598,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 46.5
+   "close": 45.5
   },
   "2026_17_KC_LAC:total": {
    "game": "2026_17_KC_LAC",
@@ -11645,7 +11652,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 45.5
+   "close": 43.5
   },
   "2026_16_CIN_IND:spread": {
    "game": "2026_16_CIN_IND",
@@ -11765,7 +11772,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 52.0
+   "close": 53.0
   },
   "2026_17_BUF_MIA:spread": {
    "game": "2026_17_BUF_MIA",
@@ -11823,7 +11830,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 15.5
+   "close": 17.0
   },
   "2026_17_MIN_NYJ:total": {
    "game": "2026_17_MIN_NYJ",
@@ -11876,7 +11883,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.0
+   "close": 37.5
   },
   "2026_17_PIT_TEN:spread": {
    "game": "2026_17_PIT_TEN",
@@ -11944,53 +11951,54 @@
    "home": "Titans",
    "away": "Steelers",
    "bet": "total",
-   "side": "Over",
-   "line": 40.5,
+   "side": "Under",
+   "line": 38.5,
    "book": "fanduel",
-   "edge": 3.6,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.505,
-   "called": "2026-12-26T18:39Z",
+   "edge": -3.1,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-28T23:41Z",
    "projection": {
-    "home": 19.6,
-    "away": 24.5,
-    "total": 44.1
+    "home": 18.5,
+    "away": 23.1,
+    "total": 41.6
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": null,
+    "wind": 10.0,
     "side_is_home": null,
-    "moved_against": 0.0,
+    "moved_against": -3.0,
     "note": null,
     "factors": [
      {
       "label": "Titans defense",
-      "points": 3.5
-     },
-     {
-      "label": "Steelers defense",
-      "points": -2.3
+      "points": -3.2
      },
      {
       "label": "Steelers offense",
-      "points": -1.8
+      "points": 2.7
+     },
+     {
+      "label": "Steelers defense",
+      "points": 2.6
      },
      {
       "label": "Titans offense",
-      "points": -1.5
+      "points": 2.1
      }
     ],
     "risks": [
-     "Recent headlines mention a quarterback issue for the Steelers. Read them below before betting.",
-     "The Steelers' most recent starter, M.Rudolph, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "The Steelers' most recent starter, W.Howard, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
+     "Recent headlines mention an injury or absence for the Steelers.",
      "Recent headlines mention an injury or absence for the Titans."
     ],
-    "news_qb": true,
+    "news_qb": false,
     "news_injury": true
    },
-   "close": 39.0
+   "close": 38.0
   },
   "2026_17_IND_CLE:spread": {
    "game": "2026_17_IND_CLE",
@@ -12050,7 +12058,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -5.75
+   "close": -4.5
   },
   "2026_17_LV_ARI:total": {
    "game": "2026_17_LV_ARI",
@@ -12106,7 +12114,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 46.0
+   "close": 46.5
   },
   "2026_17_PHI_SF:spread": {
    "game": "2026_17_PHI_SF",
@@ -12165,7 +12173,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -17.0
+   "close": -17.33
   },
   "2026_17_PHI_SF:total": {
    "game": "2026_17_PHI_SF",
@@ -12174,45 +12182,47 @@
    "home": "49ers",
    "away": "Eagles",
    "bet": "total",
-   "side": "Over",
-   "line": 45.5,
-   "book": "fanduel",
-   "edge": 3.2,
-   "tier": "model",
-   "pattern": null,
-   "cover": 0.505,
-   "called": "2026-12-27T02:18Z",
+   "side": "Under",
+   "line": 42.5,
+   "book": "draftkings",
+   "edge": -5.5,
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-28T23:41Z",
    "projection": {
-    "home": 31.1,
-    "away": 17.6,
-    "total": 48.7
+    "home": 30.5,
+    "away": 17.5,
+    "total": 48.0
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": null,
+    "wind": 20.0,
     "side_is_home": null,
-    "moved_against": 0.0,
-    "note": null,
+    "moved_against": -3.5,
+    "note": "Wind forecast of 20 mph, but kickoff is 142 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
     "factors": [
      {
       "label": "49ers offense",
-      "points": 6.1
+      "points": -5.6
      },
      {
       "label": "Eagles offense",
-      "points": -3.7
+      "points": 3.6
      },
      {
       "label": "Eagles defense",
-      "points": 1.5
+      "points": -1.7
      },
      {
       "label": "49ers defense",
-      "points": -1.5
+      "points": 1.5
      }
     ],
     "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "75% chance of rain, which also tends to slow scoring.",
      "The Eagles' most recent starter, T.McKee, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
      "Recent headlines mention an injury or absence for the Eagles.",
      "Recent headlines mention an injury or absence for the 49ers."
@@ -12220,7 +12230,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 45.0
+   "close": 42.5
   },
   "2026_17_DEN_NE:spread": {
    "game": "2026_17_DEN_NE",
@@ -12278,7 +12288,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 3.5
+   "close": 3.0
   },
   "2026_17_DEN_NE:total": {
    "game": "2026_17_DEN_NE",
@@ -12332,7 +12342,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 39.0
+   "close": 38.5
   },
   "2026_16_JAX_DAL:total": {
    "game": "2026_16_JAX_DAL",
@@ -12387,7 +12397,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 56.67
+   "close": 56.67,
+   "final": {
+    "home": 24,
+    "away": 30
+   },
+   "margin": 2.5,
+   "result": "win",
+   "clv": -0.2
   },
   "2026_17_LV_ARI:spread": {
    "game": "2026_17_LV_ARI",
@@ -12501,7 +12518,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -4.0
+   "close": -4.5
   },
   "2026_17_HOU_GB:spread": {
    "game": "2026_17_HOU_GB",
@@ -12559,7 +12576,291 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -4.5
+   "close": -3.5
+  },
+  "2026_17_BAL_CIN:spread": {
+   "game": "2026_17_BAL_CIN",
+   "week": 17,
+   "start": "2027-01-01T01:15Z",
+   "home": "Bengals",
+   "away": "Ravens",
+   "bet": "spread",
+   "side": "Ravens",
+   "line": 8.0,
+   "book": "bovada",
+   "edge": 3.0,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-28T23:41Z",
+   "projection": {
+    "home": 28.0,
+    "away": 23.0,
+    "total": 51.0
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 2.0,
+    "side_is_home": false,
+    "moved_against": 0.7,
+    "note": null,
+    "factors": [
+     {
+      "label": "Bengals offense",
+      "points": -3.9
+     },
+     {
+      "label": "Ravens defense",
+      "points": -0.9
+     },
+     {
+      "label": "Bengals defense",
+      "points": 0.9
+     },
+     {
+      "label": "Home field",
+      "points": -0.7
+     },
+     {
+      "label": "Ravens offense",
+      "points": -0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Ravens.",
+     "Recent headlines mention an injury or absence for the Bengals."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": -7.67
+  },
+  "2026_17_KC_LAC:spread": {
+   "game": "2026_17_KC_LAC",
+   "week": 17,
+   "start": "2027-01-03T01:00Z",
+   "home": "Chargers",
+   "away": "Chiefs",
+   "bet": "spread",
+   "side": "Chiefs",
+   "line": -7.0,
+   "book": "draftkings",
+   "edge": 3.2,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-28T23:41Z",
+   "projection": {
+    "home": 16.0,
+    "away": 26.2,
+    "total": 42.3
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": null,
+    "side_is_home": false,
+    "moved_against": 1.0,
+    "note": null,
+    "factors": [
+     {
+      "label": "Chiefs defense",
+      "points": 3.6
+     },
+     {
+      "label": "Chargers offense",
+      "points": 3.6
+     },
+     {
+      "label": "Chargers defense",
+      "points": 2.1
+     },
+     {
+      "label": "Chiefs offense",
+      "points": 1.6
+     },
+     {
+      "label": "Home field",
+      "points": -0.7
+     }
+    ],
+    "risks": [
+     "Recent headlines mention an injury or absence for the Chargers."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 7.0
+  },
+  "2026_17_BUF_MIA:total": {
+   "game": "2026_17_BUF_MIA",
+   "week": 17,
+   "start": "2027-01-03T18:00Z",
+   "home": "Dolphins",
+   "away": "Bills",
+   "bet": "total",
+   "side": "Under",
+   "line": 44.0,
+   "book": "bovada",
+   "edge": -3.7,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-28T23:41Z",
+   "projection": {
+    "home": 18.4,
+    "away": 29.2,
+    "total": 47.7
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 10.0,
+    "side_is_home": null,
+    "moved_against": -3.3,
+    "note": null,
+    "factors": [
+     {
+      "label": "Bills offense",
+      "points": -4.6
+     },
+     {
+      "label": "Dolphins offense",
+      "points": 4.1
+     },
+     {
+      "label": "Dolphins defense",
+      "points": -2.1
+     },
+     {
+      "label": "Bills defense",
+      "points": 0.7
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Dolphins. Read them below before betting.",
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "Recent headlines mention an injury or absence for the Bills."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 43.67
+  },
+  "2026_17_MIN_NYJ:spread": {
+   "game": "2026_17_MIN_NYJ",
+   "week": 17,
+   "start": "2027-01-03T18:00Z",
+   "home": "Jets",
+   "away": "Vikings",
+   "bet": "spread",
+   "side": "Jets",
+   "line": 4.5,
+   "book": "draftkings",
+   "edge": 3.5,
+   "tier": "model",
+   "pattern": null,
+   "cover": 0.505,
+   "called": "2026-12-28T23:41Z",
+   "projection": {
+    "home": 18.4,
+    "away": 19.4,
+    "total": 37.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 8.0,
+    "side_is_home": true,
+    "moved_against": 0.8,
+    "note": null,
+    "factors": [
+     {
+      "label": "Vikings defense",
+      "points": -4.1
+     },
+     {
+      "label": "Vikings offense",
+      "points": 2.6
+     },
+     {
+      "label": "Home field",
+      "points": 0.7
+     },
+     {
+      "label": "Jets offense",
+      "points": -0.7
+     },
+     {
+      "label": "Jets defense",
+      "points": 0.5
+     }
+    ],
+    "risks": [
+     "Recent headlines mention a quarterback issue for the Jets. Read them below before betting.",
+     "The Jets' most recent starter, C.Klubnik, isn't the QB who played most of the season (G.Smith). The grades still mostly reflect G.Smith.",
+     "Recent headlines mention an injury or absence for the Vikings."
+    ],
+    "news_qb": true,
+    "news_injury": true
+   },
+   "close": 4.33
+  },
+  "2026_17_DET_CHI:total": {
+   "game": "2026_17_DET_CHI",
+   "week": 17,
+   "start": "2027-01-03T21:25Z",
+   "home": "Bears",
+   "away": "Lions",
+   "bet": "total",
+   "side": "Under",
+   "line": 51.5,
+   "book": "draftkings",
+   "edge": 0.7,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-28T23:41Z",
+   "projection": {
+    "home": 26.0,
+    "away": 24.8,
+    "total": 50.8
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 10.0,
+    "side_is_home": null,
+    "moved_against": -0.5,
+    "note": null,
+    "factors": [
+     {
+      "label": "Lions offense",
+      "points": -3.8
+     },
+     {
+      "label": "Bears offense",
+      "points": -2.6
+     },
+     {
+      "label": "Bears defense",
+      "points": 1.5
+     },
+     {
+      "label": "Lions defense",
+      "points": -0.2
+     }
+    ],
+    "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "Recent headlines mention an injury or absence for the Lions.",
+     "Recent headlines mention an injury or absence for the Bears."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 51.5
   }
  }
 }
