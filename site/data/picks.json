@@ -1,7 +1,7 @@
 {
  "summary": {
   "graded": 184,
-  "pending": 23,
+  "pending": 24,
   "overall": {
    "wins": 100,
    "losses": 83,
@@ -11830,7 +11830,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 17.33
+   "close": 16.0
   },
   "2026_17_MIN_NYJ:total": {
    "game": "2026_17_MIN_NYJ",
@@ -11886,7 +11886,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 37.5
+   "close": 38.33
   },
   "2026_17_PIT_TEN:spread": {
    "game": "2026_17_PIT_TEN",
@@ -11945,7 +11945,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 2.33
+   "close": 2.5
   },
   "2026_17_PIT_TEN:total": {
    "game": "2026_17_PIT_TEN",
@@ -12001,7 +12001,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 38.0
+   "close": 38.33
   },
   "2026_17_IND_CLE:spread": {
    "game": "2026_17_IND_CLE",
@@ -12061,7 +12061,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -4.5
+   "close": -5.67
   },
   "2026_17_LV_ARI:total": {
    "game": "2026_17_LV_ARI",
@@ -12117,7 +12117,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 46.5
+   "close": 46.67
   },
   "2026_17_PHI_SF:spread": {
    "game": "2026_17_PHI_SF",
@@ -12233,7 +12233,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 40.5
+   "close": 41.17
   },
   "2026_17_DEN_NE:spread": {
    "game": "2026_17_DEN_NE",
@@ -12291,7 +12291,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 2.83
+   "close": 2.67
   },
   "2026_17_DEN_NE:total": {
    "game": "2026_17_DEN_NE",
@@ -12467,7 +12467,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 5.67
+   "close": 5.5
   },
   "2026_17_DET_CHI:spread": {
    "game": "2026_17_DET_CHI",
@@ -12521,7 +12521,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -5.17
+   "close": -5.5
   },
   "2026_17_HOU_GB:spread": {
    "game": "2026_17_HOU_GB",
@@ -12637,7 +12637,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -10.5
+   "close": -10.83
   },
   "2026_17_KC_LAC:spread": {
    "game": "2026_17_KC_LAC",
@@ -12749,7 +12749,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.67
+   "close": 43.5
   },
   "2026_17_MIN_NYJ:spread": {
    "game": "2026_17_MIN_NYJ",
@@ -12818,33 +12818,33 @@
    "away": "Lions",
    "bet": "total",
    "side": "Under",
-   "line": 51.5,
+   "line": 49.5,
    "book": "draftkings",
-   "edge": 0.7,
-   "tier": "lean",
-   "pattern": "wind10",
-   "cover": 0.538,
-   "called": "2026-12-28T23:41Z",
+   "edge": -0.4,
+   "tier": "strong",
+   "pattern": "wind15",
+   "cover": 0.57,
+   "called": "2026-12-30T20:35Z",
    "projection": {
-    "home": 26.0,
-    "away": 24.8,
-    "total": 50.8
+    "home": 25.5,
+    "away": 24.4,
+    "total": 49.9
    },
    "features": {
     "neutral": false,
     "playoff": false,
-    "wind": 10.0,
+    "wind": 15.0,
     "side_is_home": null,
-    "moved_against": -0.5,
-    "note": null,
+    "moved_against": -2.5,
+    "note": "Wind forecast of 15 mph, but kickoff is 97 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours.",
     "factors": [
      {
       "label": "Lions offense",
-      "points": -3.8
+      "points": -3.4
      },
      {
       "label": "Bears offense",
-      "points": -2.6
+      "points": -2.7
      },
      {
       "label": "Bears defense",
@@ -12852,15 +12852,15 @@
      },
      {
       "label": "Lions defense",
-      "points": -0.2
+      "points": 0.3
      }
     ],
     "risks": [
+     "Recent headlines mention a quarterback issue for the Lions. Read them below before betting.",
      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-     "Recent headlines mention an injury or absence for the Lions.",
      "Recent headlines mention an injury or absence for the Bears."
     ],
-    "news_qb": false,
+    "news_qb": true,
     "news_injury": true
    },
    "close": 49.5
@@ -12978,7 +12978,62 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -3.5
+   "close": -2.83
+  },
+  "2026_17_HOU_GB:total": {
+   "game": "2026_17_HOU_GB",
+   "week": 17,
+   "start": "2027-01-05T01:15Z",
+   "home": "Packers",
+   "away": "Texans",
+   "bet": "total",
+   "side": "Under",
+   "line": 42.5,
+   "book": "fanduel",
+   "edge": -1.9,
+   "tier": "lean",
+   "pattern": "wind10",
+   "cover": 0.538,
+   "called": "2026-12-30T20:35Z",
+   "projection": {
+    "home": 23.1,
+    "away": 21.3,
+    "total": 44.4
+   },
+   "features": {
+    "neutral": false,
+    "playoff": false,
+    "wind": 12.0,
+    "side_is_home": null,
+    "moved_against": -3.7,
+    "note": null,
+    "factors": [
+     {
+      "label": "Texans defense",
+      "points": 1.2
+     },
+     {
+      "label": "Packers offense",
+      "points": -1.1
+     },
+     {
+      "label": "Packers defense",
+      "points": 1.0
+     },
+     {
+      "label": "Texans offense",
+      "points": 0.1
+     }
+    ],
+    "risks": [
+     "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
+     "Recent headlines mention an injury or absence for the Texans.",
+     "Recent headlines mention an injury or absence for the Packers."
+    ],
+    "news_qb": false,
+    "news_injury": true
+   },
+   "close": 41.83
   }
  }
 }
