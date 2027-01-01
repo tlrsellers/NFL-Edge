@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:48Z",
+ "updated": "2027-01-01T03:03Z",
  "week": 17,
  "season": 2026,
  "sample": false,
@@ -16,38 +16,31 @@
    "away": "Ravens",
    "venue": "Paycor Stadium",
    "roof": "outdoors",
-   "weather": {
-    "wind": 2.0,
-    "wind_text": "2 mph",
-    "temp": 34,
-    "short": "Mostly Cloudy",
-    "rain": 0,
-    "checked": "2026-12-31T20:48Z"
-   },
+   "weather": null,
    "lines": {
     "draftkings": {
-     "spread_home": -10.5,
-     "spread_home_price": -113,
-     "spread_away_price": -106,
-     "total": 51.5,
-     "over_price": -110,
-     "under_price": -109
+     "spread_home": -6.5,
+     "spread_home_price": -146,
+     "spread_away_price": 109,
+     "total": 61.5,
+     "over_price": -125,
+     "under_price": -105
     },
     "fanduel": {
-     "spread_home": -10.5,
-     "spread_home_price": -115,
-     "spread_away_price": -105,
-     "total": 51.5,
-     "over_price": -110,
-     "under_price": -110
+     "spread_home": -6.5,
+     "spread_home_price": -112,
+     "spread_away_price": -118,
+     "total": 61.5,
+     "over_price": -102,
+     "under_price": -130
     },
     "bovada": {
-     "spread_home": -11.0,
-     "spread_home_price": -108,
-     "spread_away_price": -112,
-     "total": 51.5,
-     "over_price": -110,
-     "under_price": -110
+     "spread_home": -6.5,
+     "spread_home_price": -115,
+     "spread_away_price": -115,
+     "total": 60.5,
+     "over_price": -115,
+     "under_price": -115
     }
    },
    "open": {
@@ -135,6 +128,11 @@
      "2026-12-31T20:48Z",
      -10.67,
      51.5
+    ],
+    [
+     "2027-01-01T03:03Z",
+     -6.5,
+     61.17
     ]
    ],
    "projection": {
@@ -147,43 +145,44 @@
     "spread": {
      "bet": "spread",
      "side": "Ravens",
-     "line": 11.0,
-     "book": "bovada",
-     "edge": 5.9,
-     "label": "Ravens +11",
-     "cover": 0.509,
-     "tier": "model",
-     "moved_against": 3.7,
+     "line": 6.5,
+     "book": "draftkings",
+     "edge": 1.4,
+     "label": "Ravens +6.5",
+     "cover": 0.502,
+     "tier": "pass",
+     "moved_against": -0.5,
      "pattern": null
     },
     "total": {
      "bet": "total",
      "side": "Under",
-     "line": 51.5,
+     "line": 61.5,
      "book": "draftkings",
-     "edge": 0.5,
-     "label": "Under 51.5",
-     "cover": 0.501,
+     "edge": 10.5,
+     "label": "Under 61.5",
+     "cover": 0.516,
      "pattern": null,
-     "tier": "pass",
-     "moved_against": 0.5
+     "tier": "model",
+     "moved_against": 10.2
     }
    },
    "best": {
-    "bet": "spread",
-    "side": "Ravens",
-    "line": 11.0,
-    "book": "bovada",
-    "edge": 5.9,
-    "label": "Ravens +11",
-    "cover": 0.509,
+    "bet": "total",
+    "side": "Under",
+    "line": 61.5,
+    "book": "draftkings",
+    "edge": 10.5,
+    "label": "Under 61.5",
+    "cover": 0.516,
+    "pattern": null,
     "tier": "model",
-    "moved_against": 3.7,
-    "pattern": null
+    "moved_against": 10.2
    },
+   "news": {},
    "why": {
-    "spread": {
-     "summary": "The model has the Bengals by 5.1; the market has the Bengals by 11.0. That's a 5.9 point gap on Ravens +11 at Bovada.",
+    "total": {
+     "summary": "The model projects 51.0 total points; the best Under number is 61.5. That's a 10.5 point gap.",
      "factors": [
       {
        "label": "Bengals offense",
@@ -195,28 +194,23 @@
       },
       {
        "label": "Bengals defense",
-       "points": 0.9
-      },
-      {
-       "label": "Home field",
-       "points": -0.7
+       "points": -0.9
       },
       {
        "label": "Ravens offense",
-       "points": -0.5
+       "points": 0.5
       }
      ],
-     "factor_note": "How the model gets to its number, in points for the Ravens. Built only from this season's games, opponent-adjusted; pace is 53 plays a side.",
+     "factor_note": "Points each unit adds to (or takes from) the Under, compared with two average teams.",
      "reasons": [
       "Model leans are shown so you can see what the numbers say, but they're unproven: in 27 seasons of week-by-week replays, the model's side against the closing line won about 50%.",
-      "The Bengals offense is better than average, worth 3.9 points against the Ravens.",
-      "The Ravens defense is worse than average, worth 0.9 points against the Ravens.",
-      "The Bengals defense is worse than average, worth 0.9 points for the Ravens."
+      "The Bengals offense works against the Under by 3.9 points.",
+      "The Ravens defense works against the Under by 0.9 points."
      ],
      "checks": [
       {
        "ok": true,
-       "text": "Model edge of 5.9 points (over the 3-point bar for a model lean)."
+       "text": "Model edge of 10.5 points (over the 3-point bar for a model lean)."
       },
       {
        "ok": false,
@@ -224,11 +218,11 @@
       },
       {
        "ok": null,
-       "text": "Estimated chance to win: 50.9%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
+       "text": "Estimated chance to win: 51.6%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
       },
       {
        "ok": null,
-       "text": "The line has moved 3.7 against this side since it opened."
+       "text": "The line has moved 10.2 against this side since it opened."
       },
       {
        "ok": null,
@@ -236,178 +230,12 @@
       }
      ],
      "risks": [
-      "Recent headlines mention an injury or absence for the Ravens.",
-      "Recent headlines mention an injury or absence for the Bengals."
+      "A 10.5 point gap on an NFL total is far outside what the model gets right. Treat it as a sign the model is missing something."
      ],
      "evidence": [
-      "Live this season: 35-40 (47%), beating the closing line by +0.2 points on average."
+      "Live this season: 36-29-1 (55%), beating the closing line by +0.1 points on average."
      ],
-     "news": [
-      {
-       "title": "Ex-Ravens Star Injured in Fight With Falcons First-Round Pick James Pearce Jr.: Report",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0RoZ0dzNHhFc21Ndk1IaVhHN3p5a3BqV0tXWW51NXBBUU5uc2NreVdsLU04RHZFSExQZ3M0Q3BLVk1Wa2QzTUtyY2tBZHNoVndfVmRBbmxPUlRRd3FrSTlpbXl1b21qT2hFT1I5UksxblZLWjVLX2gzVTV3LVZHaG1PVVREN0Rp?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T20:47+00:00",
-       "flag": "injury",
-       "team": "Ravens"
-      },
-      {
-       "title": "Ravens vs. Bengals Preview: Top Storylines, Key Matchups And X-Factors",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT3NlaEhyUExJVkkzT0dsRElmYm5yU1Q0dHBESlp2UGc2MHdPbVBiTVNnZEVkUUdWNlB2VlRyMFlraTBOWm1VWUNMamUybkE1RGhnWVEtUlNwbklKRlZwQlFTRVJaSjd6eEtPWXBlNFRybkxuWks2U0JaSHBRdFJEeTRyQUd6YTVTS3FNZVM4cy1SbDRDdldQWHZRaFNGbWZOTi0zbi13Tkk2U05va25qNnhiREZkdw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": null,
-       "team": "Ravens"
-      },
-      {
-       "title": "Ravens vs. Bengals live updates: Baltimore enters game as big underdog",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbU9WcUdFY1Y5TTJJeERHSVlHd1d4RktLcnc5WEdGQUE0czY4aDlmLVRXOFZJX25rWmplN1czdWtCVjJRSmlyR25heVdGSkNNQ3hEOTdUcjQ4YzBwazROQlEybDNpNmVxYmhRcUdWMnlxQjNFbG56TTQ5dmRQQlMwZFM3NHk2eTg?oc=5",
-       "source": "Baltimore Sun",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": null,
-       "team": "Ravens"
-      },
-      {
-       "title": "Thursday Night Football Week 17 Best Bets: Baltimore Ravens at Cincinnati Bengals",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNy1Oa2ZKR0ZNcTg0MXhqWTcxS0tyeDh0Tm4yZU82RXc5MzQwQTg2VlRHQ0NCQTllSmpEUHZ3WnE0cjVoU1FIWVhnRDRtNDlvc3dBeWNPWVJYUXgxNVZiT3RVU01kcFZBMzM1NU80ZUxxM3JxX2lZbHl4OFp4c2tDLTlqeTAwSkIyX016NHpKZk5Sd082RXpzUndERUpMcFVHZ2lYX0p0Q3dQaDZH?oc=5",
-       "source": "Mile High Sports",
-       "published": "2026-12-31T23:19+00:00",
-       "flag": null,
-       "team": "Ravens"
-      },
-      {
-       "title": "Ravens vs. Bengals odds, picks, predictions for \u2018Thursday Night Football\u2019 - The Athletic",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVDNtdVkxOW1XRk1Xeks4WGlYMWdCMkVpYlZvbURkbDZjZzNXbFhzNU1IRXRPNW53YlNYUHZfdGFMYTBYSzBKOG81Mk1hNVdMS0NzT28zcEx2N2xVNDFKUjZiWlVueGFVLVROYVlZX184VVBsV1ZzR24zaUlIUDVtb3NKYjd6YUkwRWRUd3ZQUFdEblNsdTk2VmUwbVVkekYwQUlfb3YyZXBRVkdUbWVGaEpJN1F0Tk5Va1RKeV9n?oc=5",
-       "source": "The New York Times",
-       "published": "2026-12-31T23:06+00:00",
-       "flag": null,
-       "team": "Ravens"
-      },
-      {
-       "title": "Will Nate Wiggins play against the Cincinnati Bengals today? Latest injury update on the Baltimore Ravens cornerback",
-       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdFNKUlNHYXFsZTlfRGJBWGlXazZzWGRicldkc0dzN1Bya3VMN2hwX0gxZmFvdUEyeFhQMjBobUszUkx0MVFVenRwcnpnaTdPNVZxTkd3VnNtMVM0WFRtYTNTZ1JLbVdRanYyb1pRVmozR2RYd05SbUR6MlRGREVyYTdWX216T1BPZ1ZUNXEzOXJTbERoTk9PMmlHVzVXeWV0TU9TTWpRLXM0T2ZkcUpuaEJEdGtOOXFBRlV4UTg2RlpuUVZsMTVteVJGNVdLaHdNREF3RHo0THpkT09wbnRSYzE0TmFmekpjUHBWR01CLXJUYUd0dlVacmxub2VyRDJ6Wl9pRFlTcDcwbWZpQTgxdGxLT0dzR01ScERNc1B3?oc=5",
-       "source": "The Times of India",
-       "published": "2026-12-31T19:30+00:00",
-       "flag": "injury",
-       "team": "Bengals"
-      },
-      {
-       "title": "Bengals\u2019 $5 Million Lineman Undergoes Emergency Surgery Ahead Of New Year\u2019s Eve Game",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUx1d3FLYndSY1p6RmVqZVJRRkdkQUI4M3RXRU55YnFTVmNZWElkVGxwdTh6b2RpS1JEVG5oUTRCWFo3djN3cmRXaVNWRmpRS2NrRFhwTnhrVlRXNEE5N0dBWTluS1VfV1RkbEsxdDI1emNGc0x6bHFic1dvdnZ6bGx0aDNwSEFRLXJhaWdYRDJaQQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T17:32+00:00",
-       "flag": "injury",
-       "team": "Bengals"
-      },
-      {
-       "title": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRVV3V0RrUFFFQnVhMTg0blJ5SmZlWlhQWnJWQ0RhQ3QxRkx2RldocExkNGlaYy1QdFRpcFdUVFR3dmdNWkNEdF8zQWRqLXVVSW5TdUhXSVA0czIwcUxRT0Y1Y1I2VWpMN3gweGN5eFhaZjZ4UDB1SjdvOTFlOXhrUGpLZTVCNkJ2eXBsWHRIRVNjZUN4dXZ6SkY2NVk2UQ?oc=5",
-       "source": "ESPN",
-       "published": "2026-12-31T14:28+00:00",
-       "flag": "injury",
-       "team": "Bengals"
-      },
-      {
-       "title": "Is Samaje Perine Playing Tonight? (Injury Update, Betting Impact for Ravens vs. Bengals in NFL Week 17)",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmR6UXpyREVvWnlJeUJFamZYeUp3V1V1OGQ4eU5ZUUpMN0duYkdBcXlucFc3S3hQbS1zeHF4bjJKNXBrNzlMSGctTldfbV9walBkVW9LTWRTSlhvRzFNdjdFR1NRY3BTNW5YOEJ2ZjVzSWJpb3VCa2FSNEF6X3l2NVoya3doenprcGhTZ0sxV1dob1dJdHJld2hNeVl1V3ZrdFpROTRLd0RMWFlNLUN6Qw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T13:12+00:00",
-       "flag": "injury",
-       "team": "Bengals"
-      },
-      {
-       "title": "Is Chase Brown Playing Tonight? (Injury Update, Betting Impact for Ravens vs. Bengals in NFL Week 17)",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlE4VkdnVi02ZkJXdUhWVXpleWp3a1BZbjlKeGM5ZXBtMlZuR2RNZTVJTjBmYms5dG43cnN1X3BJTWdsMWlrZXc4ampzNDg1cUNQd1MtalV3ZHFpckNMWDI0Nl9aWmtPR1BLNEQxandqenhULUtfb2RIR2NEYnRfb1V5ODJady16aE9oVERtakIyQjRjNzNyblJfTG5Mc010bFN4Sk5oZUx6X2pvSkE?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T13:05+00:00",
-       "flag": "injury",
-       "team": "Bengals"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Ravens": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Ex-Ravens Star Injured in Fight With Falcons First-Round Pick James Pearce Jr.: Report",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0RoZ0dzNHhFc21Ndk1IaVhHN3p5a3BqV0tXWW51NXBBUU5uc2NreVdsLU04RHZFSExQZ3M0Q3BLVk1Wa2QzTUtyY2tBZHNoVndfVmRBbmxPUlRRd3FrSTlpbXl1b21qT2hFT1I5UksxblZLWjVLX2gzVTV3LVZHaG1PVVREN0Rp?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T20:47+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Ravens vs. Bengals Preview: Top Storylines, Key Matchups And X-Factors",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT3NlaEhyUExJVkkzT0dsRElmYm5yU1Q0dHBESlp2UGc2MHdPbVBiTVNnZEVkUUdWNlB2VlRyMFlraTBOWm1VWUNMamUybkE1RGhnWVEtUlNwbklKRlZwQlFTRVJaSjd6eEtPWXBlNFRybkxuWks2U0JaSHBRdFJEeTRyQUd6YTVTS3FNZVM4cy1SbDRDdldQWHZRaFNGbWZOTi0zbi13Tkk2U05va25qNnhiREZkdw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": null
-      },
-      {
-       "title": "Ravens vs. Bengals live updates: Baltimore enters game as big underdog",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbU9WcUdFY1Y5TTJJeERHSVlHd1d4RktLcnc5WEdGQUE0czY4aDlmLVRXOFZJX25rWmplN1czdWtCVjJRSmlyR25heVdGSkNNQ3hEOTdUcjQ4YzBwazROQlEybDNpNmVxYmhRcUdWMnlxQjNFbG56TTQ5dmRQQlMwZFM3NHk2eTg?oc=5",
-       "source": "Baltimore Sun",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": null
-      },
-      {
-       "title": "Thursday Night Football Week 17 Best Bets: Baltimore Ravens at Cincinnati Bengals",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNy1Oa2ZKR0ZNcTg0MXhqWTcxS0tyeDh0Tm4yZU82RXc5MzQwQTg2VlRHQ0NCQTllSmpEUHZ3WnE0cjVoU1FIWVhnRDRtNDlvc3dBeWNPWVJYUXgxNVZiT3RVU01kcFZBMzM1NU80ZUxxM3JxX2lZbHl4OFp4c2tDLTlqeTAwSkIyX016NHpKZk5Sd082RXpzUndERUpMcFVHZ2lYX0p0Q3dQaDZH?oc=5",
-       "source": "Mile High Sports",
-       "published": "2026-12-31T23:19+00:00",
-       "flag": null
-      },
-      {
-       "title": "Ravens vs. Bengals odds, picks, predictions for \u2018Thursday Night Football\u2019 - The Athletic",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVDNtdVkxOW1XRk1Xeks4WGlYMWdCMkVpYlZvbURkbDZjZzNXbFhzNU1IRXRPNW53YlNYUHZfdGFMYTBYSzBKOG81Mk1hNVdMS0NzT28zcEx2N2xVNDFKUjZiWlVueGFVLVROYVlZX184VVBsV1ZzR24zaUlIUDVtb3NKYjd6YUkwRWRUd3ZQUFdEblNsdTk2VmUwbVVkekYwQUlfb3YyZXBRVkdUbWVGaEpJN1F0Tk5Va1RKeV9n?oc=5",
-       "source": "The New York Times",
-       "published": "2026-12-31T23:06+00:00",
-       "flag": null
-      }
-     ]
-    },
-    "Bengals": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Will Nate Wiggins play against the Cincinnati Bengals today? Latest injury update on the Baltimore Ravens cornerback",
-       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdFNKUlNHYXFsZTlfRGJBWGlXazZzWGRicldkc0dzN1Bya3VMN2hwX0gxZmFvdUEyeFhQMjBobUszUkx0MVFVenRwcnpnaTdPNVZxTkd3VnNtMVM0WFRtYTNTZ1JLbVdRanYyb1pRVmozR2RYd05SbUR6MlRGREVyYTdWX216T1BPZ1ZUNXEzOXJTbERoTk9PMmlHVzVXeWV0TU9TTWpRLXM0T2ZkcUpuaEJEdGtOOXFBRlV4UTg2RlpuUVZsMTVteVJGNVdLaHdNREF3RHo0THpkT09wbnRSYzE0TmFmekpjUHBWR01CLXJUYUd0dlVacmxub2VyRDJ6Wl9pRFlTcDcwbWZpQTgxdGxLT0dzR01ScERNc1B3?oc=5",
-       "source": "The Times of India",
-       "published": "2026-12-31T19:30+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Bengals\u2019 $5 Million Lineman Undergoes Emergency Surgery Ahead Of New Year\u2019s Eve Game",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUx1d3FLYndSY1p6RmVqZVJRRkdkQUI4M3RXRU55YnFTVmNZWElkVGxwdTh6b2RpS1JEVG5oUTRCWFo3djN3cmRXaVNWRmpRS2NrRFhwTnhrVlRXNEE5N0dBWTluS1VfV1RkbEsxdDI1emNGc0x6bHFic1dvdnZ6bGx0aDNwSEFRLXJhaWdYRDJaQQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T17:32+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRVV3V0RrUFFFQnVhMTg0blJ5SmZlWlhQWnJWQ0RhQ3QxRkx2RldocExkNGlaYy1QdFRpcFdUVFR3dmdNWkNEdF8zQWRqLXVVSW5TdUhXSVA0czIwcUxRT0Y1Y1I2VWpMN3gweGN5eFhaZjZ4UDB1SjdvOTFlOXhrUGpLZTVCNkJ2eXBsWHRIRVNjZUN4dXZ6SkY2NVk2UQ?oc=5",
-       "source": "ESPN",
-       "published": "2026-12-31T14:28+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Is Samaje Perine Playing Tonight? (Injury Update, Betting Impact for Ravens vs. Bengals in NFL Week 17)",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmR6UXpyREVvWnlJeUJFamZYeUp3V1V1OGQ4eU5ZUUpMN0duYkdBcXlucFc3S3hQbS1zeHF4bjJKNXBrNzlMSGctTldfbV9walBkVW9LTWRTSlhvRzFNdjdFR1NRY3BTNW5YOEJ2ZjVzSWJpb3VCa2FSNEF6X3l2NVoya3doenprcGhTZ0sxV1dob1dJdHJld2hNeVl1V3ZrdFpROTRLd0RMWFlNLUN6Qw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T13:12+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Is Chase Brown Playing Tonight? (Injury Update, Betting Impact for Ravens vs. Bengals in NFL Week 17)",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlE4VkdnVi02ZkJXdUhWVXpleWp3a1BZbjlKeGM5ZXBtMlZuR2RNZTVJTjBmYms5dG43cnN1X3BJTWdsMWlrZXc4ampzNDg1cUNQd1MtalV3ZHFpckNMWDI0Nl9aWmtPR1BLNEQxandqenhULUtfb2RIR2NEYnRfb1V5ODJady16aE9oVERtakIyQjRjNzNyblJfTG5Mc010bFN4Sk5oZUx6X2pvSkE?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T13:05+00:00",
-       "flag": "injury"
-      }
-     ]
+     "news": []
     }
    }
   },
@@ -428,7 +256,7 @@
     "temp": 63,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
@@ -449,8 +277,8 @@
     },
     "bovada": {
      "spread_home": -6.5,
-     "spread_home_price": -108,
-     "spread_away_price": -112,
+     "spread_home_price": -112,
+     "spread_away_price": -108,
      "total": 43.0,
      "over_price": -112,
      "under_price": -108
@@ -504,6 +332,11 @@
     ],
     [
      "2026-12-31T20:48Z",
+     -6.5,
+     43.33
+    ],
+    [
+     "2027-01-01T03:03Z",
      -6.5,
      43.33
     ]
@@ -569,11 +402,11 @@
    "lines": {
     "draftkings": {
      "spread_home": 7.5,
-     "spread_home_price": -113,
-     "spread_away_price": -106,
-     "total": 44.5,
-     "over_price": -102,
-     "under_price": -117
+     "spread_home_price": -117,
+     "spread_away_price": -103,
+     "total": 43.5,
+     "over_price": -123,
+     "under_price": 102
     },
     "fanduel": {
      "spread_home": 7.5,
@@ -584,9 +417,9 @@
      "under_price": -105
     },
     "bovada": {
-     "spread_home": 7.5,
-     "spread_home_price": -115,
-     "spread_away_price": -105,
+     "spread_home": 7.0,
+     "spread_home_price": -103,
+     "spread_away_price": -117,
      "total": 44.0,
      "over_price": -110,
      "under_price": -110
@@ -652,6 +485,11 @@
      "2026-12-31T20:48Z",
      7.5,
      44.0
+    ],
+    [
+     "2027-01-01T03:03Z",
+     7.33,
+     43.67
     ]
    ],
    "projection": {
@@ -664,41 +502,104 @@
     "spread": {
      "bet": "spread",
      "side": "Chiefs",
-     "line": -7.5,
-     "book": "draftkings",
-     "edge": 2.7,
-     "label": "Chiefs -7.5",
-     "cover": 0.504,
-     "tier": "pass",
-     "moved_against": 0.5,
+     "line": -7.0,
+     "book": "bovada",
+     "edge": 3.2,
+     "label": "Chiefs -7",
+     "cover": 0.505,
+     "tier": "model",
+     "moved_against": 0.7,
      "pattern": null
     },
     "total": {
      "bet": "total",
      "side": "Under",
-     "line": 44.5,
-     "book": "draftkings",
-     "edge": 2.3,
-     "label": "Under 44.5",
+     "line": 44.0,
+     "book": "bovada",
+     "edge": 1.8,
+     "label": "Under 44",
      "cover": 0.503,
      "pattern": null,
      "tier": "pass",
-     "moved_against": -2.0
+     "moved_against": -2.3
     }
    },
    "best": {
     "bet": "spread",
     "side": "Chiefs",
-    "line": -7.5,
-    "book": "draftkings",
-    "edge": 2.7,
-    "label": "Chiefs -7.5",
-    "cover": 0.504,
-    "tier": "pass",
-    "moved_against": 0.5,
+    "line": -7.0,
+    "book": "bovada",
+    "edge": 3.2,
+    "label": "Chiefs -7",
+    "cover": 0.505,
+    "tier": "model",
+    "moved_against": 0.7,
     "pattern": null
    },
-   "why": {}
+   "news": {},
+   "why": {
+    "spread": {
+     "summary": "The model has the Chiefs by 10.2; the market has the Chiefs by 7.0. That's a 3.2 point gap on Chiefs -7 at Bovada.",
+     "factors": [
+      {
+       "label": "Chiefs defense",
+       "points": 3.6
+      },
+      {
+       "label": "Chargers offense",
+       "points": 3.6
+      },
+      {
+       "label": "Chargers defense",
+       "points": 2.1
+      },
+      {
+       "label": "Chiefs offense",
+       "points": 1.6
+      },
+      {
+       "label": "Home field",
+       "points": -0.7
+      }
+     ],
+     "factor_note": "How the model gets to its number, in points for the Chiefs. Built only from this season's games, opponent-adjusted; pace is 52 plays a side.",
+     "reasons": [
+      "Model leans are shown so you can see what the numbers say, but they're unproven: in 27 seasons of week-by-week replays, the model's side against the closing line won about 50%.",
+      "The Chiefs defense is better than average, worth 3.6 points for the Chiefs.",
+      "The Chargers offense is worse than average, worth 3.6 points for the Chiefs.",
+      "The Chargers defense is worse than average, worth 2.1 points for the Chiefs.",
+      "The Chiefs run defense (8.8) should shut down the Chargers run offense (2.6).",
+      "The Chiefs pass defense (7.1) should shut down the Chargers pass offense (2.4)."
+     ],
+     "checks": [
+      {
+       "ok": true,
+       "text": "Model edge of 3.2 points (over the 3-point bar for a model lean)."
+      },
+      {
+       "ok": false,
+       "text": "Matches a pattern that has beaten the closing line over many seasons."
+      },
+      {
+       "ok": null,
+       "text": "Estimated chance to win: 50.5%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
+      },
+      {
+       "ok": null,
+       "text": "The line has moved 0.7 against this side since it opened."
+      },
+      {
+       "ok": null,
+       "text": "Check the official injury report for both starting quarterbacks before betting."
+      }
+     ],
+     "risks": [],
+     "evidence": [
+      "Live this season: 35-40 (47%), beating the closing line by +0.2 points on average."
+     ],
+     "news": []
+    }
+   }
   },
   {
    "id": "2026_17_NO_ATL",
@@ -793,6 +694,11 @@
      "2026-12-31T20:48Z",
      2.33,
      45.17
+    ],
+    [
+     "2027-01-01T03:03Z",
+     2.33,
+     45.17
     ]
    ],
    "projection": {
@@ -858,7 +764,7 @@
     "temp": 49,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
@@ -941,6 +847,11 @@
      "2026-12-31T20:48Z",
      3.67,
      45.5
+    ],
+    [
+     "2027-01-01T03:03Z",
+     3.67,
+     45.5
     ]
    ],
    "projection": {
@@ -1006,7 +917,7 @@
     "temp": 41,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
@@ -1018,17 +929,17 @@
      "under_price": -109
     },
     "fanduel": {
-     "spread_home": -5.5,
-     "spread_home_price": -120,
-     "spread_away_price": 100,
+     "spread_home": -6.5,
+     "spread_home_price": -105,
+     "spread_away_price": -115,
      "total": 40.5,
      "over_price": -120,
      "under_price": 100
     },
     "bovada": {
-     "spread_home": -6.5,
-     "spread_home_price": -110,
-     "spread_away_price": -110,
+     "spread_home": -7.0,
+     "spread_home_price": -105,
+     "spread_away_price": -115,
      "total": 41.5,
      "over_price": -117,
      "under_price": -103
@@ -1089,6 +1000,11 @@
      "2026-12-31T20:48Z",
      -6.17,
      41.17
+    ],
+    [
+     "2027-01-01T03:03Z",
+     -6.67,
+     41.17
     ]
    ],
    "projection": {
@@ -1101,13 +1017,13 @@
     "spread": {
      "bet": "spread",
      "side": "Colts",
-     "line": 6.5,
-     "book": "draftkings",
-     "edge": 2.8,
-     "label": "Colts +6.5",
-     "cover": 0.504,
-     "tier": "pass",
-     "moved_against": 0.4,
+     "line": 7.0,
+     "book": "bovada",
+     "edge": 3.3,
+     "label": "Colts +7",
+     "cover": 0.505,
+     "tier": "model",
+     "moved_against": 0.9,
      "pattern": null
     },
     "total": {
@@ -1126,16 +1042,82 @@
    "best": {
     "bet": "spread",
     "side": "Colts",
-    "line": 6.5,
-    "book": "draftkings",
-    "edge": 2.8,
-    "label": "Colts +6.5",
-    "cover": 0.504,
-    "tier": "pass",
-    "moved_against": 0.4,
+    "line": 7.0,
+    "book": "bovada",
+    "edge": 3.3,
+    "label": "Colts +7",
+    "cover": 0.505,
+    "tier": "model",
+    "moved_against": 0.9,
     "pattern": null
    },
-   "why": {}
+   "news": {},
+   "why": {
+    "spread": {
+     "summary": "The model has the Browns by 3.7; the market has the Browns by 7.0. That's a 3.3 point gap on Colts +7 at Bovada.",
+     "factors": [
+      {
+       "label": "Colts offense",
+       "points": -2.7
+      },
+      {
+       "label": "Browns offense",
+       "points": 2.7
+      },
+      {
+       "label": "Colts defense",
+       "points": -2.1
+      },
+      {
+       "label": "Browns defense",
+       "points": -0.8
+      },
+      {
+       "label": "Home field",
+       "points": -0.7
+      }
+     ],
+     "factor_note": "How the model gets to its number, in points for the Colts. Built only from this season's games, opponent-adjusted; pace is 53 plays a side.",
+     "reasons": [
+      "Model leans are shown so you can see what the numbers say, but they're unproven: in 27 seasons of week-by-week replays, the model's side against the closing line won about 50%.",
+      "The Colts offense is worse than average, worth 2.7 points against the Colts.",
+      "The Browns offense is worse than average, worth 2.7 points for the Colts.",
+      "The Colts defense is worse than average, worth 2.1 points against the Colts.",
+      "The Browns run offense (3.9) should beat the Colts run defense (0.2).",
+      "The Browns pass defense (5.2) should shut down the Colts pass offense (1.6)."
+     ],
+     "checks": [
+      {
+       "ok": true,
+       "text": "Model edge of 3.3 points (over the 3-point bar for a model lean)."
+      },
+      {
+       "ok": false,
+       "text": "Matches a pattern that has beaten the closing line over many seasons."
+      },
+      {
+       "ok": null,
+       "text": "Estimated chance to win: 50.5%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
+      },
+      {
+       "ok": null,
+       "text": "The line has moved 0.9 against this side since it opened."
+      },
+      {
+       "ok": null,
+       "text": "Check the official injury report for both starting quarterbacks before betting."
+      }
+     ],
+     "risks": [
+      "The Browns' most recent starter, S.Sanders, isn't the QB who played most of the season (D.Watson). The grades still mostly reflect D.Watson.",
+      "The Colts' most recent starter, A.Richardson, isn't the QB who played most of the season (D.Jones). The grades still mostly reflect D.Jones."
+     ],
+     "evidence": [
+      "Live this season: 35-40 (47%), beating the closing line by +0.2 points on average."
+     ],
+     "news": []
+    }
+   }
   },
   {
    "id": "2026_17_NYG_DAL",
@@ -1220,6 +1202,11 @@
      "2026-12-31T20:48Z",
      -2.83,
      53.5
+    ],
+    [
+     "2027-01-01T03:03Z",
+     -2.83,
+     53.5
     ]
    ],
    "projection": {
@@ -1285,16 +1272,16 @@
     "temp": 72,
     "short": "Sunny",
     "rain": 1,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
      "spread_home": 16.5,
      "spread_home_price": -114,
      "spread_away_price": -105,
-     "total": 43.5,
-     "over_price": -115,
-     "under_price": -104
+     "total": 44.5,
+     "over_price": -105,
+     "under_price": -114
     },
     "fanduel": {
      "spread_home": 16.5,
@@ -1306,11 +1293,11 @@
     },
     "bovada": {
      "spread_home": 16.5,
-     "spread_home_price": -112,
-     "spread_away_price": -108,
-     "total": 43.5,
-     "over_price": -115,
-     "under_price": -105
+     "spread_home_price": -110,
+     "spread_away_price": -110,
+     "total": 44.5,
+     "over_price": -108,
+     "under_price": -112
     }
    },
    "open": {
@@ -1368,6 +1355,11 @@
      "2026-12-31T20:48Z",
      16.5,
      43.5
+    ],
+    [
+     "2027-01-01T03:03Z",
+     16.5,
+     44.17
     ]
    ],
    "projection": {
@@ -1393,13 +1385,13 @@
      "bet": "total",
      "side": "Over",
      "line": 43.5,
-     "book": "draftkings",
+     "book": "fanduel",
      "edge": 4.2,
      "label": "Over 43.5",
      "cover": 0.506,
      "pattern": null,
      "tier": "model",
-     "moved_against": 3.5
+     "moved_against": 2.8
     }
    },
    "best": {
@@ -1414,6 +1406,7 @@
     "moved_against": 0.5,
     "pattern": null
    },
+   "news": {},
    "why": {
     "spread": {
      "summary": "The model has the Bills by 10.8; the market has the Bills by 16.5. That's a 5.7 point gap on Dolphins +16.5 at DraftKings.",
@@ -1470,95 +1463,11 @@
        "text": "Check the official injury report for both starting quarterbacks before betting."
       }
      ],
-     "risks": [
-      "Recent headlines mention a quarterback issue for the Dolphins. Read them below before betting.",
-      "Recent headlines mention an injury or absence for the Bills."
-     ],
+     "risks": [],
      "evidence": [
       "Live this season: 35-40 (47%), beating the closing line by +0.2 points on average."
      ],
-     "news": [
-      {
-       "title": "DJ Moore knee injury news gives Bills big reason to watch Saturday",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUpIZnYwcWdsNEtLLTdXWTBtMG5XckUxeEZyWmNhN1ZrQjE0bDhxWFNpb2RKZ1lQTFdhekFib09HN3JtVG1VXzA4UnBoUi1yUVNfUG5tMkR3NGw4SkRGOXdKN3Z6dGV6WHI1b1cwM19NSkl2cGpsV0F2M3BUMnpNanBaX3JtM2tnSWFscFl2ckc2dlR0MHpjSG8tdllsODcxdk1LOWxfbmpYSVVOMGc?oc=5",
-       "source": "Lyndy's Sports Annuals",
-       "published": "2026-12-31T12:41+00:00",
-       "flag": "injury",
-       "team": "Bills"
-      },
-      {
-       "title": "Joe Brady Delivers DJ Moore Plan After Missing Bills Practice",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzA0elpsb2hVdWVIWW5YanF5a1lxcTVYLTRselZXS2tMWlM4VHNQbWxxRVlvSXhma0ZwS0s0OFVZVlB3NEQ1aUZ6UE80WXdFRUdqZDl5VzcwbGt0VW5qTF92MHBPS2RlaFdNQkt1c3NJUXo2ZlF0TGpZMTN1cko4TFduS1RGRkk?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T20:33+00:00",
-       "flag": "injury",
-       "team": "Bills"
-      },
-      {
-       "title": "Does Bengals-Ravens Matter to Bills? AFC Playoff Picture Impact",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY01BaUZ4bUJmME1MaWF1elFuY0g5MTdKcWNqaFpYZlozbkZCbUV1eGl5MVpJOFRCNmVZSnRGNnpMV2d1WlBPM2dWRFJKTWxza3NVSTdJdUZFUEszVHJ1ODloeVpaWWhUaDBTZFgzR3ZKd05wbnRaZGMzNkQ4REhLcE82b2R1YW1CSkprV0FDNnZ1VnNHSDFiVzFWM1M0U3Q1NlREU2JR?oc=5",
-       "source": "Heavy.com",
-       "published": "2026-12-31T23:30+00:00",
-       "flag": null,
-       "team": "Bills"
-      },
-      {
-       "title": "Bills Named Logical Landing Spot for Free-Agent Edge Rusher Ahead of Super Bowl Push",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmpGVXpINUtRcm1PQXRTZjlJZ2lPUGVxSkdkelc2Z1dzQ1JpQnVUUXpiSXFPSzVuR2FtTG1QLTRCZlJMX2UyWTZaQlBiaDl6aHF4VXdpSGZ2M19zRnNQb1B1b3lxcV90ZkpVVnAxcUZUal9UTXhieHZSZTdJNmVFeDhDRWVWS253Q09aVFlITkplQktLUGJOQTc1RHNmaW5fOVA2OVRRM1U3d3Z1WTdwV3l4bGhuUQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T21:45+00:00",
-       "flag": null,
-       "team": "Bills"
-      },
-      {
-       "title": "\u2018Biggest Threat to the Buffalo Bills\u2019 \u2014 6-Time Pro Bowler Sounds Alarm for Josh Allen\u2019s Team Over Potential Playoff Opponent in Race to Super Bowl",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzZKc3FQenNTUmV3MVg0UU40cVBYOVh0dEFaSDEzQ2k1V2FkMFl1SE9EX1NtcHJCVlBBa2VjWG1qbjl0bWdxRlF1WXRKTWM0R0I3MmRsQS1qOExVTUNyTWdhc2x6THZ3cUZkT1Z3MlVsYXZlajRnWkVWbG1nRG9mLXJCcktkMzd1clJr?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T21:42+00:00",
-       "flag": null,
-       "team": "Bills"
-      },
-      {
-       "title": "Miami Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source says",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWdnUWVWNWUwRUMyLXZza2djckdnSlJsMmRORTZTTDlvYnBNM2xPZHFTdVAtOV93blN2bnpFZEFzUG1XVzlYcFA0bmtlUEcwWkUyc0hHYnQ4Y3Q0NUtWV21RLUYtNzd0RWJfZzdhcERiZjJZZW9RcnB0Ym54MVlGYg?oc=5",
-       "source": "CBS News",
-       "published": "2026-12-29T12:41+00:00",
-       "flag": "qb",
-       "team": "Dolphins"
-      },
-      {
-       "title": "Dolphins Could Strike Gold by Trading No. 1 Pick in 2027 Draft",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEo4NWR3b1U0ZFRqYnlfcU16SmZFUnFLZHBycnkzWldPSUNpbjVRQVR4NmpkLW1JQXN4OGctS0dTX0dadjh2TS1TcG9iaVFkMlU0VzhTQ0N0eF90elFNM3A2SHhtc0xsdUtpZzlkUnN1QWJ1dTM1Y0NCYk9idmlSc2lLSTBzTHVWS0ZvdmllMy0?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": null,
-       "team": "Dolphins"
-      },
-      {
-       "title": "3 potential X-factors on the Bills offense vs. Dolphins in Week 17",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3JMMVlQdkNMWjZfb3J0MVUza3VQejhUd2t4YTNUMWFIOXJIRFBLLVNQTVpXWEFpbi1VYTVRZkREMVVwczh6eUtMalBOemRPZ3habFZtdW8tUF9KNUlYV1RIMTIxSENkMFRLUzhKc1hSX2VJbW1acUZFclFnNWJWbzI3ejBwMFFkX2l0cVFkM0JmWHo3Y0pZcFB5aFR3dEt6NkNIXzBmdmdSSWd0ZGR5RzRLZHpYWDdlZmZJTTFWRGVPQTZNbHVKMURKUGsxck5nZERicXFaRXFILUE?oc=5",
-       "source": "Bills Wire",
-       "published": "2026-12-31T22:30+00:00",
-       "flag": null,
-       "team": "Dolphins"
-      },
-      {
-       "title": "New Dolphins Linebacker, Joly's New Job, Incentive Watch",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3lQU0Z0OURtb1RkUXJJSjVvdDBGdVF3MUFHLTJxRDljQjhLNnhQRHUwdWRENVVEZGh5VmpVYkhtMndPb3k0UjhzdVdnSU1rVUtXUk84dVItbVcxc3RHZVlaUkRDaGg1Wm1NQjgtNWZadmhaazFwdUlpc1RnUlZ3TlVPU0JnT0RhclQyY3JfRVJOcXJSRDRHeHEtYmdfMlB4R1VjWjVQYw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T22:27+00:00",
-       "flag": null,
-       "team": "Dolphins"
-      },
-      {
-       "title": "Dolphins Urged To Ditch QB Plans And Make Hometown Heisman Winner No. 1 Pick",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbjlzTTdvajUzVVlqZlBMYlJ2cjY5OXR4U29qemlPNVpscXRobGhBbVYwQnNyeFJJVGpFbGtvUmJ5M0JhdTg1RU92Nml1UDRIcXhCelJKaGkzV1o3MHVKNGxObkI4UjB3emtNQzVQeURSdmJXa3VGYmNEV3pqSl9wRU56NGhwSlVtY1E?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:24+00:00",
-       "flag": null,
-       "team": "Dolphins"
-      }
-     ]
+     "news": []
     },
     "total": {
      "summary": "The model projects 47.7 total points; the best Over number is 43.5. That's a 4.2 point gap.",
@@ -1601,186 +1510,18 @@
       },
       {
        "ok": null,
-       "text": "The line has moved 3.5 against this side since it opened."
+       "text": "The line has moved 2.8 against this side since it opened."
       },
       {
        "ok": null,
        "text": "Check the official injury report for both starting quarterbacks before betting."
       }
      ],
-     "risks": [
-      "Recent headlines mention a quarterback issue for the Dolphins. Read them below before betting.",
-      "Recent headlines mention an injury or absence for the Bills."
-     ],
+     "risks": [],
      "evidence": [
       "Live this season: 36-29-1 (55%), beating the closing line by +0.1 points on average."
      ],
-     "news": [
-      {
-       "title": "DJ Moore knee injury news gives Bills big reason to watch Saturday",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUpIZnYwcWdsNEtLLTdXWTBtMG5XckUxeEZyWmNhN1ZrQjE0bDhxWFNpb2RKZ1lQTFdhekFib09HN3JtVG1VXzA4UnBoUi1yUVNfUG5tMkR3NGw4SkRGOXdKN3Z6dGV6WHI1b1cwM19NSkl2cGpsV0F2M3BUMnpNanBaX3JtM2tnSWFscFl2ckc2dlR0MHpjSG8tdllsODcxdk1LOWxfbmpYSVVOMGc?oc=5",
-       "source": "Lyndy's Sports Annuals",
-       "published": "2026-12-31T12:41+00:00",
-       "flag": "injury",
-       "team": "Bills"
-      },
-      {
-       "title": "Joe Brady Delivers DJ Moore Plan After Missing Bills Practice",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzA0elpsb2hVdWVIWW5YanF5a1lxcTVYLTRselZXS2tMWlM4VHNQbWxxRVlvSXhma0ZwS0s0OFVZVlB3NEQ1aUZ6UE80WXdFRUdqZDl5VzcwbGt0VW5qTF92MHBPS2RlaFdNQkt1c3NJUXo2ZlF0TGpZMTN1cko4TFduS1RGRkk?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T20:33+00:00",
-       "flag": "injury",
-       "team": "Bills"
-      },
-      {
-       "title": "Does Bengals-Ravens Matter to Bills? AFC Playoff Picture Impact",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY01BaUZ4bUJmME1MaWF1elFuY0g5MTdKcWNqaFpYZlozbkZCbUV1eGl5MVpJOFRCNmVZSnRGNnpMV2d1WlBPM2dWRFJKTWxza3NVSTdJdUZFUEszVHJ1ODloeVpaWWhUaDBTZFgzR3ZKd05wbnRaZGMzNkQ4REhLcE82b2R1YW1CSkprV0FDNnZ1VnNHSDFiVzFWM1M0U3Q1NlREU2JR?oc=5",
-       "source": "Heavy.com",
-       "published": "2026-12-31T23:30+00:00",
-       "flag": null,
-       "team": "Bills"
-      },
-      {
-       "title": "Bills Named Logical Landing Spot for Free-Agent Edge Rusher Ahead of Super Bowl Push",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmpGVXpINUtRcm1PQXRTZjlJZ2lPUGVxSkdkelc2Z1dzQ1JpQnVUUXpiSXFPSzVuR2FtTG1QLTRCZlJMX2UyWTZaQlBiaDl6aHF4VXdpSGZ2M19zRnNQb1B1b3lxcV90ZkpVVnAxcUZUal9UTXhieHZSZTdJNmVFeDhDRWVWS253Q09aVFlITkplQktLUGJOQTc1RHNmaW5fOVA2OVRRM1U3d3Z1WTdwV3l4bGhuUQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T21:45+00:00",
-       "flag": null,
-       "team": "Bills"
-      },
-      {
-       "title": "\u2018Biggest Threat to the Buffalo Bills\u2019 \u2014 6-Time Pro Bowler Sounds Alarm for Josh Allen\u2019s Team Over Potential Playoff Opponent in Race to Super Bowl",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzZKc3FQenNTUmV3MVg0UU40cVBYOVh0dEFaSDEzQ2k1V2FkMFl1SE9EX1NtcHJCVlBBa2VjWG1qbjl0bWdxRlF1WXRKTWM0R0I3MmRsQS1qOExVTUNyTWdhc2x6THZ3cUZkT1Z3MlVsYXZlajRnWkVWbG1nRG9mLXJCcktkMzd1clJr?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T21:42+00:00",
-       "flag": null,
-       "team": "Bills"
-      },
-      {
-       "title": "Miami Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source says",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWdnUWVWNWUwRUMyLXZza2djckdnSlJsMmRORTZTTDlvYnBNM2xPZHFTdVAtOV93blN2bnpFZEFzUG1XVzlYcFA0bmtlUEcwWkUyc0hHYnQ4Y3Q0NUtWV21RLUYtNzd0RWJfZzdhcERiZjJZZW9RcnB0Ym54MVlGYg?oc=5",
-       "source": "CBS News",
-       "published": "2026-12-29T12:41+00:00",
-       "flag": "qb",
-       "team": "Dolphins"
-      },
-      {
-       "title": "Dolphins Could Strike Gold by Trading No. 1 Pick in 2027 Draft",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEo4NWR3b1U0ZFRqYnlfcU16SmZFUnFLZHBycnkzWldPSUNpbjVRQVR4NmpkLW1JQXN4OGctS0dTX0dadjh2TS1TcG9iaVFkMlU0VzhTQ0N0eF90elFNM3A2SHhtc0xsdUtpZzlkUnN1QWJ1dTM1Y0NCYk9idmlSc2lLSTBzTHVWS0ZvdmllMy0?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": null,
-       "team": "Dolphins"
-      },
-      {
-       "title": "3 potential X-factors on the Bills offense vs. Dolphins in Week 17",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3JMMVlQdkNMWjZfb3J0MVUza3VQejhUd2t4YTNUMWFIOXJIRFBLLVNQTVpXWEFpbi1VYTVRZkREMVVwczh6eUtMalBOemRPZ3habFZtdW8tUF9KNUlYV1RIMTIxSENkMFRLUzhKc1hSX2VJbW1acUZFclFnNWJWbzI3ejBwMFFkX2l0cVFkM0JmWHo3Y0pZcFB5aFR3dEt6NkNIXzBmdmdSSWd0ZGR5RzRLZHpYWDdlZmZJTTFWRGVPQTZNbHVKMURKUGsxck5nZERicXFaRXFILUE?oc=5",
-       "source": "Bills Wire",
-       "published": "2026-12-31T22:30+00:00",
-       "flag": null,
-       "team": "Dolphins"
-      },
-      {
-       "title": "New Dolphins Linebacker, Joly's New Job, Incentive Watch",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3lQU0Z0OURtb1RkUXJJSjVvdDBGdVF3MUFHLTJxRDljQjhLNnhQRHUwdWRENVVEZGh5VmpVYkhtMndPb3k0UjhzdVdnSU1rVUtXUk84dVItbVcxc3RHZVlaUkRDaGg1Wm1NQjgtNWZadmhaazFwdUlpc1RnUlZ3TlVPU0JnT0RhclQyY3JfRVJOcXJSRDRHeHEtYmdfMlB4R1VjWjVQYw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T22:27+00:00",
-       "flag": null,
-       "team": "Dolphins"
-      },
-      {
-       "title": "Dolphins Urged To Ditch QB Plans And Make Hometown Heisman Winner No. 1 Pick",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbjlzTTdvajUzVVlqZlBMYlJ2cjY5OXR4U29qemlPNVpscXRobGhBbVYwQnNyeFJJVGpFbGtvUmJ5M0JhdTg1RU92Nml1UDRIcXhCelJKaGkzV1o3MHVKNGxObkI4UjB3emtNQzVQeURSdmJXa3VGYmNEV3pqSl9wRU56NGhwSlVtY1E?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:24+00:00",
-       "flag": null,
-       "team": "Dolphins"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Bills": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "DJ Moore knee injury news gives Bills big reason to watch Saturday",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUpIZnYwcWdsNEtLLTdXWTBtMG5XckUxeEZyWmNhN1ZrQjE0bDhxWFNpb2RKZ1lQTFdhekFib09HN3JtVG1VXzA4UnBoUi1yUVNfUG5tMkR3NGw4SkRGOXdKN3Z6dGV6WHI1b1cwM19NSkl2cGpsV0F2M3BUMnpNanBaX3JtM2tnSWFscFl2ckc2dlR0MHpjSG8tdllsODcxdk1LOWxfbmpYSVVOMGc?oc=5",
-       "source": "Lyndy's Sports Annuals",
-       "published": "2026-12-31T12:41+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Joe Brady Delivers DJ Moore Plan After Missing Bills Practice",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzA0elpsb2hVdWVIWW5YanF5a1lxcTVYLTRselZXS2tMWlM4VHNQbWxxRVlvSXhma0ZwS0s0OFVZVlB3NEQ1aUZ6UE80WXdFRUdqZDl5VzcwbGt0VW5qTF92MHBPS2RlaFdNQkt1c3NJUXo2ZlF0TGpZMTN1cko4TFduS1RGRkk?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T20:33+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Does Bengals-Ravens Matter to Bills? AFC Playoff Picture Impact",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY01BaUZ4bUJmME1MaWF1elFuY0g5MTdKcWNqaFpYZlozbkZCbUV1eGl5MVpJOFRCNmVZSnRGNnpMV2d1WlBPM2dWRFJKTWxza3NVSTdJdUZFUEszVHJ1ODloeVpaWWhUaDBTZFgzR3ZKd05wbnRaZGMzNkQ4REhLcE82b2R1YW1CSkprV0FDNnZ1VnNHSDFiVzFWM1M0U3Q1NlREU2JR?oc=5",
-       "source": "Heavy.com",
-       "published": "2026-12-31T23:30+00:00",
-       "flag": null
-      },
-      {
-       "title": "Bills Named Logical Landing Spot for Free-Agent Edge Rusher Ahead of Super Bowl Push",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmpGVXpINUtRcm1PQXRTZjlJZ2lPUGVxSkdkelc2Z1dzQ1JpQnVUUXpiSXFPSzVuR2FtTG1QLTRCZlJMX2UyWTZaQlBiaDl6aHF4VXdpSGZ2M19zRnNQb1B1b3lxcV90ZkpVVnAxcUZUal9UTXhieHZSZTdJNmVFeDhDRWVWS253Q09aVFlITkplQktLUGJOQTc1RHNmaW5fOVA2OVRRM1U3d3Z1WTdwV3l4bGhuUQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T21:45+00:00",
-       "flag": null
-      },
-      {
-       "title": "\u2018Biggest Threat to the Buffalo Bills\u2019 \u2014 6-Time Pro Bowler Sounds Alarm for Josh Allen\u2019s Team Over Potential Playoff Opponent in Race to Super Bowl",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzZKc3FQenNTUmV3MVg0UU40cVBYOVh0dEFaSDEzQ2k1V2FkMFl1SE9EX1NtcHJCVlBBa2VjWG1qbjl0bWdxRlF1WXRKTWM0R0I3MmRsQS1qOExVTUNyTWdhc2x6THZ3cUZkT1Z3MlVsYXZlajRnWkVWbG1nRG9mLXJCcktkMzd1clJr?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T21:42+00:00",
-       "flag": null
-      }
-     ]
-    },
-    "Dolphins": {
-     "qb_alert": true,
-     "injury": false,
-     "headlines": [
-      {
-       "title": "Miami Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source says",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWdnUWVWNWUwRUMyLXZza2djckdnSlJsMmRORTZTTDlvYnBNM2xPZHFTdVAtOV93blN2bnpFZEFzUG1XVzlYcFA0bmtlUEcwWkUyc0hHYnQ4Y3Q0NUtWV21RLUYtNzd0RWJfZzdhcERiZjJZZW9RcnB0Ym54MVlGYg?oc=5",
-       "source": "CBS News",
-       "published": "2026-12-29T12:41+00:00",
-       "flag": "qb"
-      },
-      {
-       "title": "Dolphins Could Strike Gold by Trading No. 1 Pick in 2027 Draft",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEo4NWR3b1U0ZFRqYnlfcU16SmZFUnFLZHBycnkzWldPSUNpbjVRQVR4NmpkLW1JQXN4OGctS0dTX0dadjh2TS1TcG9iaVFkMlU0VzhTQ0N0eF90elFNM3A2SHhtc0xsdUtpZzlkUnN1QWJ1dTM1Y0NCYk9idmlSc2lLSTBzTHVWS0ZvdmllMy0?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": null
-      },
-      {
-       "title": "3 potential X-factors on the Bills offense vs. Dolphins in Week 17",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3JMMVlQdkNMWjZfb3J0MVUza3VQejhUd2t4YTNUMWFIOXJIRFBLLVNQTVpXWEFpbi1VYTVRZkREMVVwczh6eUtMalBOemRPZ3habFZtdW8tUF9KNUlYV1RIMTIxSENkMFRLUzhKc1hSX2VJbW1acUZFclFnNWJWbzI3ejBwMFFkX2l0cVFkM0JmWHo3Y0pZcFB5aFR3dEt6NkNIXzBmdmdSSWd0ZGR5RzRLZHpYWDdlZmZJTTFWRGVPQTZNbHVKMURKUGsxck5nZERicXFaRXFILUE?oc=5",
-       "source": "Bills Wire",
-       "published": "2026-12-31T22:30+00:00",
-       "flag": null
-      },
-      {
-       "title": "New Dolphins Linebacker, Joly's New Job, Incentive Watch",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3lQU0Z0OURtb1RkUXJJSjVvdDBGdVF3MUFHLTJxRDljQjhLNnhQRHUwdWRENVVEZGh5VmpVYkhtMndPb3k0UjhzdVdnSU1rVUtXUk84dVItbVcxc3RHZVlaUkRDaGg1Wm1NQjgtNWZadmhaazFwdUlpc1RnUlZ3TlVPU0JnT0RhclQyY3JfRVJOcXJSRDRHeHEtYmdfMlB4R1VjWjVQYw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T22:27+00:00",
-       "flag": null
-      },
-      {
-       "title": "Dolphins Urged To Ditch QB Plans And Make Hometown Heisman Winner No. 1 Pick",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbjlzTTdvajUzVVlqZlBMYlJ2cjY5OXR4U29qemlPNVpscXRobGhBbVYwQnNyeFJJVGpFbGtvUmJ5M0JhdTg1RU92Nml1UDRIcXhCelJKaGkzV1o3MHVKNGxObkI4UjB3emtNQzVQeURSdmJXa3VGYmNEV3pqSl9wRU56NGhwSlVtY1E?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:24+00:00",
-       "flag": null
-      }
-     ]
+     "news": []
     }
    }
   },
@@ -1801,7 +1542,7 @@
     "temp": 40,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
@@ -1822,8 +1563,8 @@
     },
     "bovada": {
      "spread_home": 4.0,
-     "spread_home_price": -108,
-     "spread_away_price": -112,
+     "spread_home_price": -110,
+     "spread_away_price": -110,
      "total": 38.0,
      "over_price": -110,
      "under_price": -110
@@ -1879,6 +1620,11 @@
      "2026-12-31T20:48Z",
      4.0,
      38.33
+    ],
+    [
+     "2027-01-01T03:03Z",
+     4.0,
+     38.33
     ]
    ],
    "projection": {
@@ -1925,6 +1671,7 @@
     "moved_against": 0.5,
     "pattern": null
    },
+   "news": {},
    "why": {
     "spread": {
      "summary": "The model has the Vikings by 0.9; the market has the Vikings by 4.5. That's a 3.6 point gap on Jets +4.5 at FanDuel.",
@@ -1980,179 +1727,12 @@
       }
      ],
      "risks": [
-      "Recent headlines mention a quarterback issue for the Jets. Read them below before betting.",
-      "The Jets' most recent starter, C.Klubnik, isn't the QB who played most of the season (G.Smith). The grades still mostly reflect G.Smith.",
-      "Recent headlines mention an injury or absence for the Vikings."
+      "The Jets' most recent starter, C.Klubnik, isn't the QB who played most of the season (G.Smith). The grades still mostly reflect G.Smith."
      ],
      "evidence": [
       "Live this season: 35-40 (47%), beating the closing line by +0.2 points on average."
      ],
-     "news": [
-      {
-       "title": "MN Vikings Open Practice Window for Injured Linebacker",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdnc5RWh5aGRvZDQ1RGkwcVp1OEZPUjkwSENad1Q4bDBqMVE4M2pxT28wSnVUSVJ1anBrajRjTGhJUEtQYk9WTF9FdXM5WW9pdFAtZTF1U0djQmRSNEhENFdGc0lBQkF1Vkw0UUdSel96MzVkWUdHOGQ0RzlhWDZFNDNEamp3VmotQTE1Sw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T19:49+00:00",
-       "flag": "injury",
-       "team": "Vikings"
-      },
-      {
-       "title": "Vikings\u2019 Latest Injury News Could Change Their Offensive Plans",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNZY2NDTXQ0UFdRTFk3cHh0bDdudU5vRkxveElad2kxTm5HaGRFRGdXVU93c1NwZ1dwcDdZSlZGTlF0LW15Q0xkclBpcHh4VFpYaTVUZW5YaVgtWWVXc3VsYmxVV1daLUR3THczOTlNQ2Z1YUJqcjNWaUdSQ1pYb05IWmg2Z2RHaHY5UHZn?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T03:44+00:00",
-       "flag": "injury",
-       "team": "Vikings"
-      },
-      {
-       "title": "Minnesota Vikings at New York Jets: Second Injury Report",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWlzc1h3WFpxYndjXzVTellDbHdNZDMzVGg2VWFVMHJCMWEwOW5oYWYta2JnSXFLT2JNOHRYRFotRGNlUFdhQm9vZm9LM2JkYWltZHYycXhhWldrOTk0cnRIZC02V0FCSEFoMEh3M3pLYmZBb3lpTEN4N0F1T2YyWFRlT1FIWkVuNU9peU5yRnY?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:24+00:00",
-       "flag": null,
-       "team": "Vikings"
-      },
-      {
-       "title": "Vikings Have an Obvious Reason for Dumping Carson Wentz Instead of Max Brosmer",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdk9rN3FWY3gyd0dnYTdDeGdIRHBIS1JfUHRaRW5DaTJzMkY3ejBTd1RsS3d5M1pkT2dZN1hpX0hhRHFVU0FZNEZta29pQTlTVWVKTVh4Mk83MFlKSlU0a0k5NGdnanVzNncxUWdsbEZIV2tzWTdZMGxMNTE3ZElUY2dyeHJsRnNySjNCQ1BrRDBuN2ExWG9XRkthM1FkcFhNNzhFUUdjazdfamQyMF9EQzF3?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T23:00+00:00",
-       "flag": null,
-       "team": "Vikings"
-      },
-      {
-       "title": "Analyst says it is time for 'serious change' with the Vikings",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXRkZmtZcWN2SDhPWDhUNTNXREs0UFhMWUstMHhHN1ZOOGlOUWczcWtwSE05VGhSNHBRSFlEWTZqbVdtVUtKNUpQNzJtTTNGbjhXaEQ2bm9Ib1l2RlVyZU1RLWowRFlXYms4dExESXFlbEIwZFVYSDB0TUM3dDhUUGFRa0JWMFl1VThpdnJR?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:55+00:00",
-       "flag": null,
-       "team": "Vikings"
-      },
-      {
-       "title": "Geno Smith injury update surfaces ahead of Jets-Vikings matchup",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYTd3ajc3WG82Vmp5aUY1UHRaakd0OHR0T3pQWmQ1X3lFZ0ZRRGhRUjRTdHl1aHpzRUNwOXRjWXBMSElJX3ZRLVRnUEZEMnNlVEFPVGtuaFFyQTcyR1ZmOG5yd1k3dE9KaHlxeWFoMFZmMkdGQm5XZm9WRVU4X0NZdU9vMDJTSlktUFdmcTNMdnkyTlRGS3lXY2Q2WWhtX05hLU5EYW9pdm5yT2ZuMWgzR3VMY2ZDVkE?oc=5",
-       "source": "ClutchPoints",
-       "published": "2026-12-31T22:47+00:00",
-       "flag": "injury",
-       "team": "Jets"
-      },
-      {
-       "title": "Jets' Latest Geno Smith Injury Update Highlights Difficult Reality for Aaron Glenn",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0w2NnNpeEF6UzlSa1FWMmxQVW5xT2RqbmRYTDI5cmljWm9yVkltZEg4Vlg5MHhCZEdidWtVQ2RFaGdUdTYzam5oNVROZEhBV0c0amdBalJLTWZhS1ZnNEFGeWUzWWdaX0tkT1RjVmFCTzkzWHV3T1FHRzh6UXhPcXEtclpxVlczSHJ5c3BiUWJheDhGSW83cjhqR3dnb0ZhLUk1aEt5MVdsX2hBbWl5Z0MzWU0?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T16:00+00:00",
-       "flag": "injury",
-       "team": "Jets"
-      },
-      {
-       "title": "New York Jets quarterback Geno Smith addresses the circumstances surrounding his recent injury",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWXk2c0ZRTjNlZlhMaHFGSFJBX3JkbkR5QS1JRWtPVVItSUwzRklRZ3NZcDRXZThSTTkycUlJd2FqSlBjR01aV0hPNlM0ekZaTUhrZ3E0ZWsyWmVpNkFsV1FYREwwV3YzT0JnRk1jQlNoX3hPVFk1OGhiaV9uVUdMcHBfckh2Z0tHWE91bjZuZzA2Rm02Z0JDZklzbw?oc=5",
-       "source": "NFL.com",
-       "published": "2026-12-30T22:59+00:00",
-       "flag": "qb",
-       "team": "Jets"
-      },
-      {
-       "title": "Minnesota Vikings at New York Jets: Second Injury Report",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWlzc1h3WFpxYndjXzVTellDbHdNZDMzVGg2VWFVMHJCMWEwOW5oYWYta2JnSXFLT2JNOHRYRFotRGNlUFdhQm9vZm9LM2JkYWltZHYycXhhWldrOTk0cnRIZC02V0FCSEFoMEh3M3pLYmZBb3lpTEN4N0F1T2YyWFRlT1FIWkVuNU9peU5yRnY?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:24+00:00",
-       "flag": null,
-       "team": "Jets"
-      },
-      {
-       "title": "VIDEO: How Jets rookie QB Cade Klubnik torched the New England Patriots in Week 16",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQlBwdVBGZmNQeXJPREdrcE1Hb21qUlA3OUdLUzBxUUdWYmVFckxUT1NfS1VKanNQSnNFb2ZIWGxTVjF0MlB4ZVFSc2FNOWpwaWJ5Rkpua01hOGhCRjJUUUtiRy0wSlM0MjFTSk80UW9aS0dfOUFBVnJXaHRvSEhtVmxHMDc?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:49+00:00",
-       "flag": null,
-       "team": "Jets"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Vikings": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "MN Vikings Open Practice Window for Injured Linebacker",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdnc5RWh5aGRvZDQ1RGkwcVp1OEZPUjkwSENad1Q4bDBqMVE4M2pxT28wSnVUSVJ1anBrajRjTGhJUEtQYk9WTF9FdXM5WW9pdFAtZTF1U0djQmRSNEhENFdGc0lBQkF1Vkw0UUdSel96MzVkWUdHOGQ0RzlhWDZFNDNEamp3VmotQTE1Sw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T19:49+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Vikings\u2019 Latest Injury News Could Change Their Offensive Plans",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNZY2NDTXQ0UFdRTFk3cHh0bDdudU5vRkxveElad2kxTm5HaGRFRGdXVU93c1NwZ1dwcDdZSlZGTlF0LW15Q0xkclBpcHh4VFpYaTVUZW5YaVgtWWVXc3VsYmxVV1daLUR3THczOTlNQ2Z1YUJqcjNWaUdSQ1pYb05IWmg2Z2RHaHY5UHZn?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T03:44+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Minnesota Vikings at New York Jets: Second Injury Report",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWlzc1h3WFpxYndjXzVTellDbHdNZDMzVGg2VWFVMHJCMWEwOW5oYWYta2JnSXFLT2JNOHRYRFotRGNlUFdhQm9vZm9LM2JkYWltZHYycXhhWldrOTk0cnRIZC02V0FCSEFoMEh3M3pLYmZBb3lpTEN4N0F1T2YyWFRlT1FIWkVuNU9peU5yRnY?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:24+00:00",
-       "flag": null
-      },
-      {
-       "title": "Vikings Have an Obvious Reason for Dumping Carson Wentz Instead of Max Brosmer",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdk9rN3FWY3gyd0dnYTdDeGdIRHBIS1JfUHRaRW5DaTJzMkY3ejBTd1RsS3d5M1pkT2dZN1hpX0hhRHFVU0FZNEZta29pQTlTVWVKTVh4Mk83MFlKSlU0a0k5NGdnanVzNncxUWdsbEZIV2tzWTdZMGxMNTE3ZElUY2dyeHJsRnNySjNCQ1BrRDBuN2ExWG9XRkthM1FkcFhNNzhFUUdjazdfamQyMF9EQzF3?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T23:00+00:00",
-       "flag": null
-      },
-      {
-       "title": "Analyst says it is time for 'serious change' with the Vikings",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXRkZmtZcWN2SDhPWDhUNTNXREs0UFhMWUstMHhHN1ZOOGlOUWczcWtwSE05VGhSNHBRSFlEWTZqbVdtVUtKNUpQNzJtTTNGbjhXaEQ2bm9Ib1l2RlVyZU1RLWowRFlXYms4dExESXFlbEIwZFVYSDB0TUM3dDhUUGFRa0JWMFl1VThpdnJR?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:55+00:00",
-       "flag": null
-      }
-     ]
-    },
-    "Jets": {
-     "qb_alert": true,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Geno Smith injury update surfaces ahead of Jets-Vikings matchup",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYTd3ajc3WG82Vmp5aUY1UHRaakd0OHR0T3pQWmQ1X3lFZ0ZRRGhRUjRTdHl1aHpzRUNwOXRjWXBMSElJX3ZRLVRnUEZEMnNlVEFPVGtuaFFyQTcyR1ZmOG5yd1k3dE9KaHlxeWFoMFZmMkdGQm5XZm9WRVU4X0NZdU9vMDJTSlktUFdmcTNMdnkyTlRGS3lXY2Q2WWhtX05hLU5EYW9pdm5yT2ZuMWgzR3VMY2ZDVkE?oc=5",
-       "source": "ClutchPoints",
-       "published": "2026-12-31T22:47+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Jets' Latest Geno Smith Injury Update Highlights Difficult Reality for Aaron Glenn",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0w2NnNpeEF6UzlSa1FWMmxQVW5xT2RqbmRYTDI5cmljWm9yVkltZEg4Vlg5MHhCZEdidWtVQ2RFaGdUdTYzam5oNVROZEhBV0c0amdBalJLTWZhS1ZnNEFGeWUzWWdaX0tkT1RjVmFCTzkzWHV3T1FHRzh6UXhPcXEtclpxVlczSHJ5c3BiUWJheDhGSW83cjhqR3dnb0ZhLUk1aEt5MVdsX2hBbWl5Z0MzWU0?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T16:00+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "New York Jets quarterback Geno Smith addresses the circumstances surrounding his recent injury",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWXk2c0ZRTjNlZlhMaHFGSFJBX3JkbkR5QS1JRWtPVVItSUwzRklRZ3NZcDRXZThSTTkycUlJd2FqSlBjR01aV0hPNlM0ekZaTUhrZ3E0ZWsyWmVpNkFsV1FYREwwV3YzT0JnRk1jQlNoX3hPVFk1OGhiaV9uVUdMcHBfckh2Z0tHWE91bjZuZzA2Rm02Z0JDZklzbw?oc=5",
-       "source": "NFL.com",
-       "published": "2026-12-30T22:59+00:00",
-       "flag": "qb"
-      },
-      {
-       "title": "Minnesota Vikings at New York Jets: Second Injury Report",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWlzc1h3WFpxYndjXzVTellDbHdNZDMzVGg2VWFVMHJCMWEwOW5oYWYta2JnSXFLT2JNOHRYRFotRGNlUFdhQm9vZm9LM2JkYWltZHYycXhhWldrOTk0cnRIZC02V0FCSEFoMEh3M3pLYmZBb3lpTEN4N0F1T2YyWFRlT1FIWkVuNU9peU5yRnY?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:24+00:00",
-       "flag": null
-      },
-      {
-       "title": "VIDEO: How Jets rookie QB Cade Klubnik torched the New England Patriots in Week 16",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQlBwdVBGZmNQeXJPREdrcE1Hb21qUlA3OUdLUzBxUUdWYmVFckxUT1NfS1VKanNQSnNFb2ZIWGxTVjF0MlB4ZVFSc2FNOWpwaWJ5Rkpua01hOGhCRjJUUUtiRy0wSlM0MjFTSk80UW9aS0dfOUFBVnJXaHRvSEhtVmxHMDc?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:49+00:00",
-       "flag": null
-      }
-     ]
+     "news": []
     }
    }
   },
@@ -2173,7 +1753,7 @@
     "temp": 69,
     "short": "Sunny",
     "rain": 0,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
@@ -2256,6 +1836,11 @@
      "2026-12-31T20:48Z",
      3.67,
      40.33
+    ],
+    [
+     "2027-01-01T03:03Z",
+     3.67,
+     40.33
     ]
    ],
    "projection": {
@@ -2321,7 +1906,7 @@
     "temp": 59,
     "short": "Mostly Cloudy",
     "rain": 3,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
@@ -2345,8 +1930,8 @@
      "spread_home_price": -103,
      "spread_away_price": -117,
      "total": 38.0,
-     "over_price": -112,
-     "under_price": -108
+     "over_price": -110,
+     "under_price": -110
     }
    },
    "open": {
@@ -2404,6 +1989,11 @@
      "2026-12-31T20:48Z",
      2.5,
      38.33
+    ],
+    [
+     "2027-01-01T03:03Z",
+     2.5,
+     38.33
     ]
    ],
    "projection": {
@@ -2452,6 +2042,7 @@
     "moved_against": -2.7,
     "tier": "lean"
    },
+   "news": {},
    "why": {
     "total": {
      "summary": "The forecast calls for 10 mph wind at kickoff in an outdoor stadium. Best Under number: 38.5 at DraftKings.",
@@ -2504,179 +2095,12 @@
      ],
      "risks": [
       "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-      "The Steelers' most recent starter, W.Howard, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers.",
-      "Recent headlines mention an injury or absence for the Steelers.",
-      "Recent headlines mention an injury or absence for the Titans."
+      "The Steelers' most recent starter, W.Howard, isn't the QB who played most of the season (A.Rodgers). The grades still mostly reflect A.Rodgers."
      ],
      "evidence": [
       "Live this season: 20-8 (71%), beating the closing line by +0.7 points on average."
      ],
-     "news": [
-      {
-       "title": "Titans superstar rookie gets bad injury news ahead of Week 17 vs. Steelers",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjgyNFZ1WXBnMmtTSEc3ZUw0MVYyWUtOZG9MbGVVMTdVYm9rWVNRRG1yRzhmeW1ZZzR5YTBHVmNsM0FxdERpLTZiZ0pUZjRuT2pPclVPTHg3VkNJUmg3VS1hSTNnRm1faXhpejNaWG5QTXpKXzJXWjFXOTlFeEVGc3ZiUDF3TWpUVUpPTG9R?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T13:01+00:00",
-       "flag": "injury",
-       "team": "Steelers"
-      },
-      {
-       "title": "Steelers get bad injury news on starting defender for Week 17 vs. Titans",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0FnTkdvcTRiTzBkMDlqaVppSzlkbS1IRzVwVUFSMXgzbXNHQlFRSDBtd0JweFZYUkNoanhwZVdXSlRPNjNqMlBUQ0pfR0RNOEM3UEdSQTBqY283QXhRaWhhcU5ROGhUV0ZzZVRjbTVvLU92XzBLT1ZKMmVoMS1WRUgxY1lBZ0pYZlpaVlVDcw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T11:31+00:00",
-       "flag": "injury",
-       "team": "Steelers"
-      },
-      {
-       "title": "3 Steelers who were snubbed from 2027 NFL Pro Bowl | See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Allison Lawhon, IMAGN IMAGES via Reuters Connect",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVDVRTWhWR01tZGlMOEpRcEk1aEQyVHlLbkI5cTRvSTRBRXM4d2ZmcFFMZklkTlZiQk1JZnJiQUFYbjY5TWRMUDNZRS1fNUQ3cDhMbzFBMTRXQ3laNXFreG9STmxxYmlia0RQaUpqZFFadXFqUVdNTW5ENWRKOG9pamRUaVJWY2Q5Qm9zRnNGcDYwdkp5S29uczdGZ2lxQTF1Y054S0EtOHBiWG1CU0dCNkpaVXBXX0FOdUNUZW9HX1FXaERkZkZ2b2w4alEtRzNxRENEZm9lLXVIekRYNXJUTXJFdkNBQQ?oc=5",
-       "source": "Facebook",
-       "published": "2026-12-31T23:00+00:00",
-       "flag": null,
-       "team": "Steelers"
-      },
-      {
-       "title": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee",
-       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSk9RTE5xeVFoX1QydnlUQkFnd0lVMnZjVzNZWWdaOXdaRXE5Q1JtNnBjQ0RvbUNCaEx5Ym85TDJQUHdaUDNLWGZrb0plWDFyMGZtOTdVZDIzVm5pOW5PUTU3RDkxUjIxV3V3c25JaVdjSXZPVzdFMzJJTlF2ZTNpZTQ5ckU0VTh6T1FNSjJ4NjE2VzNQVVRqazdWZlV4ZDg4Y2lRQ3UxYm9GOGo2YkRHWUYwSU1ib2lubGs3X3hpTThubTM1NWxSMGViajJGWmZQVWk2aVlqUmZvM2YtcWZ0NWdNb0JicGMtYWNPWVJEWjA3ZlVGYmFZ?oc=5",
-       "source": "The Killeen Daily Herald",
-       "published": "2026-12-31T23:00+00:00",
-       "flag": null,
-       "team": "Steelers"
-      },
-      {
-       "title": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee",
-       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaUZVSTUwN2FPTHRESW9TRVNIRFFTcXdJWmxQTTVlMjIwcDcyeE9zQlNiQWJvamNMbUhjZnZQbE12WjVYYk9GMGlUQVlCVUdiRkw0Y0V3UUNvVUNVczZfdnBjeGhGU09GZHV1MFdkSXJ5SHJLc0wzLVpFOWNPY1I0emJvN1VoY18wTGR0bGVZYzFqSlFvWWFkNzY4dUNqQmdpM1IwQ2tBNnZWQU1BRmZaclBLaVVOVm9WTURJalhHYnRGbTg2cVdWNjIyYi15cF96ZjZNM0ZKUzlZSWhPYnN6dVAzVzZCT3lnRXlGeW05RndEQjhtX3B5a2kycG5mcFRac0hF?oc=5",
-       "source": "ehextra.com",
-       "published": "2026-12-31T23:00+00:00",
-       "flag": null,
-       "team": "Steelers"
-      },
-      {
-       "title": "Titans\u2019 Carnell Tate Breaks Silence on Injury for Week 17",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWmlJQkJncmZNTURSTjdIcHAtLVlTYjFwcS05WG41S2Q2R0M4Ry00TVZ2TDdjQ3BXYlJZSTVIVlhCWWN6cF80bmVnZTE5Szh6bjFzNnNOR0tfcnY3Ui1xLW51bklTMGJaTWpqT29NeUQ1aXJpTTY5NEsxMnBZN0k4MHF4WDNPTWdyeHdIa0NWT0c?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T20:54+00:00",
-       "flag": "injury",
-       "team": "Titans"
-      },
-      {
-       "title": "Titans' Carnell Tate wants to return this season after injury. \u2018I\u2019m gonna be out there\u2019",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSEg0eWtBSHdhQWZBbENjNnl6NE03U1FCUkVPdTdGTkRjb3dmMmtNVzJhaGlmUy1jU2Yxa2NmdTE2RVJMNmdHZ3FrdXZXdGw0UXVILWpVdXFIc25zd21LSFgzMXRPQ3RLdTVQUFVGU2l0VmtkWnd0d0pMa2hMdnMtOERXZVlmdkN3SHlQU2ZidTVfeHU0MFVFeUR0T3dPOHkyWFN4QlZleXZ6QXkyLXJkakNaT0xGcjF5dGZ3Q0FoVDkwYng5UVl0R04xa0FERWxDcFhhVERibGI1YVEz?oc=5",
-       "source": "The Tennessean",
-       "published": "2026-12-31T19:08+00:00",
-       "flag": "injury",
-       "team": "Titans"
-      },
-      {
-       "title": "Tennessee Titans WR Carnell Tate speaks with media for 1st time since ankle injury",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemQyRjJxNXBNWndCaWRCZnBsZ1ZCbHJlQWprdHpiRkxHcWJ5U1hMVEUwV3ZEUXY0WUpQTS14Vk12Z0pOaVhRMC1kMGx6SzlBazd2dEUyN090T3c2dmZNS1lPMTRSdFhSRjk0R2NZb3hVYjR0VDUtZUNlRUpYclo3cTZkVVBCQ2V6WmxCUWV3?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T17:47+00:00",
-       "flag": "injury",
-       "team": "Titans"
-      },
-      {
-       "title": "Titans superstar rookie gets bad injury news ahead of Week 17 vs. Steelers | See link below \u2b07\ufe0f\n\n\ud83d\udcf8 DENNY SIMMONS / THE TENNESSEAN, USA TODAY Network via Reuters Co",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVEp0WTk0RWxjOHlyNi1xN0tvcGp4QXA3SlV6Q3YxbzF1SDhSMDhyMG5iVzdjT3gtcVFMNzRnUzk0VmpjQUhhc0pSOGU0bml4Z0FXNUYxYm1tWjV4MzRDZVp1cmxldE5UOXlIbHNkVTlKSE5JMWliQkJWSm5QbEFPYUFEeEhQOHF0VnNpNFNTRU9abG1PaGU0N0Nmc2hkZi03MmJjZ2hYaEJ2Zm9ITWFYcWxldTgyVVFoN0RySzAtdXRuNTJmUXQtUnh6b0w3TzhqU0RDbWpDMkk4Zw?oc=5",
-       "source": "Facebook",
-       "published": "2026-12-31T17:00+00:00",
-       "flag": "injury",
-       "team": "Titans"
-      },
-      {
-       "title": "Titans superstar rookie gets bad injury news ahead of Week 17 vs. Steelers",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjgyNFZ1WXBnMmtTSEc3ZUw0MVYyWUtOZG9MbGVVMTdVYm9rWVNRRG1yRzhmeW1ZZzR5YTBHVmNsM0FxdERpLTZiZ0pUZjRuT2pPclVPTHg3VkNJUmg3VS1hSTNnRm1faXhpejNaWG5QTXpKXzJXWjFXOTlFeEVGc3ZiUDF3TWpUVUpPTG9R?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T13:01+00:00",
-       "flag": "injury",
-       "team": "Titans"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Steelers": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Titans superstar rookie gets bad injury news ahead of Week 17 vs. Steelers",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjgyNFZ1WXBnMmtTSEc3ZUw0MVYyWUtOZG9MbGVVMTdVYm9rWVNRRG1yRzhmeW1ZZzR5YTBHVmNsM0FxdERpLTZiZ0pUZjRuT2pPclVPTHg3VkNJUmg3VS1hSTNnRm1faXhpejNaWG5QTXpKXzJXWjFXOTlFeEVGc3ZiUDF3TWpUVUpPTG9R?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T13:01+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Steelers get bad injury news on starting defender for Week 17 vs. Titans",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0FnTkdvcTRiTzBkMDlqaVppSzlkbS1IRzVwVUFSMXgzbXNHQlFRSDBtd0JweFZYUkNoanhwZVdXSlRPNjNqMlBUQ0pfR0RNOEM3UEdSQTBqY283QXhRaWhhcU5ROGhUV0ZzZVRjbTVvLU92XzBLT1ZKMmVoMS1WRUgxY1lBZ0pYZlpaVlVDcw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T11:31+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "3 Steelers who were snubbed from 2027 NFL Pro Bowl | See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Allison Lawhon, IMAGN IMAGES via Reuters Connect",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVDVRTWhWR01tZGlMOEpRcEk1aEQyVHlLbkI5cTRvSTRBRXM4d2ZmcFFMZklkTlZiQk1JZnJiQUFYbjY5TWRMUDNZRS1fNUQ3cDhMbzFBMTRXQ3laNXFreG9STmxxYmlia0RQaUpqZFFadXFqUVdNTW5ENWRKOG9pamRUaVJWY2Q5Qm9zRnNGcDYwdkp5S29uczdGZ2lxQTF1Y054S0EtOHBiWG1CU0dCNkpaVXBXX0FOdUNUZW9HX1FXaERkZkZ2b2w4alEtRzNxRENEZm9lLXVIekRYNXJUTXJFdkNBQQ?oc=5",
-       "source": "Facebook",
-       "published": "2026-12-31T23:00+00:00",
-       "flag": null
-      },
-      {
-       "title": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee",
-       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSk9RTE5xeVFoX1QydnlUQkFnd0lVMnZjVzNZWWdaOXdaRXE5Q1JtNnBjQ0RvbUNCaEx5Ym85TDJQUHdaUDNLWGZrb0plWDFyMGZtOTdVZDIzVm5pOW5PUTU3RDkxUjIxV3V3c25JaVdjSXZPVzdFMzJJTlF2ZTNpZTQ5ckU0VTh6T1FNSjJ4NjE2VzNQVVRqazdWZlV4ZDg4Y2lRQ3UxYm9GOGo2YkRHWUYwSU1ib2lubGs3X3hpTThubTM1NWxSMGViajJGWmZQVWk2aVlqUmZvM2YtcWZ0NWdNb0JicGMtYWNPWVJEWjA3ZlVGYmFZ?oc=5",
-       "source": "The Killeen Daily Herald",
-       "published": "2026-12-31T23:00+00:00",
-       "flag": null
-      },
-      {
-       "title": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee",
-       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaUZVSTUwN2FPTHRESW9TRVNIRFFTcXdJWmxQTTVlMjIwcDcyeE9zQlNiQWJvamNMbUhjZnZQbE12WjVYYk9GMGlUQVlCVUdiRkw0Y0V3UUNvVUNVczZfdnBjeGhGU09GZHV1MFdkSXJ5SHJLc0wzLVpFOWNPY1I0emJvN1VoY18wTGR0bGVZYzFqSlFvWWFkNzY4dUNqQmdpM1IwQ2tBNnZWQU1BRmZaclBLaVVOVm9WTURJalhHYnRGbTg2cVdWNjIyYi15cF96ZjZNM0ZKUzlZSWhPYnN6dVAzVzZCT3lnRXlGeW05RndEQjhtX3B5a2kycG5mcFRac0hF?oc=5",
-       "source": "ehextra.com",
-       "published": "2026-12-31T23:00+00:00",
-       "flag": null
-      }
-     ]
-    },
-    "Titans": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Titans\u2019 Carnell Tate Breaks Silence on Injury for Week 17",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWmlJQkJncmZNTURSTjdIcHAtLVlTYjFwcS05WG41S2Q2R0M4Ry00TVZ2TDdjQ3BXYlJZSTVIVlhCWWN6cF80bmVnZTE5Szh6bjFzNnNOR0tfcnY3Ui1xLW51bklTMGJaTWpqT29NeUQ1aXJpTTY5NEsxMnBZN0k4MHF4WDNPTWdyeHdIa0NWT0c?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T20:54+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Titans' Carnell Tate wants to return this season after injury. \u2018I\u2019m gonna be out there\u2019",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSEg0eWtBSHdhQWZBbENjNnl6NE03U1FCUkVPdTdGTkRjb3dmMmtNVzJhaGlmUy1jU2Yxa2NmdTE2RVJMNmdHZ3FrdXZXdGw0UXVILWpVdXFIc25zd21LSFgzMXRPQ3RLdTVQUFVGU2l0VmtkWnd0d0pMa2hMdnMtOERXZVlmdkN3SHlQU2ZidTVfeHU0MFVFeUR0T3dPOHkyWFN4QlZleXZ6QXkyLXJkakNaT0xGcjF5dGZ3Q0FoVDkwYng5UVl0R04xa0FERWxDcFhhVERibGI1YVEz?oc=5",
-       "source": "The Tennessean",
-       "published": "2026-12-31T19:08+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Tennessee Titans WR Carnell Tate speaks with media for 1st time since ankle injury",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemQyRjJxNXBNWndCaWRCZnBsZ1ZCbHJlQWprdHpiRkxHcWJ5U1hMVEUwV3ZEUXY0WUpQTS14Vk12Z0pOaVhRMC1kMGx6SzlBazd2dEUyN090T3c2dmZNS1lPMTRSdFhSRjk0R2NZb3hVYjR0VDUtZUNlRUpYclo3cTZkVVBCQ2V6WmxCUWV3?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T17:47+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Titans superstar rookie gets bad injury news ahead of Week 17 vs. Steelers | See link below \u2b07\ufe0f\n\n\ud83d\udcf8 DENNY SIMMONS / THE TENNESSEAN, USA TODAY Network via Reuters Co",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVEp0WTk0RWxjOHlyNi1xN0tvcGp4QXA3SlV6Q3YxbzF1SDhSMDhyMG5iVzdjT3gtcVFMNzRnUzk0VmpjQUhhc0pSOGU0bml4Z0FXNUYxYm1tWjV4MzRDZVp1cmxldE5UOXlIbHNkVTlKSE5JMWliQkJWSm5QbEFPYUFEeEhQOHF0VnNpNFNTRU9abG1PaGU0N0Nmc2hkZi03MmJjZ2hYaEJ2Zm9ITWFYcWxldTgyVVFoN0RySzAtdXRuNTJmUXQtUnh6b0w3TzhqU0RDbWpDMkk4Zw?oc=5",
-       "source": "Facebook",
-       "published": "2026-12-31T17:00+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Titans superstar rookie gets bad injury news ahead of Week 17 vs. Steelers",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjgyNFZ1WXBnMmtTSEc3ZUw0MVYyWUtOZG9MbGVVMTdVYm9rWVNRRG1yRzhmeW1ZZzR5YTBHVmNsM0FxdERpLTZiZ0pUZjRuT2pPclVPTHg3VkNJUmg3VS1hSTNnRm1faXhpejNaWG5QTXpKXzJXWjFXOTlFeEVGc3ZiUDF3TWpUVUpPTG9R?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T13:01+00:00",
-       "flag": "injury"
-      }
-     ]
+     "news": []
     }
    }
   },
@@ -2694,28 +2118,28 @@
    "weather": null,
    "lines": {
     "draftkings": {
-     "spread_home": 5.5,
-     "spread_home_price": -114,
-     "spread_away_price": -105,
+     "spread_home": 4.5,
+     "spread_home_price": -105,
+     "spread_away_price": -114,
      "total": 46.5,
      "over_price": -115,
      "under_price": -105
     },
     "fanduel": {
      "spread_home": 5.5,
-     "spread_home_price": -108,
-     "spread_away_price": -112,
+     "spread_home_price": -120,
+     "spread_away_price": 100,
      "total": 46.5,
      "over_price": -112,
      "under_price": -108
     },
     "bovada": {
      "spread_home": 5.0,
-     "spread_home_price": -108,
-     "spread_away_price": -112,
-     "total": 47.0,
-     "over_price": -108,
-     "under_price": -112
+     "spread_home_price": -112,
+     "spread_away_price": -108,
+     "total": 46.5,
+     "over_price": -115,
+     "under_price": -105
     }
    },
    "open": {
@@ -2768,6 +2192,11 @@
      "2026-12-31T20:48Z",
      5.33,
      46.67
+    ],
+    [
+     "2027-01-01T03:03Z",
+     5.0,
+     46.5
     ]
    ],
    "projection": {
@@ -2781,12 +2210,12 @@
      "bet": "spread",
      "side": "Cardinals",
      "line": 5.5,
-     "book": "draftkings",
+     "book": "fanduel",
      "edge": 3.0,
      "label": "Cardinals +5.5",
      "cover": 0.505,
      "tier": "model",
-     "moved_against": 2.3,
+     "moved_against": 2.0,
      "pattern": null
     },
     "total": {
@@ -2799,7 +2228,7 @@
      "cover": 0.507,
      "pattern": null,
      "tier": "model",
-     "moved_against": -1.2
+     "moved_against": -1.0
     }
    },
    "best": {
@@ -2812,11 +2241,12 @@
     "cover": 0.507,
     "pattern": null,
     "tier": "model",
-    "moved_against": -1.2
+    "moved_against": -1.0
    },
+   "news": {},
    "why": {
     "spread": {
-     "summary": "The model has the Raiders by 2.5; the market has the Raiders by 5.5. That's a 3.0 point gap on Cardinals +5.5 at DraftKings.",
+     "summary": "The model has the Raiders by 2.5; the market has the Raiders by 5.5. That's a 3.0 point gap on Cardinals +5.5 at FanDuel.",
      "factors": [
       {
        "label": "Raiders defense",
@@ -2862,7 +2292,7 @@
       },
       {
        "ok": null,
-       "text": "The line has moved 2.3 against this side since it opened."
+       "text": "The line has moved 2 against this side since it opened."
       },
       {
        "ok": null,
@@ -2871,95 +2301,12 @@
      ],
      "risks": [
       "The Cardinals' most recent starter, C.Beck, isn't the QB who played most of the season (J.Brissett). The grades still mostly reflect J.Brissett.",
-      "The Raiders' most recent starter, F.Mendoza, isn't the QB who played most of the season (K.Cousins). The grades still mostly reflect K.Cousins.",
-      "Recent headlines mention an injury or absence for the Raiders.",
-      "Recent headlines mention an injury or absence for the Cardinals."
+      "The Raiders' most recent starter, F.Mendoza, isn't the QB who played most of the season (K.Cousins). The grades still mostly reflect K.Cousins."
      ],
      "evidence": [
       "Live this season: 35-40 (47%), beating the closing line by +0.2 points on average."
      ],
-     "news": [
-      {
-       "title": "Injured Raiders tight end already has sights set on pivotal offseason",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWJmMVV3ak5xOWtSZS1hLWVIV250VFg2V08tYmQyUFM4WHBQTS14dDVKNXlKSDNsTjNOOUwwVzVqUGJ6VGhPZEFUSUFKY0E4Qk9FZGR3YUxVNXFONUtucEhtbHItSjRQejJXTWljQ1ZJME1mdnk5eUx6MFBfM1JRaThnZUh1b3NhX2xIU2NnV21yaFpCMkpJOEIxX3hQVnRJb2ZYdXpMSFZhMFhodFAtT2YzU3M4YXBaS0owOGNOSFQ?oc=5",
-       "source": "Las Vegas Review-Journal",
-       "published": "2026-12-31T00:45+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "Promising Raiders Rookie Provides First Injury Update in Months",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHRxV1Q2c3g0UGo0Q2pOMlFMOGZhOEZVNDV0bDVoTWhuVDJfV0NYOHZVN09YOU1ZUzdaTWVaVndNYTk5LWhMRTZjVndRLXhuU0RUSUNVU0UxTVk5VlpxZWZBYWVRWmItODczXzZ5elhkMkRsZ1pMSmdQYUFDQk0tRHloTThiMVlFdFR2MzRrMmJRZUJlOHRn?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T00:22+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "RAIDERS SQUAD SHOW: Michael MAYER OUT for SEASON, Las Vegas RAIDERS vs Arizona CARDINALS PREVIEW",
-       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObHF5NTB1cHF3Z0FwaVl4WUZ4c21UZm42akJaeVpsSFRCSDk4azJodjhWSFRVVW01VTJtSGRjWXdZWWhrTi1jNXJiY293WXhlUXE3Qk45cm1BV1pVNHMwaGhhS2VQRzEzb2ZmN3JFTWNMaTdOVnZINnJDMU55OUFqdFR1TVpib0VQcE4yUGFNdEZ1YjFrekx0WTVSb01SSXVPVllUV295cDllMlRqMW01cW9vTTJqMU9iekY3MExCNDFYcXhHdlM1bWJWWTFFVTd4UElhRTJCRFBRSjFGVFNSc3ZMekJPWTZlbEpzNDVIcDF6c09xV2ljU0ZRZ2I3U1BHMlVncGpTNm9uTnZPd2hNb2FtcENyc1NKdDlZdm1aNHU2MVJEOEM3a3VR?oc=5",
-       "source": "Central Oregon Daily",
-       "published": "2026-12-30T16:37+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "Raiders place two starters on injured reserve, ending their seasons",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGViTlkxTkJhdW1DXzZrZWVraXlOeUlSek9UTEtnRlY5b0J1T0J0akY4b09WOHpqci1ZcjNWT0NmUnFsdnJfOTRHN0NtZElGTTJUMlNPVW5QbnBERHAxcGVSNlAyVGNZeFA5eElxR1BZeVhvNlhRcVFTMllfdllaSE95bFVrRHB0dS1CSk4td3lPQjVsZnhnUVRLMlBqQnZRelpBcXZ5V0c4NkhqeHltaWpuSl9XUl9oRWlIWg?oc=5",
-       "source": "Las Vegas Review-Journal",
-       "published": "2026-12-30T00:20+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "Las Vegas Raiders HC Klint Kubiak makes one thing clear after Tyler Linderbaum's season-ending injury news",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjBuRFp1ZG14a2kyVmpJVnJHV3FSTXJubHJZbTRyMUJ4TTZPZ2UtR1pZX2FxNGlxMGFjQ2tROUNWbHN1eWJnSE5xcFdqYjlfdUI0THIxako4akhtR1c3a2U5RlRSLTEyaG5KWThiUEltSnFJTkt0UnpoZHBWcXVnXzZpek9DeVVmcnVwbnh1cURpeklMMm9sTF9mSWVZcERLYlpldVBrZDVlQ2pPNzBzTnVaOHhzXzd0cXFF?oc=5",
-       "source": "A to Z Sports",
-       "published": "2026-12-29T18:27+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "Arizona Cardinals and the big picture with injuries",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOW9DTmktSDlVbWxDaEgxcXdVY2JRQ1BwdmxFcVI5aVJCS3dLemxWZDUtSy1UMWZmR3hvSTJjMEd2RW1IaTVxN1U2d1FEbl9ocE5QZk8zOHNsdW96aW9ZTmNMcW51bUJEWkQtNjVUUUY0QnJ6ZllvZF9pVkJkQlRqUEMyc3dmSU40V2xtN2ZqNGg2bGtRcnlJUE5hXzdsSmNJWnFxWnBKOEpNQ0drSkltaGlnYWp5OHJUazk3MFdzWi1FR3VzTFVLNmc0UDdXUQ?oc=5",
-       "source": "USA Today",
-       "published": "2026-12-30T14:27+00:00",
-       "flag": "injury",
-       "team": "Cardinals"
-      },
-      {
-       "title": "Raiders vs. Cardinals Prediction, Odds, Spread, Injuries, Trends for NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGFIdDllM1lYRGVlSXhGWXZGTTRUQXVFMERvU0gtWXFDYllpSEFhSGRRb0tPSUhXRV9qY3VQbWVfdHRqTnlWdXEzOHpCdnUtWkZadlBka2sxcG9JNE53dW5rZE95bWVuc3MwckJGUUhrTnlxZktiUkl6MUhLU0JqT3JNd0cyYmJUZkNSa1NBYzM1TjlidlA5cWZCTE5FSURxRFhXcVdac25pY00?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-29T19:15+00:00",
-       "flag": "injury",
-       "team": "Cardinals"
-      },
-      {
-       "title": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYUVzU1JhdHhyR0R1eDlmUmppbngtZHFObTctYWJ4cXFRSGtneWR6cTZBUF8zUEdQbEh5RUdWRTJNLXZ3anFoQUU5SF9SOWNQaUFtNTRJVG5PMnlTQXpwcHJEUEFvem9iX0hBdG1XNlRtNGQtNUdkOU4ybnJ5SVF5VHZGMmotU0hKS0M1RWZ6MDBBQWNBdUVPX1lHemdMSERHVWd1cjFqVWxlQ2ZQbUt6R0pJOC1saG9nbWxNdGtlRFJ5WXFHS01Wd0V4V1I5UE9KelZ5aUdEY04?oc=5",
-       "source": "\u5df4\u58eb\u7684\u5831",
-       "published": "2026-12-31T21:42+00:00",
-       "flag": null,
-       "team": "Cardinals"
-      },
-      {
-       "title": "Rob Leonard needs another strong showing vs. Arizona Cardinals in Las Vegas Raiders\u2019 Week 17 key matchups",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmZZU01fa1N2OG04NG1tNG9Kb0xsUEJQelJjeHJEMVhqdkNGbHpVN0xIRE1ZbjBHaXJlbzlJYnNRazhuWnBOU21qTmZCQWkwN190cUhRVzNwcG5DeWs3UUJ0QzhQZlVPYWgxRTJLVkFib2xOZE1mdGQxOXBETXhia0c5dGhpT2R6SGdJX2pB?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T20:09+00:00",
-       "flag": null,
-       "team": "Cardinals"
-      },
-      {
-       "title": "Arizona Cardinals vs. Las Vegas Raiders Fantasy Football Matchup Breakdown For Week 17",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMTgtRVlmM3YtNE05MkFZUU5vY0F4VGYzMWJxV0ZRdFRpLXhTU1p5X0JjZXhZTjVaYm85TEt2dlkxQkRicHZOZjVqSS12dXNEbDVxaDljUkF1ajc4enFKOTVpWGFpR0lTcjJ6N25CcWg4OVlyUVliVGZwQk1XbkloMWFMaFpRdWFibWVsWGJNRXBCM0w5SVBDeVRtNjVSZnZlb3lfRUdBd3lTZWI0?oc=5",
-       "source": "FantasyLife",
-       "published": "2026-12-31T19:15+00:00",
-       "flag": null,
-       "team": "Cardinals"
-      }
-     ]
+     "news": []
     },
     "total": {
      "summary": "The model projects 50.9 total points; the best Over number is 46.5. That's a 4.4 point gap.",
@@ -3002,7 +2349,7 @@
       },
       {
        "ok": null,
-       "text": "The line has moved 1.2 toward this side since it opened."
+       "text": "The line has moved 1 toward this side since it opened."
       },
       {
        "ok": null,
@@ -3011,179 +2358,12 @@
      ],
      "risks": [
       "The Cardinals' most recent starter, C.Beck, isn't the QB who played most of the season (J.Brissett). The grades still mostly reflect J.Brissett.",
-      "The Raiders' most recent starter, F.Mendoza, isn't the QB who played most of the season (K.Cousins). The grades still mostly reflect K.Cousins.",
-      "Recent headlines mention an injury or absence for the Raiders.",
-      "Recent headlines mention an injury or absence for the Cardinals."
+      "The Raiders' most recent starter, F.Mendoza, isn't the QB who played most of the season (K.Cousins). The grades still mostly reflect K.Cousins."
      ],
      "evidence": [
       "Live this season: 36-29-1 (55%), beating the closing line by +0.1 points on average."
      ],
-     "news": [
-      {
-       "title": "Injured Raiders tight end already has sights set on pivotal offseason",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWJmMVV3ak5xOWtSZS1hLWVIV250VFg2V08tYmQyUFM4WHBQTS14dDVKNXlKSDNsTjNOOUwwVzVqUGJ6VGhPZEFUSUFKY0E4Qk9FZGR3YUxVNXFONUtucEhtbHItSjRQejJXTWljQ1ZJME1mdnk5eUx6MFBfM1JRaThnZUh1b3NhX2xIU2NnV21yaFpCMkpJOEIxX3hQVnRJb2ZYdXpMSFZhMFhodFAtT2YzU3M4YXBaS0owOGNOSFQ?oc=5",
-       "source": "Las Vegas Review-Journal",
-       "published": "2026-12-31T00:45+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "Promising Raiders Rookie Provides First Injury Update in Months",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHRxV1Q2c3g0UGo0Q2pOMlFMOGZhOEZVNDV0bDVoTWhuVDJfV0NYOHZVN09YOU1ZUzdaTWVaVndNYTk5LWhMRTZjVndRLXhuU0RUSUNVU0UxTVk5VlpxZWZBYWVRWmItODczXzZ5elhkMkRsZ1pMSmdQYUFDQk0tRHloTThiMVlFdFR2MzRrMmJRZUJlOHRn?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T00:22+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "RAIDERS SQUAD SHOW: Michael MAYER OUT for SEASON, Las Vegas RAIDERS vs Arizona CARDINALS PREVIEW",
-       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObHF5NTB1cHF3Z0FwaVl4WUZ4c21UZm42akJaeVpsSFRCSDk4azJodjhWSFRVVW01VTJtSGRjWXdZWWhrTi1jNXJiY293WXhlUXE3Qk45cm1BV1pVNHMwaGhhS2VQRzEzb2ZmN3JFTWNMaTdOVnZINnJDMU55OUFqdFR1TVpib0VQcE4yUGFNdEZ1YjFrekx0WTVSb01SSXVPVllUV295cDllMlRqMW01cW9vTTJqMU9iekY3MExCNDFYcXhHdlM1bWJWWTFFVTd4UElhRTJCRFBRSjFGVFNSc3ZMekJPWTZlbEpzNDVIcDF6c09xV2ljU0ZRZ2I3U1BHMlVncGpTNm9uTnZPd2hNb2FtcENyc1NKdDlZdm1aNHU2MVJEOEM3a3VR?oc=5",
-       "source": "Central Oregon Daily",
-       "published": "2026-12-30T16:37+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "Raiders place two starters on injured reserve, ending their seasons",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGViTlkxTkJhdW1DXzZrZWVraXlOeUlSek9UTEtnRlY5b0J1T0J0akY4b09WOHpqci1ZcjNWT0NmUnFsdnJfOTRHN0NtZElGTTJUMlNPVW5QbnBERHAxcGVSNlAyVGNZeFA5eElxR1BZeVhvNlhRcVFTMllfdllaSE95bFVrRHB0dS1CSk4td3lPQjVsZnhnUVRLMlBqQnZRelpBcXZ5V0c4NkhqeHltaWpuSl9XUl9oRWlIWg?oc=5",
-       "source": "Las Vegas Review-Journal",
-       "published": "2026-12-30T00:20+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "Las Vegas Raiders HC Klint Kubiak makes one thing clear after Tyler Linderbaum's season-ending injury news",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjBuRFp1ZG14a2kyVmpJVnJHV3FSTXJubHJZbTRyMUJ4TTZPZ2UtR1pZX2FxNGlxMGFjQ2tROUNWbHN1eWJnSE5xcFdqYjlfdUI0THIxako4akhtR1c3a2U5RlRSLTEyaG5KWThiUEltSnFJTkt0UnpoZHBWcXVnXzZpek9DeVVmcnVwbnh1cURpeklMMm9sTF9mSWVZcERLYlpldVBrZDVlQ2pPNzBzTnVaOHhzXzd0cXFF?oc=5",
-       "source": "A to Z Sports",
-       "published": "2026-12-29T18:27+00:00",
-       "flag": "injury",
-       "team": "Raiders"
-      },
-      {
-       "title": "Arizona Cardinals and the big picture with injuries",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOW9DTmktSDlVbWxDaEgxcXdVY2JRQ1BwdmxFcVI5aVJCS3dLemxWZDUtSy1UMWZmR3hvSTJjMEd2RW1IaTVxN1U2d1FEbl9ocE5QZk8zOHNsdW96aW9ZTmNMcW51bUJEWkQtNjVUUUY0QnJ6ZllvZF9pVkJkQlRqUEMyc3dmSU40V2xtN2ZqNGg2bGtRcnlJUE5hXzdsSmNJWnFxWnBKOEpNQ0drSkltaGlnYWp5OHJUazk3MFdzWi1FR3VzTFVLNmc0UDdXUQ?oc=5",
-       "source": "USA Today",
-       "published": "2026-12-30T14:27+00:00",
-       "flag": "injury",
-       "team": "Cardinals"
-      },
-      {
-       "title": "Raiders vs. Cardinals Prediction, Odds, Spread, Injuries, Trends for NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGFIdDllM1lYRGVlSXhGWXZGTTRUQXVFMERvU0gtWXFDYllpSEFhSGRRb0tPSUhXRV9qY3VQbWVfdHRqTnlWdXEzOHpCdnUtWkZadlBka2sxcG9JNE53dW5rZE95bWVuc3MwckJGUUhrTnlxZktiUkl6MUhLU0JqT3JNd0cyYmJUZkNSa1NBYzM1TjlidlA5cWZCTE5FSURxRFhXcVdac25pY00?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-29T19:15+00:00",
-       "flag": "injury",
-       "team": "Cardinals"
-      },
-      {
-       "title": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYUVzU1JhdHhyR0R1eDlmUmppbngtZHFObTctYWJ4cXFRSGtneWR6cTZBUF8zUEdQbEh5RUdWRTJNLXZ3anFoQUU5SF9SOWNQaUFtNTRJVG5PMnlTQXpwcHJEUEFvem9iX0hBdG1XNlRtNGQtNUdkOU4ybnJ5SVF5VHZGMmotU0hKS0M1RWZ6MDBBQWNBdUVPX1lHemdMSERHVWd1cjFqVWxlQ2ZQbUt6R0pJOC1saG9nbWxNdGtlRFJ5WXFHS01Wd0V4V1I5UE9KelZ5aUdEY04?oc=5",
-       "source": "\u5df4\u58eb\u7684\u5831",
-       "published": "2026-12-31T21:42+00:00",
-       "flag": null,
-       "team": "Cardinals"
-      },
-      {
-       "title": "Rob Leonard needs another strong showing vs. Arizona Cardinals in Las Vegas Raiders\u2019 Week 17 key matchups",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmZZU01fa1N2OG04NG1tNG9Kb0xsUEJQelJjeHJEMVhqdkNGbHpVN0xIRE1ZbjBHaXJlbzlJYnNRazhuWnBOU21qTmZCQWkwN190cUhRVzNwcG5DeWs3UUJ0QzhQZlVPYWgxRTJLVkFib2xOZE1mdGQxOXBETXhia0c5dGhpT2R6SGdJX2pB?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T20:09+00:00",
-       "flag": null,
-       "team": "Cardinals"
-      },
-      {
-       "title": "Arizona Cardinals vs. Las Vegas Raiders Fantasy Football Matchup Breakdown For Week 17",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMTgtRVlmM3YtNE05MkFZUU5vY0F4VGYzMWJxV0ZRdFRpLXhTU1p5X0JjZXhZTjVaYm85TEt2dlkxQkRicHZOZjVqSS12dXNEbDVxaDljUkF1ajc4enFKOTVpWGFpR0lTcjJ6N25CcWg4OVlyUVliVGZwQk1XbkloMWFMaFpRdWFibWVsWGJNRXBCM0w5SVBDeVRtNjVSZnZlb3lfRUdBd3lTZWI0?oc=5",
-       "source": "FantasyLife",
-       "published": "2026-12-31T19:15+00:00",
-       "flag": null,
-       "team": "Cardinals"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Raiders": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Injured Raiders tight end already has sights set on pivotal offseason",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWJmMVV3ak5xOWtSZS1hLWVIV250VFg2V08tYmQyUFM4WHBQTS14dDVKNXlKSDNsTjNOOUwwVzVqUGJ6VGhPZEFUSUFKY0E4Qk9FZGR3YUxVNXFONUtucEhtbHItSjRQejJXTWljQ1ZJME1mdnk5eUx6MFBfM1JRaThnZUh1b3NhX2xIU2NnV21yaFpCMkpJOEIxX3hQVnRJb2ZYdXpMSFZhMFhodFAtT2YzU3M4YXBaS0owOGNOSFQ?oc=5",
-       "source": "Las Vegas Review-Journal",
-       "published": "2026-12-31T00:45+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Promising Raiders Rookie Provides First Injury Update in Months",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHRxV1Q2c3g0UGo0Q2pOMlFMOGZhOEZVNDV0bDVoTWhuVDJfV0NYOHZVN09YOU1ZUzdaTWVaVndNYTk5LWhMRTZjVndRLXhuU0RUSUNVU0UxTVk5VlpxZWZBYWVRWmItODczXzZ5elhkMkRsZ1pMSmdQYUFDQk0tRHloTThiMVlFdFR2MzRrMmJRZUJlOHRn?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T00:22+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "RAIDERS SQUAD SHOW: Michael MAYER OUT for SEASON, Las Vegas RAIDERS vs Arizona CARDINALS PREVIEW",
-       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObHF5NTB1cHF3Z0FwaVl4WUZ4c21UZm42akJaeVpsSFRCSDk4azJodjhWSFRVVW01VTJtSGRjWXdZWWhrTi1jNXJiY293WXhlUXE3Qk45cm1BV1pVNHMwaGhhS2VQRzEzb2ZmN3JFTWNMaTdOVnZINnJDMU55OUFqdFR1TVpib0VQcE4yUGFNdEZ1YjFrekx0WTVSb01SSXVPVllUV295cDllMlRqMW01cW9vTTJqMU9iekY3MExCNDFYcXhHdlM1bWJWWTFFVTd4UElhRTJCRFBRSjFGVFNSc3ZMekJPWTZlbEpzNDVIcDF6c09xV2ljU0ZRZ2I3U1BHMlVncGpTNm9uTnZPd2hNb2FtcENyc1NKdDlZdm1aNHU2MVJEOEM3a3VR?oc=5",
-       "source": "Central Oregon Daily",
-       "published": "2026-12-30T16:37+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Raiders place two starters on injured reserve, ending their seasons",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGViTlkxTkJhdW1DXzZrZWVraXlOeUlSek9UTEtnRlY5b0J1T0J0akY4b09WOHpqci1ZcjNWT0NmUnFsdnJfOTRHN0NtZElGTTJUMlNPVW5QbnBERHAxcGVSNlAyVGNZeFA5eElxR1BZeVhvNlhRcVFTMllfdllaSE95bFVrRHB0dS1CSk4td3lPQjVsZnhnUVRLMlBqQnZRelpBcXZ5V0c4NkhqeHltaWpuSl9XUl9oRWlIWg?oc=5",
-       "source": "Las Vegas Review-Journal",
-       "published": "2026-12-30T00:20+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Las Vegas Raiders HC Klint Kubiak makes one thing clear after Tyler Linderbaum's season-ending injury news",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjBuRFp1ZG14a2kyVmpJVnJHV3FSTXJubHJZbTRyMUJ4TTZPZ2UtR1pZX2FxNGlxMGFjQ2tROUNWbHN1eWJnSE5xcFdqYjlfdUI0THIxako4akhtR1c3a2U5RlRSLTEyaG5KWThiUEltSnFJTkt0UnpoZHBWcXVnXzZpek9DeVVmcnVwbnh1cURpeklMMm9sTF9mSWVZcERLYlpldVBrZDVlQ2pPNzBzTnVaOHhzXzd0cXFF?oc=5",
-       "source": "A to Z Sports",
-       "published": "2026-12-29T18:27+00:00",
-       "flag": "injury"
-      }
-     ]
-    },
-    "Cardinals": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Arizona Cardinals and the big picture with injuries",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOW9DTmktSDlVbWxDaEgxcXdVY2JRQ1BwdmxFcVI5aVJCS3dLemxWZDUtSy1UMWZmR3hvSTJjMEd2RW1IaTVxN1U2d1FEbl9ocE5QZk8zOHNsdW96aW9ZTmNMcW51bUJEWkQtNjVUUUY0QnJ6ZllvZF9pVkJkQlRqUEMyc3dmSU40V2xtN2ZqNGg2bGtRcnlJUE5hXzdsSmNJWnFxWnBKOEpNQ0drSkltaGlnYWp5OHJUazk3MFdzWi1FR3VzTFVLNmc0UDdXUQ?oc=5",
-       "source": "USA Today",
-       "published": "2026-12-30T14:27+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Raiders vs. Cardinals Prediction, Odds, Spread, Injuries, Trends for NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGFIdDllM1lYRGVlSXhGWXZGTTRUQXVFMERvU0gtWXFDYllpSEFhSGRRb0tPSUhXRV9qY3VQbWVfdHRqTnlWdXEzOHpCdnUtWkZadlBka2sxcG9JNE53dW5rZE95bWVuc3MwckJGUUhrTnlxZktiUkl6MUhLU0JqT3JNd0cyYmJUZkNSa1NBYzM1TjlidlA5cWZCTE5FSURxRFhXcVdac25pY00?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-29T19:15+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYUVzU1JhdHhyR0R1eDlmUmppbngtZHFObTctYWJ4cXFRSGtneWR6cTZBUF8zUEdQbEh5RUdWRTJNLXZ3anFoQUU5SF9SOWNQaUFtNTRJVG5PMnlTQXpwcHJEUEFvem9iX0hBdG1XNlRtNGQtNUdkOU4ybnJ5SVF5VHZGMmotU0hKS0M1RWZ6MDBBQWNBdUVPX1lHemdMSERHVWd1cjFqVWxlQ2ZQbUt6R0pJOC1saG9nbWxNdGtlRFJ5WXFHS01Wd0V4V1I5UE9KelZ5aUdEY04?oc=5",
-       "source": "\u5df4\u58eb\u7684\u5831",
-       "published": "2026-12-31T21:42+00:00",
-       "flag": null
-      },
-      {
-       "title": "Rob Leonard needs another strong showing vs. Arizona Cardinals in Las Vegas Raiders\u2019 Week 17 key matchups",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmZZU01fa1N2OG04NG1tNG9Kb0xsUEJQelJjeHJEMVhqdkNGbHpVN0xIRE1ZbjBHaXJlbzlJYnNRazhuWnBOU21qTmZCQWkwN190cUhRVzNwcG5DeWs3UUJ0QzhQZlVPYWgxRTJLVkFib2xOZE1mdGQxOXBETXhia0c5dGhpT2R6SGdJX2pB?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T20:09+00:00",
-       "flag": null
-      },
-      {
-       "title": "Arizona Cardinals vs. Las Vegas Raiders Fantasy Football Matchup Breakdown For Week 17",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMTgtRVlmM3YtNE05MkFZUU5vY0F4VGYzMWJxV0ZRdFRpLXhTU1p5X0JjZXhZTjVaYm85TEt2dlkxQkRicHZOZjVqSS12dXNEbDVxaDljUkF1ajc4enFKOTVpWGFpR0lTcjJ6N25CcWg4OVlyUVliVGZwQk1XbkloMWFMaFpRdWFibWVsWGJNRXBCM0w5SVBDeVRtNjVSZnZlb3lfRUdBd3lTZWI0?oc=5",
-       "source": "FantasyLife",
-       "published": "2026-12-31T19:15+00:00",
-       "flag": null
-      }
-     ]
+     "news": []
     }
    }
   },
@@ -3204,32 +2384,32 @@
     "temp": 46,
     "short": "Partly Sunny",
     "rain": 2,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
-     "spread_home": -6.0,
-     "spread_home_price": -108,
-     "spread_away_price": -111,
+     "spread_home": -5.5,
+     "spread_home_price": -114,
+     "spread_away_price": -105,
      "total": 49.5,
-     "over_price": -106,
-     "under_price": -114
+     "over_price": -104,
+     "under_price": -115
     },
     "fanduel": {
      "spread_home": -5.5,
-     "spread_home_price": -114,
-     "spread_away_price": -106,
+     "spread_home_price": -116,
+     "spread_away_price": -104,
      "total": 49.5,
-     "over_price": -110,
-     "under_price": -110
+     "over_price": -105,
+     "under_price": -115
     },
     "bovada": {
      "spread_home": -5.5,
      "spread_home_price": -115,
      "spread_away_price": -105,
      "total": 49.5,
-     "over_price": -112,
-     "under_price": -108
+     "over_price": -110,
+     "under_price": -110
     }
    },
    "open": {
@@ -3277,6 +2457,11 @@
      "2026-12-31T20:48Z",
      -5.67,
      49.5
+    ],
+    [
+     "2027-01-01T03:03Z",
+     -5.5,
+     49.5
     ]
    ],
    "projection": {
@@ -3289,13 +2474,13 @@
     "spread": {
      "bet": "spread",
      "side": "Lions",
-     "line": 6.0,
+     "line": 5.5,
      "book": "draftkings",
-     "edge": 4.9,
-     "label": "Lions +6",
+     "edge": 4.4,
+     "label": "Lions +5.5",
      "cover": 0.507,
      "tier": "model",
-     "moved_against": 2.2,
+     "moved_against": 2.0,
      "pattern": null
     },
     "total": {
@@ -3310,7 +2495,7 @@
      "wind": 15.0,
      "moved_against": -2.5,
      "tier": "strong",
-     "note": "Wind forecast of 15 mph, but kickoff is 73 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours."
+     "note": "Wind forecast of 15 mph, but kickoff is 66 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours."
     }
    },
    "best": {
@@ -3325,11 +2510,12 @@
     "wind": 15.0,
     "moved_against": -2.5,
     "tier": "strong",
-    "note": "Wind forecast of 15 mph, but kickoff is 73 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours."
+    "note": "Wind forecast of 15 mph, but kickoff is 66 hours away. Forecasts that far out often change; this becomes a LOCK if it holds inside 36 hours."
    },
+   "news": {},
    "why": {
     "spread": {
-     "summary": "The model has the Bears by 1.1; the market has the Bears by 6.0. That's a 4.9 point gap on Lions +6 at DraftKings.",
+     "summary": "The model has the Bears by 1.1; the market has the Bears by 5.5. That's a 4.4 point gap on Lions +5.5 at DraftKings.",
      "factors": [
       {
        "label": "Lions offense",
@@ -3362,7 +2548,7 @@
      "checks": [
       {
        "ok": true,
-       "text": "Model edge of 4.9 points (over the 3-point bar for a model lean)."
+       "text": "Model edge of 4.4 points (over the 3-point bar for a model lean)."
       },
       {
        "ok": false,
@@ -3374,102 +2560,18 @@
       },
       {
        "ok": null,
-       "text": "The line has moved 2.2 against this side since it opened."
+       "text": "The line has moved 2 against this side since it opened."
       },
       {
        "ok": null,
        "text": "Check the official injury report for both starting quarterbacks before betting."
       }
      ],
-     "risks": [
-      "Recent headlines mention an injury or absence for the Lions.",
-      "Recent headlines mention an injury or absence for the Bears."
-     ],
+     "risks": [],
      "evidence": [
       "Live this season: 35-40 (47%), beating the closing line by +0.2 points on average."
      ],
-     "news": [
-      {
-       "title": "Jahmyr Gibbs misses Lions practice with ankle injury",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZVBlMU5pSTd6WFJWVUZnN3g1ODZVZjdTdElObEFGdGY2Q0l2QVdpRHl0RmY2N2F3Wjh3N2R2ODJaN2RZbzFBLU9NeUR3eWZjQTZOUmVYVjgxVWYzX3phcG1YX3BNdk5ya0tjTEFlSldPay0wR0ZwV2l4WEZ5emU4U3JFNDJIVm5mSEdjbHZ6Y3gwVHZKa2d5U0QteGlQR1VGdjFxc2hpeWJEQlFwSlVaQWZhU3VYa3VBZ1RxRDZrWDVwZXh2SzFwdWl2N0x1RUd1cWpxRUNVbmZ5bml2WlltQVYzeE5xUQ?oc=5",
-       "source": "The Detroit News",
-       "published": "2026-12-31T23:28+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Detroit Lions Injury Update: Latest on Jahmyr Gibbs, Brian Branch and Blake Miller",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN2c0R084VWpESWpZWkhLLWVpNDBaNUI1elhaRnAtcmtHQUJjaFZyODF4eDIzSmV2VUhtak0tX3ZJZW5CS2xQemJPMjJXMDdlNURMWjBleWJ0b3UxTHdTUHBKd0Q4OU1KUzFtLS1pRWVmRkJuTENFbGtPM25VU1JBSEhfQzBnX291ek1GSG9VWkVOOFNKeFVIQXhKcDBxaEZwQWhheHRjbHlRbTJVclhhbTc5U0ttZEhOaVdCdG95UzY2UQ?oc=5",
-       "source": "roundtable.io",
-       "published": "2026-12-31T23:11+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Detroit Lions injury report: Gibbs misses Thursday practice",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmVvdDRtS1A1Mzh3ZUpCOUlZUnA2ZnpQM09tRTN6bUI1QjdKeUZmRUZyX21mVTBoSGx4ZXE1dEptVS1wX2R4QzNSQWpYM0xUbVJPbl9nQmd6bnlFb0RqMjItODlEWE1RemJ0cDBDeVhyRmJmcE94UWxxdnYyTUZ5U1E3ZU9sdjc5enJBSi1Qcw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:01+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Detroit Lions injury report: Gibbs misses Thursday practice",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFlHNjZ2M3I0QjhnUjBnZGgzMWN2OUdEZXp5MDZiRlgyazJMS3d1QTZoNmI3Nl9jbmU1a3FXd0poTndIMXJ1ajJ5LXd6d1MybXgtU3hVWF9ZdUZRX2thZkNPaV8xb0M0MXlrbzdLRHEwZVp1Y3pCNTF5ZmR5VU9tRGtQa1I2Q0pudzV0NE9SZ3ppa3ViUGNmRlpxYnNBenBaVHpTSWlvTWtXVmR5cC1Bai1rNzh0UEdENkcyeW40bVVaTXlNUzE5WDZCRlhFTEtTMHBiUGtQdVQ5dw?oc=5",
-       "source": "Lions Wire",
-       "published": "2026-12-31T23:01+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Lions Announce Good News on Jahmyr Gibbs\u2019 Hip Injury Before Bears Game",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDVuR3k4dlcxYXZVeXg4bFpSNUhsWFJHZjl1VnkzMTc0a1NnakR1eGdFUkNtM2ROV0lDQk9jNHg2cXhJQ1NudXJWRWwxM3dQWF9EWHJLX2VfQkNaQ042ZGc5TnZGdVZ1bjd1UXVjR0wwbXlBRFp2amhZeFRESnNYOGd1ZURiNm00TUZ1Xw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:47+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Bears' Jeffery Simmons Dismisses Lions' Claims as Irrelevant in Rematch",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWZyeUluSC1qMGQtUFdpUm9Xc2ZDQWFrZVozMkJEQ2w4M1RpVzBITDlTR2JvQ0Y3c1dnX0c1ZFl3ZVEwdFVNX2twYm8tTFVDUlJEeHBjVTN2VFVsd0VQQmhrUm5ZUnRCeWFpa2hDUXRkSzdpNnYxS2ZpalVzeDZ3b0xkZHJZSWNyZnlpckdhNGNTN1JQb3NPXzNPQWdIakVvZVZFcTNFbV9td0xqNWN2cThEakdvYzQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T23:30+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      },
-      {
-       "title": "Bears' offensive line could be in for a lot of musical chairs against the Lions after two key starters miss Thursday's practice with injuries",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNakQzZkpRTkpGQXhyWnJsNXJySS1XbEVyQzJYczRRZkVzVktKX2QtTU5McXMxVS0xbXdReHlydEFaVl9mNXRiNldzWlJ2d19wRjNiSWFfR2ZfMWlOUEdNQnluUjU5SFMxSngwQk1wdFJIaHFsc0hQYlY3RE1KZUxDc21CRlVwSjdBMndvX1RRazd1b2lfbDhsdWtWaV9HX1M3LUlNX29aeXRwc3Jj?oc=5",
-       "source": "A to Z Sports",
-       "published": "2026-12-31T20:48+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      },
-      {
-       "title": "Bears-Lions injury report: Injuries continue to pile up on Thursday",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0V0M19aeTlaTjc3ck1aTTYxZFVINU9vT2dfRkVsVV81WkJ3RUVmaDhURUxhSFlKSzFvRHlaaG9XQnczZ29oc3F2YW55QlF1ZnpmUWdJd0dONFpCT3gtZTdDZnNxM1cybXNuQXc0WlpEb2JSUURoZTFZLUxhckJXYzlGX0d2Z2lSQWFBYl85Q21vdWN6amZUZGpMM2lPSGZENWw1OUVqVW0yanZJY2U1R0lCbENiUFRmaVFWaHlSTWxLVHVlWTh4ZkNKLWJOYWplTVQ0dlpJc20?oc=5",
-       "source": "Bears Wire",
-       "published": "2026-12-31T20:26+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      },
-      {
-       "title": "Positive Jahmyr Gibbs Injury Update Impacts Lions vs. Bears Odds in Marquee Matchup in NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRWRYdFFwaENwTFU5TW9GdWxqR3NGNm9nT3F4V0RNSWtZWXN2ZFdRdnFEWUp4MlNidFZIZWVWV2xPbGpfWHdPVE9GbjYzWHlGMnRFNW5sU3lKM3VoWi0wLXZpZjRPOXRzWWlBV2FBUlY2NGhaV054MTA5RllGdTQ1YkZXV3ZVNExFQjdnYnNVTzVqTjVnODlsMF91a0hrbUJTMnIzM1ozRGpjRTJtVl9wUWpnbmlSRjlra0ZrS1FJLXpDQQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T12:52+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      },
-      {
-       "title": "Chicago Bears: NFL fines Zaire Franklin after Kyle Monangai injury",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUh4QUUtX3RRNUpBZFZ0UVhZd015U291U2tGYjNnckloRXVfcHpNQWpnaUVTT3ltcHpaTVpEX1ZYcDNBWW1JcTI1cmpNSzhDLWFtSVV3dHNJOW5pVUU5bW5BTDlGMm5lYWE4SE1ZLUJmdGlURlhyajh0Mm44S1E0SW1vNWhGN3piVU9ZcWlGV0twN1hO?oc=5",
-       "source": "ChiCitySports",
-       "published": "2026-12-30T20:46+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      }
-     ]
+     "news": []
     },
     "total": {
      "summary": "The forecast calls for 15 mph wind at kickoff in an outdoor stadium. Best Under number: 49.5 at DraftKings.",
@@ -3509,7 +2611,7 @@
       },
       {
        "ok": false,
-       "text": "Forecast read 73 hours before kickoff (LOCK needs 36 or fewer)."
+       "text": "Forecast read 66 hours before kickoff (LOCK needs 36 or fewer)."
       },
       {
        "ok": null,
@@ -3525,179 +2627,12 @@
       }
      ],
      "risks": [
-      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-      "Recent headlines mention an injury or absence for the Lions.",
-      "Recent headlines mention an injury or absence for the Bears."
+      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game."
      ],
      "evidence": [
       "Live this season: 1-1 (50%), beating the closing line by -0.8 points on average."
      ],
-     "news": [
-      {
-       "title": "Jahmyr Gibbs misses Lions practice with ankle injury",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZVBlMU5pSTd6WFJWVUZnN3g1ODZVZjdTdElObEFGdGY2Q0l2QVdpRHl0RmY2N2F3Wjh3N2R2ODJaN2RZbzFBLU9NeUR3eWZjQTZOUmVYVjgxVWYzX3phcG1YX3BNdk5ya0tjTEFlSldPay0wR0ZwV2l4WEZ5emU4U3JFNDJIVm5mSEdjbHZ6Y3gwVHZKa2d5U0QteGlQR1VGdjFxc2hpeWJEQlFwSlVaQWZhU3VYa3VBZ1RxRDZrWDVwZXh2SzFwdWl2N0x1RUd1cWpxRUNVbmZ5bml2WlltQVYzeE5xUQ?oc=5",
-       "source": "The Detroit News",
-       "published": "2026-12-31T23:28+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Detroit Lions Injury Update: Latest on Jahmyr Gibbs, Brian Branch and Blake Miller",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN2c0R084VWpESWpZWkhLLWVpNDBaNUI1elhaRnAtcmtHQUJjaFZyODF4eDIzSmV2VUhtak0tX3ZJZW5CS2xQemJPMjJXMDdlNURMWjBleWJ0b3UxTHdTUHBKd0Q4OU1KUzFtLS1pRWVmRkJuTENFbGtPM25VU1JBSEhfQzBnX291ek1GSG9VWkVOOFNKeFVIQXhKcDBxaEZwQWhheHRjbHlRbTJVclhhbTc5U0ttZEhOaVdCdG95UzY2UQ?oc=5",
-       "source": "roundtable.io",
-       "published": "2026-12-31T23:11+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Detroit Lions injury report: Gibbs misses Thursday practice",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmVvdDRtS1A1Mzh3ZUpCOUlZUnA2ZnpQM09tRTN6bUI1QjdKeUZmRUZyX21mVTBoSGx4ZXE1dEptVS1wX2R4QzNSQWpYM0xUbVJPbl9nQmd6bnlFb0RqMjItODlEWE1RemJ0cDBDeVhyRmJmcE94UWxxdnYyTUZ5U1E3ZU9sdjc5enJBSi1Qcw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:01+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Detroit Lions injury report: Gibbs misses Thursday practice",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFlHNjZ2M3I0QjhnUjBnZGgzMWN2OUdEZXp5MDZiRlgyazJMS3d1QTZoNmI3Nl9jbmU1a3FXd0poTndIMXJ1ajJ5LXd6d1MybXgtU3hVWF9ZdUZRX2thZkNPaV8xb0M0MXlrbzdLRHEwZVp1Y3pCNTF5ZmR5VU9tRGtQa1I2Q0pudzV0NE9SZ3ppa3ViUGNmRlpxYnNBenBaVHpTSWlvTWtXVmR5cC1Bai1rNzh0UEdENkcyeW40bVVaTXlNUzE5WDZCRlhFTEtTMHBiUGtQdVQ5dw?oc=5",
-       "source": "Lions Wire",
-       "published": "2026-12-31T23:01+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Lions Announce Good News on Jahmyr Gibbs\u2019 Hip Injury Before Bears Game",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDVuR3k4dlcxYXZVeXg4bFpSNUhsWFJHZjl1VnkzMTc0a1NnakR1eGdFUkNtM2ROV0lDQk9jNHg2cXhJQ1NudXJWRWwxM3dQWF9EWHJLX2VfQkNaQ042ZGc5TnZGdVZ1bjd1UXVjR0wwbXlBRFp2amhZeFRESnNYOGd1ZURiNm00TUZ1Xw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:47+00:00",
-       "flag": "injury",
-       "team": "Lions"
-      },
-      {
-       "title": "Bears' Jeffery Simmons Dismisses Lions' Claims as Irrelevant in Rematch",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWZyeUluSC1qMGQtUFdpUm9Xc2ZDQWFrZVozMkJEQ2w4M1RpVzBITDlTR2JvQ0Y3c1dnX0c1ZFl3ZVEwdFVNX2twYm8tTFVDUlJEeHBjVTN2VFVsd0VQQmhrUm5ZUnRCeWFpa2hDUXRkSzdpNnYxS2ZpalVzeDZ3b0xkZHJZSWNyZnlpckdhNGNTN1JQb3NPXzNPQWdIakVvZVZFcTNFbV9td0xqNWN2cThEakdvYzQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T23:30+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      },
-      {
-       "title": "Bears' offensive line could be in for a lot of musical chairs against the Lions after two key starters miss Thursday's practice with injuries",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNakQzZkpRTkpGQXhyWnJsNXJySS1XbEVyQzJYczRRZkVzVktKX2QtTU5McXMxVS0xbXdReHlydEFaVl9mNXRiNldzWlJ2d19wRjNiSWFfR2ZfMWlOUEdNQnluUjU5SFMxSngwQk1wdFJIaHFsc0hQYlY3RE1KZUxDc21CRlVwSjdBMndvX1RRazd1b2lfbDhsdWtWaV9HX1M3LUlNX29aeXRwc3Jj?oc=5",
-       "source": "A to Z Sports",
-       "published": "2026-12-31T20:48+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      },
-      {
-       "title": "Bears-Lions injury report: Injuries continue to pile up on Thursday",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0V0M19aeTlaTjc3ck1aTTYxZFVINU9vT2dfRkVsVV81WkJ3RUVmaDhURUxhSFlKSzFvRHlaaG9XQnczZ29oc3F2YW55QlF1ZnpmUWdJd0dONFpCT3gtZTdDZnNxM1cybXNuQXc0WlpEb2JSUURoZTFZLUxhckJXYzlGX0d2Z2lSQWFBYl85Q21vdWN6amZUZGpMM2lPSGZENWw1OUVqVW0yanZJY2U1R0lCbENiUFRmaVFWaHlSTWxLVHVlWTh4ZkNKLWJOYWplTVQ0dlpJc20?oc=5",
-       "source": "Bears Wire",
-       "published": "2026-12-31T20:26+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      },
-      {
-       "title": "Positive Jahmyr Gibbs Injury Update Impacts Lions vs. Bears Odds in Marquee Matchup in NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRWRYdFFwaENwTFU5TW9GdWxqR3NGNm9nT3F4V0RNSWtZWXN2ZFdRdnFEWUp4MlNidFZIZWVWV2xPbGpfWHdPVE9GbjYzWHlGMnRFNW5sU3lKM3VoWi0wLXZpZjRPOXRzWWlBV2FBUlY2NGhaV054MTA5RllGdTQ1YkZXV3ZVNExFQjdnYnNVTzVqTjVnODlsMF91a0hrbUJTMnIzM1ozRGpjRTJtVl9wUWpnbmlSRjlra0ZrS1FJLXpDQQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T12:52+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      },
-      {
-       "title": "Chicago Bears: NFL fines Zaire Franklin after Kyle Monangai injury",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUh4QUUtX3RRNUpBZFZ0UVhZd015U291U2tGYjNnckloRXVfcHpNQWpnaUVTT3ltcHpaTVpEX1ZYcDNBWW1JcTI1cmpNSzhDLWFtSVV3dHNJOW5pVUU5bW5BTDlGMm5lYWE4SE1ZLUJmdGlURlhyajh0Mm44S1E0SW1vNWhGN3piVU9ZcWlGV0twN1hO?oc=5",
-       "source": "ChiCitySports",
-       "published": "2026-12-30T20:46+00:00",
-       "flag": "injury",
-       "team": "Bears"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Lions": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Jahmyr Gibbs misses Lions practice with ankle injury",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZVBlMU5pSTd6WFJWVUZnN3g1ODZVZjdTdElObEFGdGY2Q0l2QVdpRHl0RmY2N2F3Wjh3N2R2ODJaN2RZbzFBLU9NeUR3eWZjQTZOUmVYVjgxVWYzX3phcG1YX3BNdk5ya0tjTEFlSldPay0wR0ZwV2l4WEZ5emU4U3JFNDJIVm5mSEdjbHZ6Y3gwVHZKa2d5U0QteGlQR1VGdjFxc2hpeWJEQlFwSlVaQWZhU3VYa3VBZ1RxRDZrWDVwZXh2SzFwdWl2N0x1RUd1cWpxRUNVbmZ5bml2WlltQVYzeE5xUQ?oc=5",
-       "source": "The Detroit News",
-       "published": "2026-12-31T23:28+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Detroit Lions Injury Update: Latest on Jahmyr Gibbs, Brian Branch and Blake Miller",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN2c0R084VWpESWpZWkhLLWVpNDBaNUI1elhaRnAtcmtHQUJjaFZyODF4eDIzSmV2VUhtak0tX3ZJZW5CS2xQemJPMjJXMDdlNURMWjBleWJ0b3UxTHdTUHBKd0Q4OU1KUzFtLS1pRWVmRkJuTENFbGtPM25VU1JBSEhfQzBnX291ek1GSG9VWkVOOFNKeFVIQXhKcDBxaEZwQWhheHRjbHlRbTJVclhhbTc5U0ttZEhOaVdCdG95UzY2UQ?oc=5",
-       "source": "roundtable.io",
-       "published": "2026-12-31T23:11+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Detroit Lions injury report: Gibbs misses Thursday practice",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmVvdDRtS1A1Mzh3ZUpCOUlZUnA2ZnpQM09tRTN6bUI1QjdKeUZmRUZyX21mVTBoSGx4ZXE1dEptVS1wX2R4QzNSQWpYM0xUbVJPbl9nQmd6bnlFb0RqMjItODlEWE1RemJ0cDBDeVhyRmJmcE94UWxxdnYyTUZ5U1E3ZU9sdjc5enJBSi1Qcw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:01+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Detroit Lions injury report: Gibbs misses Thursday practice",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFlHNjZ2M3I0QjhnUjBnZGgzMWN2OUdEZXp5MDZiRlgyazJMS3d1QTZoNmI3Nl9jbmU1a3FXd0poTndIMXJ1ajJ5LXd6d1MybXgtU3hVWF9ZdUZRX2thZkNPaV8xb0M0MXlrbzdLRHEwZVp1Y3pCNTF5ZmR5VU9tRGtQa1I2Q0pudzV0NE9SZ3ppa3ViUGNmRlpxYnNBenBaVHpTSWlvTWtXVmR5cC1Bai1rNzh0UEdENkcyeW40bVVaTXlNUzE5WDZCRlhFTEtTMHBiUGtQdVQ5dw?oc=5",
-       "source": "Lions Wire",
-       "published": "2026-12-31T23:01+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Lions Announce Good News on Jahmyr Gibbs\u2019 Hip Injury Before Bears Game",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDVuR3k4dlcxYXZVeXg4bFpSNUhsWFJHZjl1VnkzMTc0a1NnakR1eGdFUkNtM2ROV0lDQk9jNHg2cXhJQ1NudXJWRWwxM3dQWF9EWHJLX2VfQkNaQ042ZGc5TnZGdVZ1bjd1UXVjR0wwbXlBRFp2amhZeFRESnNYOGd1ZURiNm00TUZ1Xw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:47+00:00",
-       "flag": "injury"
-      }
-     ]
-    },
-    "Bears": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Bears' Jeffery Simmons Dismisses Lions' Claims as Irrelevant in Rematch",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWZyeUluSC1qMGQtUFdpUm9Xc2ZDQWFrZVozMkJEQ2w4M1RpVzBITDlTR2JvQ0Y3c1dnX0c1ZFl3ZVEwdFVNX2twYm8tTFVDUlJEeHBjVTN2VFVsd0VQQmhrUm5ZUnRCeWFpa2hDUXRkSzdpNnYxS2ZpalVzeDZ3b0xkZHJZSWNyZnlpckdhNGNTN1JQb3NPXzNPQWdIakVvZVZFcTNFbV9td0xqNWN2cThEakdvYzQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T23:30+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Bears' offensive line could be in for a lot of musical chairs against the Lions after two key starters miss Thursday's practice with injuries",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNakQzZkpRTkpGQXhyWnJsNXJySS1XbEVyQzJYczRRZkVzVktKX2QtTU5McXMxVS0xbXdReHlydEFaVl9mNXRiNldzWlJ2d19wRjNiSWFfR2ZfMWlOUEdNQnluUjU5SFMxSngwQk1wdFJIaHFsc0hQYlY3RE1KZUxDc21CRlVwSjdBMndvX1RRazd1b2lfbDhsdWtWaV9HX1M3LUlNX29aeXRwc3Jj?oc=5",
-       "source": "A to Z Sports",
-       "published": "2026-12-31T20:48+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Bears-Lions injury report: Injuries continue to pile up on Thursday",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0V0M19aeTlaTjc3ck1aTTYxZFVINU9vT2dfRkVsVV81WkJ3RUVmaDhURUxhSFlKSzFvRHlaaG9XQnczZ29oc3F2YW55QlF1ZnpmUWdJd0dONFpCT3gtZTdDZnNxM1cybXNuQXc0WlpEb2JSUURoZTFZLUxhckJXYzlGX0d2Z2lSQWFBYl85Q21vdWN6amZUZGpMM2lPSGZENWw1OUVqVW0yanZJY2U1R0lCbENiUFRmaVFWaHlSTWxLVHVlWTh4ZkNKLWJOYWplTVQ0dlpJc20?oc=5",
-       "source": "Bears Wire",
-       "published": "2026-12-31T20:26+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Positive Jahmyr Gibbs Injury Update Impacts Lions vs. Bears Odds in Marquee Matchup in NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRWRYdFFwaENwTFU5TW9GdWxqR3NGNm9nT3F4V0RNSWtZWXN2ZFdRdnFEWUp4MlNidFZIZWVWV2xPbGpfWHdPVE9GbjYzWHlGMnRFNW5sU3lKM3VoWi0wLXZpZjRPOXRzWWlBV2FBUlY2NGhaV054MTA5RllGdTQ1YkZXV3ZVNExFQjdnYnNVTzVqTjVnODlsMF91a0hrbUJTMnIzM1ozRGpjRTJtVl9wUWpnbmlSRjlra0ZrS1FJLXpDQQ?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T12:52+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Chicago Bears: NFL fines Zaire Franklin after Kyle Monangai injury",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUh4QUUtX3RRNUpBZFZ0UVhZd015U291U2tGYjNnckloRXVfcHpNQWpnaUVTT3ltcHpaTVpEX1ZYcDNBWW1JcTI1cmpNSzhDLWFtSVV3dHNJOW5pVUU5bW5BTDlGMm5lYWE4SE1ZLUJmdGlURlhyajh0Mm44S1E0SW1vNWhGN3piVU9ZcWlGV0twN1hO?oc=5",
-       "source": "ChiCitySports",
-       "published": "2026-12-30T20:46+00:00",
-       "flag": "injury"
-      }
-     ]
+     "news": []
     }
    }
   },
@@ -3718,30 +2653,30 @@
     "temp": 56,
     "short": "Light Rain",
     "rain": 80,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
-     "spread_home": -16.5,
-     "spread_home_price": -114,
-     "spread_away_price": -106,
-     "total": 41.5,
-     "over_price": -105,
-     "under_price": -114
+     "spread_home": -15.5,
+     "spread_home_price": -112,
+     "spread_away_price": -107,
+     "total": 38.5,
+     "over_price": -114,
+     "under_price": -106
     },
     "fanduel": {
-     "spread_home": -17.5,
-     "spread_home_price": 100,
-     "spread_away_price": -120,
-     "total": 40.5,
-     "over_price": -120,
-     "under_price": 100
+     "spread_home": -16.5,
+     "spread_home_price": -110,
+     "spread_away_price": -110,
+     "total": 39.5,
+     "over_price": -105,
+     "under_price": -115
     },
     "bovada": {
-     "spread_home": -16.5,
+     "spread_home": -15.5,
      "spread_home_price": -112,
      "spread_away_price": -108,
-     "total": 41.5,
+     "total": 39.0,
      "over_price": -108,
      "under_price": -112
     }
@@ -3796,6 +2731,11 @@
      "2026-12-31T20:48Z",
      -16.83,
      41.17
+    ],
+    [
+     "2027-01-01T03:03Z",
+     -15.83,
+     39.0
     ]
    ],
    "projection": {
@@ -3808,43 +2748,44 @@
     "spread": {
      "bet": "spread",
      "side": "Eagles",
-     "line": 17.5,
+     "line": 16.5,
      "book": "fanduel",
-     "edge": 4.5,
-     "label": "Eagles +17.5",
-     "cover": 0.507,
+     "edge": 3.5,
+     "label": "Eagles +16.5",
+     "cover": 0.505,
      "tier": "model",
-     "moved_against": -0.2,
+     "moved_against": -1.2,
      "pattern": null
     },
     "total": {
      "bet": "total",
      "side": "Over",
-     "line": 40.5,
-     "book": "fanduel",
-     "edge": 7.5,
-     "label": "Over 40.5",
-     "cover": 0.511,
+     "line": 38.5,
+     "book": "draftkings",
+     "edge": 9.5,
+     "label": "Over 38.5",
+     "cover": 0.514,
      "pattern": null,
      "tier": "model",
-     "moved_against": 4.8
+     "moved_against": 7.0
     }
    },
    "best": {
     "bet": "total",
     "side": "Over",
-    "line": 40.5,
-    "book": "fanduel",
-    "edge": 7.5,
-    "label": "Over 40.5",
-    "cover": 0.511,
+    "line": 38.5,
+    "book": "draftkings",
+    "edge": 9.5,
+    "label": "Over 38.5",
+    "cover": 0.514,
     "pattern": null,
     "tier": "model",
-    "moved_against": 4.8
+    "moved_against": 7.0
    },
+   "news": {},
    "why": {
     "spread": {
-     "summary": "The model has the 49ers by 13.0; the market has the 49ers by 17.5. That's a 4.5 point gap on Eagles +17.5 at FanDuel.",
+     "summary": "The model has the 49ers by 13.0; the market has the 49ers by 16.5. That's a 3.5 point gap on Eagles +16.5 at FanDuel.",
      "factors": [
       {
        "label": "49ers offense",
@@ -3879,7 +2820,7 @@
      "checks": [
       {
        "ok": true,
-       "text": "Model edge of 4.5 points (over the 3-point bar for a model lean)."
+       "text": "Model edge of 3.5 points (over the 3-point bar for a model lean)."
       },
       {
        "ok": false,
@@ -3887,11 +2828,11 @@
       },
       {
        "ok": null,
-       "text": "Estimated chance to win: 50.7%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
+       "text": "Estimated chance to win: 50.5%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
       },
       {
        "ok": null,
-       "text": "The line has moved 0.2 toward this side since it opened."
+       "text": "The line has moved 1.2 toward this side since it opened."
       },
       {
        "ok": null,
@@ -3899,98 +2840,15 @@
       }
      ],
      "risks": [
-      "The Eagles' most recent starter, T.McKee, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
-      "Recent headlines mention an injury or absence for the Eagles.",
-      "Recent headlines mention an injury or absence for the 49ers."
+      "The Eagles' most recent starter, T.McKee, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts."
      ],
      "evidence": [
       "Live this season: 35-40 (47%), beating the closing line by +0.2 points on average."
      ],
-     "news": [
-      {
-       "title": "Zach Ertz on missing chance to break Eagles record at home: \u2018This isn\u2019t some \u201cWoe, is me\u201d thing\u2019",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQck5OS1J6RlpPVlltOGl2SzE4R0ZyM1pEamVfSnNwWWMxT0pXeHRBZkN6T0FGbkg0Q3lNcllzeDR2Q0NxWk9PMnZ6MEVpR3I0N3MwZWVwX1ZZNzltWkJ4a0phcXUwbzY1V0tGRDcxR2RKcDlwRVV0WDBoUElSSDkwVHB4TTk4MjJtZFdTa0VzWENxNlBUUmlmT2J2ZmpRN0ZMc0Iw?oc=5",
-       "source": "The New York Times",
-       "published": "2026-12-31T01:07+00:00",
-       "flag": "injury",
-       "team": "Eagles"
-      },
-      {
-       "title": "49ers WRs Mike Evans (achilles), Deebo Samuel (shoulder) not ruled out yet vs. Eagles | 'GMFB'",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSnJZU3ctMU91czVaaVNwVW1JYXVSNi1UMnVhZm85S3V6U0hlYllzV1RtdjVKeWVFVkM3QnZ5SHd0RS1fT0hZSXNSLTUtN0xGLVNOOXMwcnVkTFFQSks4S3pPZDl4UVBzUWJ3UEhGLWR4OVQ1Q3FDdW02aE9TbzdpM2V0NzVzeGRTeWJZUFRiM2Ixd1UyT1N0SDFRMk9PUERoMmFNOTVUTUtNeU9YeFFKdw?oc=5",
-       "source": "NFL.com",
-       "published": "2026-12-30T16:18+00:00",
-       "flag": "injury",
-       "team": "Eagles"
-      },
-      {
-       "title": "Eagles 7-round mock draft: Philly replaces injured superstar, finds successor for franchise legend",
-       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSThrMDAxX190RUFLa3c2MnNTTlh0akFyMVNBNndVZi1Wd1JxSjEzZWxhVE5DT2RKRnFRY1N2aE0zazl2bXpSTXhlVmx2c2hUNy10QU16aF9HZ2NvRl9yNkNWTEdjamI2aW1uTVJkSG9YRzFFTGgzXzZTRHJEa3VQbFRDOWVkQ0JXOTRrci1SSzJCQnNBLS1RU3NId3ZsTUV4RFE4cHRlX1Z6ZVRobHk4LVN3OER3MzRyU1g1SEJLc3o5RW1BaW9RV3JOUWg3cGUy?oc=5",
-       "source": "NJ.com",
-       "published": "2026-12-30T11:12+00:00",
-       "flag": "injury",
-       "team": "Eagles"
-      },
-      {
-       "title": "Texans Eagles Football",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFNPaEEyMXJUX00yR1lpWHJ3aVVMTUJabnFyWU5aY3VyTHJuVXp2RklVaW9pSHJ1QW9DTzFucm4zOHdXQURDQ01fZGtXYnpkZElFa0hZTTFVNXFsTG5aUTRwTkI2UzhMalJHMTZpTVNiTXhDUzBDYzlZMkxaY0hkMGRvU3V2dmVPa1U1Snhta0lDNnFqbWRwYUNHcHFMZUhkTHhlaFVqYU5vUTZPY0NVN3pGV1I1WVhhazFYRDF1c0lCMGl0cHc?oc=5",
-       "source": "Corsicana Daily Sun",
-       "published": "2026-12-31T21:43+00:00",
-       "flag": null,
-       "team": "Eagles"
-      },
-      {
-       "title": "Texans Eagles Football",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlFlTVpDMFpaRmlLU3BJQmxoaXpXamo1ZUQ0ZzNxUTJIRThCTmtMNmZpY1lPbWZxWWYwOWUwMHh0T3Y0VmtlWmZwQ0l5bEVqMUxDTHdlSzRPcVpPQ2NwUXJla0x6NGY3dTExTUdLM1dRQXFTVXRrQVk0ZjhZNUlwdW9WMW9mWm5Zeno5NndVVjNBRlFqbGR2bXowOEFUdllnNUtsendXeGN5ZG5jdlpiUjd4TWRJdjBELWdB?oc=5",
-       "source": "Cleburne Times-Review",
-       "published": "2026-12-31T21:41+00:00",
-       "flag": null,
-       "team": "Eagles"
-      },
-      {
-       "title": "49ers\u2019 Christian McCaffrey Expected to Miss Eagles Game After Sudden Injury News",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVJHWDFQNEdlekJQNE1vMkhIX2ZmM1hld0ZlSjB0OTNrYUZhc205bnFFekxJaFVrU0hJTlpTVE50cGRhcllhcTRCbXFZWWQwS0Z3YUlkSFRGUXZ3MFFydTdFc3pBM0F0Zm9fd25ONVpSSVM4WnRVWkpNcXNSRm9HMGtMVHpDX212RVNRMjc2NDVpNW1naXpqYzdzQQ?oc=5",
-       "source": "Heavy.com",
-       "published": "2026-12-31T23:41+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      },
-      {
-       "title": "Christian McCaffrey misses practice for the 49ers with a kidney injury",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczdmV29QdzNYMGZXNlppQmN3SzhzMTBUazE0aDdFVzhzdXduX0ZfTHhBcEVYMnhIejlFUGtXbktWUmtDZWM3T1lTWnBVWXRFYkR3WmdoR1Y3a3NtdWsxbVZwUTJIUkNrS01TZmZwVWtDU20xcGY5dHMzUzFqYmszOFQwbTd1Nzd4YlN3X3h0VU05VzQzT0RjNmNoa3VhMXkwZ0JXQUQwSkE4SjlDc1E?oc=5",
-       "source": "FOX Sports",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      },
-      {
-       "title": "Christian McCaffrey Injured, Latest Rumors on 49ers RB's Kidney and Status for Week 17 vs. Eagles",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORm1BOTk1VlhDTzBqeWRjWk1odkM4Slo4OHRTUmRVN2lrQkh4cllQeTB6clBTdHlmRVVKWHNWNzhZTUZZaXh5WHoyNk55OUwybjdmUHlHNDl1bVJIQkljWU9lYU5Qa1JFcnV4RjVLbUUyLU1Rd0l0bzh0NlV5b0NoN0YzcExrQjMzVmp6WVdMNmxicnBvc1F1THlIa1pMbDVVODFvNHZpWVlmRGR0T3YtSjFjeUxXem9Lbm5lQmhUTG1sVFJhR01XdHNiZ1c?oc=5",
-       "source": "Bleacher Report",
-       "published": "2026-12-31T23:32+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      },
-      {
-       "title": "49ers get disastrous injury news on RB Christian McCaffrey",
-       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQU5XVUU1bERMaS0yQ3hneXFMakpGcXFPcXZhaVlPcDlUc1BkLTA1X3ZnZDNwVUxhYld1N200ZzN2TFkxYUUxOElCTXhxci1oWVJ0X1ZPeVRraTdPdU9qeUhmQXJULWtUTFIxX1pMUzBzSVh2Sm5JeUNaa21JSXBaRmRBaUpLcGF3OFBTOFNudU9UdG42d1lOSVdvRUhZMzljOFpIejVROFUta2c4dmlGVXVtbjNMUTRNNndfUHdtVkF6bW0tQUFWYzRUTE1UcERpZ2xzcmZSZk1vOFhJTU1BV29oUDhVMlRjYXJoSnM2Y1k3NHF1WGl3YURoamVfWUU?oc=5",
-       "source": "Central Oregon Daily",
-       "published": "2026-12-31T23:29+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      },
-      {
-       "title": "49ers get disastrous injury news on RB Christian McCaffrey",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY3FFbFVVbTJVQjJNUmNzcnRHdlVWQ0pZUW1uZGRzY3lYZnkwLVhrUklCdmtTTl9vSlFVSG5HbGN5cEpQbHRsQlU1MkplVFFkRXNrU3Q3Nll3WWdWVWdOcmUwVEV4SHFCbjg3MFRIaEQ4TWpyUkRTc2g1d0VJYklTZ0dKNXdtNE5RbTU3VQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:24+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      }
-     ]
+     "news": []
     },
     "total": {
-     "summary": "The model projects 48.0 total points; the best Over number is 40.5. That's a 7.5 point gap.",
+     "summary": "The model projects 48.0 total points; the best Over number is 38.5. That's a 9.5 point gap.",
      "factors": [
       {
        "label": "49ers offense",
@@ -4018,7 +2876,7 @@
      "checks": [
       {
        "ok": true,
-       "text": "Model edge of 7.5 points (over the 3-point bar for a model lean)."
+       "text": "Model edge of 9.5 points (over the 3-point bar for a model lean)."
       },
       {
        "ok": false,
@@ -4026,11 +2884,11 @@
       },
       {
        "ok": null,
-       "text": "Estimated chance to win: 51.1%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
+       "text": "Estimated chance to win: 51.4%, from the model edge, shrunk toward the market. You need 52.4% to break even at -110."
       },
       {
        "ok": null,
-       "text": "The line has moved 4.8 against this side since it opened."
+       "text": "The line has moved 7 against this side since it opened."
       },
       {
        "ok": null,
@@ -4038,180 +2896,13 @@
       }
      ],
      "risks": [
-      "A 7.5 point gap on an NFL total is far outside what the model gets right. Treat it as a sign the model is missing something.",
-      "The Eagles' most recent starter, T.McKee, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts.",
-      "Recent headlines mention an injury or absence for the Eagles.",
-      "Recent headlines mention an injury or absence for the 49ers."
+      "A 9.5 point gap on an NFL total is far outside what the model gets right. Treat it as a sign the model is missing something.",
+      "The Eagles' most recent starter, T.McKee, isn't the QB who played most of the season (J.Hurts). The grades still mostly reflect J.Hurts."
      ],
      "evidence": [
       "Live this season: 36-29-1 (55%), beating the closing line by +0.1 points on average."
      ],
-     "news": [
-      {
-       "title": "Zach Ertz on missing chance to break Eagles record at home: \u2018This isn\u2019t some \u201cWoe, is me\u201d thing\u2019",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQck5OS1J6RlpPVlltOGl2SzE4R0ZyM1pEamVfSnNwWWMxT0pXeHRBZkN6T0FGbkg0Q3lNcllzeDR2Q0NxWk9PMnZ6MEVpR3I0N3MwZWVwX1ZZNzltWkJ4a0phcXUwbzY1V0tGRDcxR2RKcDlwRVV0WDBoUElSSDkwVHB4TTk4MjJtZFdTa0VzWENxNlBUUmlmT2J2ZmpRN0ZMc0Iw?oc=5",
-       "source": "The New York Times",
-       "published": "2026-12-31T01:07+00:00",
-       "flag": "injury",
-       "team": "Eagles"
-      },
-      {
-       "title": "49ers WRs Mike Evans (achilles), Deebo Samuel (shoulder) not ruled out yet vs. Eagles | 'GMFB'",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSnJZU3ctMU91czVaaVNwVW1JYXVSNi1UMnVhZm85S3V6U0hlYllzV1RtdjVKeWVFVkM3QnZ5SHd0RS1fT0hZSXNSLTUtN0xGLVNOOXMwcnVkTFFQSks4S3pPZDl4UVBzUWJ3UEhGLWR4OVQ1Q3FDdW02aE9TbzdpM2V0NzVzeGRTeWJZUFRiM2Ixd1UyT1N0SDFRMk9PUERoMmFNOTVUTUtNeU9YeFFKdw?oc=5",
-       "source": "NFL.com",
-       "published": "2026-12-30T16:18+00:00",
-       "flag": "injury",
-       "team": "Eagles"
-      },
-      {
-       "title": "Eagles 7-round mock draft: Philly replaces injured superstar, finds successor for franchise legend",
-       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSThrMDAxX190RUFLa3c2MnNTTlh0akFyMVNBNndVZi1Wd1JxSjEzZWxhVE5DT2RKRnFRY1N2aE0zazl2bXpSTXhlVmx2c2hUNy10QU16aF9HZ2NvRl9yNkNWTEdjamI2aW1uTVJkSG9YRzFFTGgzXzZTRHJEa3VQbFRDOWVkQ0JXOTRrci1SSzJCQnNBLS1RU3NId3ZsTUV4RFE4cHRlX1Z6ZVRobHk4LVN3OER3MzRyU1g1SEJLc3o5RW1BaW9RV3JOUWg3cGUy?oc=5",
-       "source": "NJ.com",
-       "published": "2026-12-30T11:12+00:00",
-       "flag": "injury",
-       "team": "Eagles"
-      },
-      {
-       "title": "Texans Eagles Football",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFNPaEEyMXJUX00yR1lpWHJ3aVVMTUJabnFyWU5aY3VyTHJuVXp2RklVaW9pSHJ1QW9DTzFucm4zOHdXQURDQ01fZGtXYnpkZElFa0hZTTFVNXFsTG5aUTRwTkI2UzhMalJHMTZpTVNiTXhDUzBDYzlZMkxaY0hkMGRvU3V2dmVPa1U1Snhta0lDNnFqbWRwYUNHcHFMZUhkTHhlaFVqYU5vUTZPY0NVN3pGV1I1WVhhazFYRDF1c0lCMGl0cHc?oc=5",
-       "source": "Corsicana Daily Sun",
-       "published": "2026-12-31T21:43+00:00",
-       "flag": null,
-       "team": "Eagles"
-      },
-      {
-       "title": "Texans Eagles Football",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlFlTVpDMFpaRmlLU3BJQmxoaXpXamo1ZUQ0ZzNxUTJIRThCTmtMNmZpY1lPbWZxWWYwOWUwMHh0T3Y0VmtlWmZwQ0l5bEVqMUxDTHdlSzRPcVpPQ2NwUXJla0x6NGY3dTExTUdLM1dRQXFTVXRrQVk0ZjhZNUlwdW9WMW9mWm5Zeno5NndVVjNBRlFqbGR2bXowOEFUdllnNUtsendXeGN5ZG5jdlpiUjd4TWRJdjBELWdB?oc=5",
-       "source": "Cleburne Times-Review",
-       "published": "2026-12-31T21:41+00:00",
-       "flag": null,
-       "team": "Eagles"
-      },
-      {
-       "title": "49ers\u2019 Christian McCaffrey Expected to Miss Eagles Game After Sudden Injury News",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVJHWDFQNEdlekJQNE1vMkhIX2ZmM1hld0ZlSjB0OTNrYUZhc205bnFFekxJaFVrU0hJTlpTVE50cGRhcllhcTRCbXFZWWQwS0Z3YUlkSFRGUXZ3MFFydTdFc3pBM0F0Zm9fd25ONVpSSVM4WnRVWkpNcXNSRm9HMGtMVHpDX212RVNRMjc2NDVpNW1naXpqYzdzQQ?oc=5",
-       "source": "Heavy.com",
-       "published": "2026-12-31T23:41+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      },
-      {
-       "title": "Christian McCaffrey misses practice for the 49ers with a kidney injury",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczdmV29QdzNYMGZXNlppQmN3SzhzMTBUazE0aDdFVzhzdXduX0ZfTHhBcEVYMnhIejlFUGtXbktWUmtDZWM3T1lTWnBVWXRFYkR3WmdoR1Y3a3NtdWsxbVZwUTJIUkNrS01TZmZwVWtDU20xcGY5dHMzUzFqYmszOFQwbTd1Nzd4YlN3X3h0VU05VzQzT0RjNmNoa3VhMXkwZ0JXQUQwSkE4SjlDc1E?oc=5",
-       "source": "FOX Sports",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      },
-      {
-       "title": "Christian McCaffrey Injured, Latest Rumors on 49ers RB's Kidney and Status for Week 17 vs. Eagles",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORm1BOTk1VlhDTzBqeWRjWk1odkM4Slo4OHRTUmRVN2lrQkh4cllQeTB6clBTdHlmRVVKWHNWNzhZTUZZaXh5WHoyNk55OUwybjdmUHlHNDl1bVJIQkljWU9lYU5Qa1JFcnV4RjVLbUUyLU1Rd0l0bzh0NlV5b0NoN0YzcExrQjMzVmp6WVdMNmxicnBvc1F1THlIa1pMbDVVODFvNHZpWVlmRGR0T3YtSjFjeUxXem9Lbm5lQmhUTG1sVFJhR01XdHNiZ1c?oc=5",
-       "source": "Bleacher Report",
-       "published": "2026-12-31T23:32+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      },
-      {
-       "title": "49ers get disastrous injury news on RB Christian McCaffrey",
-       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQU5XVUU1bERMaS0yQ3hneXFMakpGcXFPcXZhaVlPcDlUc1BkLTA1X3ZnZDNwVUxhYld1N200ZzN2TFkxYUUxOElCTXhxci1oWVJ0X1ZPeVRraTdPdU9qeUhmQXJULWtUTFIxX1pMUzBzSVh2Sm5JeUNaa21JSXBaRmRBaUpLcGF3OFBTOFNudU9UdG42d1lOSVdvRUhZMzljOFpIejVROFUta2c4dmlGVXVtbjNMUTRNNndfUHdtVkF6bW0tQUFWYzRUTE1UcERpZ2xzcmZSZk1vOFhJTU1BV29oUDhVMlRjYXJoSnM2Y1k3NHF1WGl3YURoamVfWUU?oc=5",
-       "source": "Central Oregon Daily",
-       "published": "2026-12-31T23:29+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      },
-      {
-       "title": "49ers get disastrous injury news on RB Christian McCaffrey",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY3FFbFVVbTJVQjJNUmNzcnRHdlVWQ0pZUW1uZGRzY3lYZnkwLVhrUklCdmtTTl9vSlFVSG5HbGN5cEpQbHRsQlU1MkplVFFkRXNrU3Q3Nll3WWdWVWdOcmUwVEV4SHFCbjg3MFRIaEQ4TWpyUkRTc2g1d0VJYklTZ0dKNXdtNE5RbTU3VQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:24+00:00",
-       "flag": "injury",
-       "team": "49ers"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Eagles": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Zach Ertz on missing chance to break Eagles record at home: \u2018This isn\u2019t some \u201cWoe, is me\u201d thing\u2019",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQck5OS1J6RlpPVlltOGl2SzE4R0ZyM1pEamVfSnNwWWMxT0pXeHRBZkN6T0FGbkg0Q3lNcllzeDR2Q0NxWk9PMnZ6MEVpR3I0N3MwZWVwX1ZZNzltWkJ4a0phcXUwbzY1V0tGRDcxR2RKcDlwRVV0WDBoUElSSDkwVHB4TTk4MjJtZFdTa0VzWENxNlBUUmlmT2J2ZmpRN0ZMc0Iw?oc=5",
-       "source": "The New York Times",
-       "published": "2026-12-31T01:07+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "49ers WRs Mike Evans (achilles), Deebo Samuel (shoulder) not ruled out yet vs. Eagles | 'GMFB'",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSnJZU3ctMU91czVaaVNwVW1JYXVSNi1UMnVhZm85S3V6U0hlYllzV1RtdjVKeWVFVkM3QnZ5SHd0RS1fT0hZSXNSLTUtN0xGLVNOOXMwcnVkTFFQSks4S3pPZDl4UVBzUWJ3UEhGLWR4OVQ1Q3FDdW02aE9TbzdpM2V0NzVzeGRTeWJZUFRiM2Ixd1UyT1N0SDFRMk9PUERoMmFNOTVUTUtNeU9YeFFKdw?oc=5",
-       "source": "NFL.com",
-       "published": "2026-12-30T16:18+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Eagles 7-round mock draft: Philly replaces injured superstar, finds successor for franchise legend",
-       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSThrMDAxX190RUFLa3c2MnNTTlh0akFyMVNBNndVZi1Wd1JxSjEzZWxhVE5DT2RKRnFRY1N2aE0zazl2bXpSTXhlVmx2c2hUNy10QU16aF9HZ2NvRl9yNkNWTEdjamI2aW1uTVJkSG9YRzFFTGgzXzZTRHJEa3VQbFRDOWVkQ0JXOTRrci1SSzJCQnNBLS1RU3NId3ZsTUV4RFE4cHRlX1Z6ZVRobHk4LVN3OER3MzRyU1g1SEJLc3o5RW1BaW9RV3JOUWg3cGUy?oc=5",
-       "source": "NJ.com",
-       "published": "2026-12-30T11:12+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Texans Eagles Football",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFNPaEEyMXJUX00yR1lpWHJ3aVVMTUJabnFyWU5aY3VyTHJuVXp2RklVaW9pSHJ1QW9DTzFucm4zOHdXQURDQ01fZGtXYnpkZElFa0hZTTFVNXFsTG5aUTRwTkI2UzhMalJHMTZpTVNiTXhDUzBDYzlZMkxaY0hkMGRvU3V2dmVPa1U1Snhta0lDNnFqbWRwYUNHcHFMZUhkTHhlaFVqYU5vUTZPY0NVN3pGV1I1WVhhazFYRDF1c0lCMGl0cHc?oc=5",
-       "source": "Corsicana Daily Sun",
-       "published": "2026-12-31T21:43+00:00",
-       "flag": null
-      },
-      {
-       "title": "Texans Eagles Football",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlFlTVpDMFpaRmlLU3BJQmxoaXpXamo1ZUQ0ZzNxUTJIRThCTmtMNmZpY1lPbWZxWWYwOWUwMHh0T3Y0VmtlWmZwQ0l5bEVqMUxDTHdlSzRPcVpPQ2NwUXJla0x6NGY3dTExTUdLM1dRQXFTVXRrQVk0ZjhZNUlwdW9WMW9mWm5Zeno5NndVVjNBRlFqbGR2bXowOEFUdllnNUtsendXeGN5ZG5jdlpiUjd4TWRJdjBELWdB?oc=5",
-       "source": "Cleburne Times-Review",
-       "published": "2026-12-31T21:41+00:00",
-       "flag": null
-      }
-     ]
-    },
-    "49ers": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "49ers\u2019 Christian McCaffrey Expected to Miss Eagles Game After Sudden Injury News",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVJHWDFQNEdlekJQNE1vMkhIX2ZmM1hld0ZlSjB0OTNrYUZhc205bnFFekxJaFVrU0hJTlpTVE50cGRhcllhcTRCbXFZWWQwS0Z3YUlkSFRGUXZ3MFFydTdFc3pBM0F0Zm9fd25ONVpSSVM4WnRVWkpNcXNSRm9HMGtMVHpDX212RVNRMjc2NDVpNW1naXpqYzdzQQ?oc=5",
-       "source": "Heavy.com",
-       "published": "2026-12-31T23:41+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Christian McCaffrey misses practice for the 49ers with a kidney injury",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczdmV29QdzNYMGZXNlppQmN3SzhzMTBUazE0aDdFVzhzdXduX0ZfTHhBcEVYMnhIejlFUGtXbktWUmtDZWM3T1lTWnBVWXRFYkR3WmdoR1Y3a3NtdWsxbVZwUTJIUkNrS01TZmZwVWtDU20xcGY5dHMzUzFqYmszOFQwbTd1Nzd4YlN3X3h0VU05VzQzT0RjNmNoa3VhMXkwZ0JXQUQwSkE4SjlDc1E?oc=5",
-       "source": "FOX Sports",
-       "published": "2026-12-31T23:37+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Christian McCaffrey Injured, Latest Rumors on 49ers RB's Kidney and Status for Week 17 vs. Eagles",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORm1BOTk1VlhDTzBqeWRjWk1odkM4Slo4OHRTUmRVN2lrQkh4cllQeTB6clBTdHlmRVVKWHNWNzhZTUZZaXh5WHoyNk55OUwybjdmUHlHNDl1bVJIQkljWU9lYU5Qa1JFcnV4RjVLbUUyLU1Rd0l0bzh0NlV5b0NoN0YzcExrQjMzVmp6WVdMNmxicnBvc1F1THlIa1pMbDVVODFvNHZpWVlmRGR0T3YtSjFjeUxXem9Lbm5lQmhUTG1sVFJhR01XdHNiZ1c?oc=5",
-       "source": "Bleacher Report",
-       "published": "2026-12-31T23:32+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "49ers get disastrous injury news on RB Christian McCaffrey",
-       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQU5XVUU1bERMaS0yQ3hneXFMakpGcXFPcXZhaVlPcDlUc1BkLTA1X3ZnZDNwVUxhYld1N200ZzN2TFkxYUUxOElCTXhxci1oWVJ0X1ZPeVRraTdPdU9qeUhmQXJULWtUTFIxX1pMUzBzSVh2Sm5JeUNaa21JSXBaRmRBaUpLcGF3OFBTOFNudU9UdG42d1lOSVdvRUhZMzljOFpIejVROFUta2c4dmlGVXVtbjNMUTRNNndfUHdtVkF6bW0tQUFWYzRUTE1UcERpZ2xzcmZSZk1vOFhJTU1BV29oUDhVMlRjYXJoSnM2Y1k3NHF1WGl3YURoamVfWUU?oc=5",
-       "source": "Central Oregon Daily",
-       "published": "2026-12-31T23:29+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "49ers get disastrous injury news on RB Christian McCaffrey",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY3FFbFVVbTJVQjJNUmNzcnRHdlVWQ0pZUW1uZGRzY3lYZnkwLVhrUklCdmtTTl9vSlFVSG5HbGN5cEpQbHRsQlU1MkplVFFkRXNrU3Q3Nll3WWdWVWdOcmUwVEV4SHFCbjg3MFRIaEQ4TWpyUkRTc2g1d0VJYklTZ0dKNXdtNE5RbTU3VQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T23:24+00:00",
-       "flag": "injury"
-      }
-     ]
+     "news": []
     }
    }
   },
@@ -4232,7 +2923,7 @@
     "temp": 29,
     "short": "Mostly Clear",
     "rain": 0,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
@@ -4310,6 +3001,11 @@
      "2026-12-31T20:48Z",
      2.5,
      38.5
+    ],
+    [
+     "2027-01-01T03:03Z",
+     2.5,
+     38.5
     ]
    ],
    "projection": {
@@ -4356,6 +3052,7 @@
     "tier": "model",
     "moved_against": 1.0
    },
+   "news": {},
    "why": {
     "total": {
      "summary": "The model projects 44.9 total points; the best Over number is 38.5. That's a 6.4 point gap.",
@@ -4406,179 +3103,12 @@
       }
      ],
      "risks": [
-      "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye.",
-      "Recent headlines mention an injury or absence for the Broncos.",
-      "Recent headlines mention an injury or absence for the Patriots."
+      "The Patriots' most recent starter, T.DeVito, isn't the QB who played most of the season (D.Maye). The grades still mostly reflect D.Maye."
      ],
      "evidence": [
       "Live this season: 36-29-1 (55%), beating the closing line by +0.1 points on average."
      ],
-     "news": [
-      {
-       "title": "Broncos\u2019 Jonathon Cooper injury update is great news for Denver\u2019s push for No. 2 seed",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTBkdElTNjhtVWQzY1NXZzZUSzJiVkNFR1ZwbnFLQnRHM1BNQ3dnY3NkV1JFbHpwX3N3RUt0d1JUT0RGZXdRRlkwZ19pcHJYM1VSWXFxX256a1RsNk1wSmY0enlTUnI5UnU4YzVpOGFRcWJjd2xyOHVRMkRsMF8zNDdnZ3o0U2M5VWozTjJvMTQwZFk?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T13:00+00:00",
-       "flag": "injury",
-       "team": "Broncos"
-      },
-      {
-       "title": "Nick Gargiulo Returns To Denver Broncos Practice 501 Days After A Knee Injury That Left Him Unable to Walk",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbWxKaXVMR1JIc1VCSzBYejlvVWtQS1VFSDZ6QnVuV1lKdHhTalgxa1N3eHdIRzM2M1FmX19LbnpfR3gwdkhUTnRGV2otRUo1azRJRHB0NmoxZFNMRVdFNThCQnQwbkNTSzlkRFR2cnZuMmNSNWI1UFQxTkpnRTdUV0dtSUdTU3pFYlZZRmxBczI0VjdobEdXcTJEVlNXbDBZTVowbXZFTlBhajh5YmV5RllVNHIyS3RsaVVjNlpHZS1CcDJvcEpDVXBuQVE1SjFxUld1djBxZTJsS2s1amU0?oc=5",
-       "source": "NDTV Sports",
-       "published": "2026-12-31T11:18+00:00",
-       "flag": "injury",
-       "team": "Broncos"
-      },
-      {
-       "title": "Broncos guard Nick Gargiulo returns to practice after a brutal knee injury and lengthy grind",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0pWUnRiamxfVDRULUtEeGJzbmg4TlF3SGlzQ1Ftd2RTVnBfNHBrSmx3RjB2SlpCanhvdnVvcXhIdnNSZk1uR1ZlaDFWbjRReEo1NHZsM2phUGZPWmFtcmRhZHhuQkNzRVlubEJQejVCWnpWVmVZU1Q1NFdtbW1QYml6cWozUWJ2S0lTQ3A4OFRhVTNVUEFCMjlaZE9XRDdqYVN5cG9nY1F6VmhrbU5GaGZMQmo0Ty1hZ19MaTVYOFUxMkdWelowSkt4WQ?oc=5",
-       "source": "Denver7",
-       "published": "2026-12-31T05:21+00:00",
-       "flag": "injury",
-       "team": "Broncos"
-      },
-      {
-       "title": "Broncos Open Patriots Week With a Wave of Good Injury News",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZmNkUzFjakhCcHMwU2FIVkZjcnlQbFNfSHFXd2NOVFZMU2JwUk1STm04ZkpjVGlwellMcV9BTWdfWjN5czh6bkhwQ3hVRy1lR1V6Y3lNbVRSTGFxb3diU052S213Z1hqamFKMkN5MmpxamxXUk5PTndKRVExZUgwT1NCZGk4N1c3ZC02Y3kyaU4zUjR2aWp2V2Jn?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T00:01+00:00",
-       "flag": "injury",
-       "team": "Broncos"
-      },
-      {
-       "title": "Broncos designate defensive lineman to return from injured reserve",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlkzOVdKVXhJM0NFeXZNOEFDNVBPWlRVcjZJZ2FSUnFva2RsRDRnMFJsSnVHNzFZTG1KMXljNkg0UEkwcGpjQ1VTV0ctOThMM1JScERSRXRwUEtOV1JEQjNKRnFxNzF3QzVXZTRQNExDRnd1N0htRUtSak5XaFQ1TnJacWVFR0FQNmlSd05Mc0EwOTRidVBRTE5rbW5aZlFvSTJjS0ljSURKUTlkNzFXdzNQR0NZTHhwbFVBdE5CNlRfWjlaNExBSnRsRUp5VUczeEE?oc=5",
-       "source": "Broncos Wire",
-       "published": "2026-12-30T19:37+00:00",
-       "flag": "injury",
-       "team": "Broncos"
-      },
-      {
-       "title": "Bo Nix downplays facing Patriots after missing AFC title game: 'It\u2019s a new season'",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTRZcmV3RG5rQXZhQzlrTGluMjVyN2h4eF96VUhib1FkU2xzZ0wtalFubmFTU1VLU09mUDIwWWFkcm1zSnY3T21hMjZWUWRMSkxPMkpzdnFzYWppcjEwb050aTBzLThza2ZMV29vUWUtNkNZMUlISlVNZjZwTE52bWx1VEVqSDFGZUlvemNfY1RrRFFleFM0bFhwTG1mZWQ4U3BrZTVTMmc3X3NYTnZEQVdrX0gtQkFEWE1fd2UxRk5kcVo2cktzWmc4aWN1dkdTSEtv?oc=5",
-       "source": "Broncos Wire",
-       "published": "2026-12-31T22:30+00:00",
-       "flag": "injury",
-       "team": "Patriots"
-      },
-      {
-       "title": "Patriots Unfiltered 12/31: Broncos Preview, Team/Injury Updates, Week 17 NFL Picks",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORkdudF9OYWZTbC1leEwyTW14Uk9GSnREdlBPbFdEWHowbXllZThDX2t0b1NsLUp3Uy1JNVY3UnlZamtRWnR2Rk4wNkN1WGY3RXh5Szh1LUpjc1RaYVpISnRZSjlBbXc4Yi0wRGI0a1VjeVRCSnJEMFZmcFk4aGRXWU95SWZ4ODM2eE9PUFVsR091N1ZWS29mWC1WclhCZ1dhVENsOXZtekl4czRCbWVhQUlEaw?oc=5",
-       "source": "BVM Sports",
-       "published": "2026-12-31T19:23+00:00",
-       "flag": "injury",
-       "team": "Patriots"
-      },
-      {
-       "title": "Geno says Patriots\u2019 low hit that injured his knee \u2018has no place in the game\u2019",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczVaLTZGTlROcEFZbXk0Z2VVaG5ybGRfdmVidFowLW1BRUJ1dW8tNlNvaHNtY2dVVU1pQ2lZbU5Jb2lXTVRFRExPZzN2bVF2Z2IxZktXWnF0cmtpX185ZXJtNkxoYkhQVWdLS05sbEZyYjlkcjIySmNLdXFPaFZTaXJyOVo3Z3E5cHZQS3JRTmVLZW5Sb2hDRXRRNWp0Q1pOOVNvNE1TLUtKMC1SNkh3UWhn?oc=5",
-       "source": "Trentonian",
-       "published": "2026-12-31T17:42+00:00",
-       "flag": "injury",
-       "team": "Patriots"
-      },
-      {
-       "title": "Broncos vs. Patriots Prediction, Odds, Spread, Injuries, Trends for Sunday Night Football in NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSkVMQnVncDcxYkgtcjE4MWVqVnNuYVhDZFRwR0pZaXRoR3NZcGhxZDhGdE1HWnJVU3lxd1VRTEtZbXFjeHVmUUtsZVliWFJrUjJNejEwckUwUXFDenVLN0FTS3dtQmJrbXVwaFNvRDBTRXExUHg0bzFSZkRXbnl5ODlVOFNxMlFBNzZzYktmYzc4bmdhWmpBZE9IQkZlRXdqMmgzWTc1RldDWHpsc25jR2c5ZVBXVlVsT0Mwd2dtMGp2Y2tLbWhrTnpqcw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-30T12:30+00:00",
-       "flag": "injury",
-       "team": "Patriots"
-      },
-      {
-       "title": "Patriots Roster Moves: Adding LB Depth After Slew of Injuries, Veteran CB Released",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWE83TzB1ZzRZblF3M3NoaGVKWTVBaFk0M3lBQ3ZlaEQxWlBjNmJNUWY2djBDemJtSVBlVnJSZ3ZZMzh0X1U3TDZFSVBpMDRZUEdSVUsxeTVCX0o3clJxcTcweVBNbFBoN0tia3JMX0RfYUJ1SnNWXzVYRTZrZ0FManNpUWJ3TlUxamh2bGVPQi1MZ1NzWWp0VXBKcVB4d3RMNnc5bGx6X2s4aVNQQVg2U3ZZZFE0VWpX?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-29T21:07+00:00",
-       "flag": "injury",
-       "team": "Patriots"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Broncos": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Broncos\u2019 Jonathon Cooper injury update is great news for Denver\u2019s push for No. 2 seed",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTBkdElTNjhtVWQzY1NXZzZUSzJiVkNFR1ZwbnFLQnRHM1BNQ3dnY3NkV1JFbHpwX3N3RUt0d1JUT0RGZXdRRlkwZ19pcHJYM1VSWXFxX256a1RsNk1wSmY0enlTUnI5UnU4YzVpOGFRcWJjd2xyOHVRMkRsMF8zNDdnZ3o0U2M5VWozTjJvMTQwZFk?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T13:00+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Nick Gargiulo Returns To Denver Broncos Practice 501 Days After A Knee Injury That Left Him Unable to Walk",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbWxKaXVMR1JIc1VCSzBYejlvVWtQS1VFSDZ6QnVuV1lKdHhTalgxa1N3eHdIRzM2M1FmX19LbnpfR3gwdkhUTnRGV2otRUo1azRJRHB0NmoxZFNMRVdFNThCQnQwbkNTSzlkRFR2cnZuMmNSNWI1UFQxTkpnRTdUV0dtSUdTU3pFYlZZRmxBczI0VjdobEdXcTJEVlNXbDBZTVowbXZFTlBhajh5YmV5RllVNHIyS3RsaVVjNlpHZS1CcDJvcEpDVXBuQVE1SjFxUld1djBxZTJsS2s1amU0?oc=5",
-       "source": "NDTV Sports",
-       "published": "2026-12-31T11:18+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Broncos guard Nick Gargiulo returns to practice after a brutal knee injury and lengthy grind",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0pWUnRiamxfVDRULUtEeGJzbmg4TlF3SGlzQ1Ftd2RTVnBfNHBrSmx3RjB2SlpCanhvdnVvcXhIdnNSZk1uR1ZlaDFWbjRReEo1NHZsM2phUGZPWmFtcmRhZHhuQkNzRVlubEJQejVCWnpWVmVZU1Q1NFdtbW1QYml6cWozUWJ2S0lTQ3A4OFRhVTNVUEFCMjlaZE9XRDdqYVN5cG9nY1F6VmhrbU5GaGZMQmo0Ty1hZ19MaTVYOFUxMkdWelowSkt4WQ?oc=5",
-       "source": "Denver7",
-       "published": "2026-12-31T05:21+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Broncos Open Patriots Week With a Wave of Good Injury News",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZmNkUzFjakhCcHMwU2FIVkZjcnlQbFNfSHFXd2NOVFZMU2JwUk1STm04ZkpjVGlwellMcV9BTWdfWjN5czh6bkhwQ3hVRy1lR1V6Y3lNbVRSTGFxb3diU052S213Z1hqamFKMkN5MmpxamxXUk5PTndKRVExZUgwT1NCZGk4N1c3ZC02Y3kyaU4zUjR2aWp2V2Jn?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-31T00:01+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Broncos designate defensive lineman to return from injured reserve",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlkzOVdKVXhJM0NFeXZNOEFDNVBPWlRVcjZJZ2FSUnFva2RsRDRnMFJsSnVHNzFZTG1KMXljNkg0UEkwcGpjQ1VTV0ctOThMM1JScERSRXRwUEtOV1JEQjNKRnFxNzF3QzVXZTRQNExDRnd1N0htRUtSak5XaFQ1TnJacWVFR0FQNmlSd05Mc0EwOTRidVBRTE5rbW5aZlFvSTJjS0ljSURKUTlkNzFXdzNQR0NZTHhwbFVBdE5CNlRfWjlaNExBSnRsRUp5VUczeEE?oc=5",
-       "source": "Broncos Wire",
-       "published": "2026-12-30T19:37+00:00",
-       "flag": "injury"
-      }
-     ]
-    },
-    "Patriots": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Bo Nix downplays facing Patriots after missing AFC title game: 'It\u2019s a new season'",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdTRZcmV3RG5rQXZhQzlrTGluMjVyN2h4eF96VUhib1FkU2xzZ0wtalFubmFTU1VLU09mUDIwWWFkcm1zSnY3T21hMjZWUWRMSkxPMkpzdnFzYWppcjEwb050aTBzLThza2ZMV29vUWUtNkNZMUlISlVNZjZwTE52bWx1VEVqSDFGZUlvemNfY1RrRFFleFM0bFhwTG1mZWQ4U3BrZTVTMmc3X3NYTnZEQVdrX0gtQkFEWE1fd2UxRk5kcVo2cktzWmc4aWN1dkdTSEtv?oc=5",
-       "source": "Broncos Wire",
-       "published": "2026-12-31T22:30+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Patriots Unfiltered 12/31: Broncos Preview, Team/Injury Updates, Week 17 NFL Picks",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORkdudF9OYWZTbC1leEwyTW14Uk9GSnREdlBPbFdEWHowbXllZThDX2t0b1NsLUp3Uy1JNVY3UnlZamtRWnR2Rk4wNkN1WGY3RXh5Szh1LUpjc1RaYVpISnRZSjlBbXc4Yi0wRGI0a1VjeVRCSnJEMFZmcFk4aGRXWU95SWZ4ODM2eE9PUFVsR091N1ZWS29mWC1WclhCZ1dhVENsOXZtekl4czRCbWVhQUlEaw?oc=5",
-       "source": "BVM Sports",
-       "published": "2026-12-31T19:23+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Geno says Patriots\u2019 low hit that injured his knee \u2018has no place in the game\u2019",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczVaLTZGTlROcEFZbXk0Z2VVaG5ybGRfdmVidFowLW1BRUJ1dW8tNlNvaHNtY2dVVU1pQ2lZbU5Jb2lXTVRFRExPZzN2bVF2Z2IxZktXWnF0cmtpX185ZXJtNkxoYkhQVWdLS05sbEZyYjlkcjIySmNLdXFPaFZTaXJyOVo3Z3E5cHZQS3JRTmVLZW5Sb2hDRXRRNWp0Q1pOOVNvNE1TLUtKMC1SNkh3UWhn?oc=5",
-       "source": "Trentonian",
-       "published": "2026-12-31T17:42+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Broncos vs. Patriots Prediction, Odds, Spread, Injuries, Trends for Sunday Night Football in NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSkVMQnVncDcxYkgtcjE4MWVqVnNuYVhDZFRwR0pZaXRoR3NZcGhxZDhGdE1HWnJVU3lxd1VRTEtZbXFjeHVmUUtsZVliWFJrUjJNejEwckUwUXFDenVLN0FTS3dtQmJrbXVwaFNvRDBTRXExUHg0bzFSZkRXbnl5ODlVOFNxMlFBNzZzYktmYzc4bmdhWmpBZE9IQkZlRXdqMmgzWTc1RldDWHpsc25jR2c5ZVBXVlVsT0Mwd2dtMGp2Y2tLbWhrTnpqcw?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-30T12:30+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Patriots Roster Moves: Adding LB Depth After Slew of Injuries, Veteran CB Released",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWE83TzB1ZzRZblF3M3NoaGVKWTVBaFk0M3lBQ3ZlaEQxWlBjNmJNUWY2djBDemJtSVBlVnJSZ3ZZMzh0X1U3TDZFSVBpMDRZUEdSVUsxeTVCX0o3clJxcTcweVBNbFBoN0tia3JMX0RfYUJ1SnNWXzVYRTZrZ0FManNpUWJ3TlUxamh2bGVPQi1MZ1NzWWp0VXBKcVB4d3RMNnc5bGx6X2s4aVNQQVg2U3ZZZFE0VWpX?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-29T21:07+00:00",
-       "flag": "injury"
-      }
-     ]
+     "news": []
     }
    }
   },
@@ -4599,7 +3129,7 @@
     "temp": 45,
     "short": "Chance Light Rain",
     "rain": 43,
-    "checked": "2026-12-31T20:48Z"
+    "checked": "2027-01-01T03:03Z"
    },
    "lines": {
     "draftkings": {
@@ -4672,6 +3202,11 @@
      "2026-12-31T20:48Z",
      -3.5,
      41.0
+    ],
+    [
+     "2027-01-01T03:03Z",
+     -3.5,
+     41.0
     ]
    ],
    "projection": {
@@ -4720,6 +3255,7 @@
     "moved_against": -4.5,
     "tier": "lean"
    },
+   "news": {},
    "why": {
     "total": {
      "summary": "The forecast calls for 10 mph wind at kickoff in an outdoor stadium. Best Under number: 41.5 at FanDuel.",
@@ -4771,184 +3307,17 @@
       }
      ],
      "risks": [
-      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game.",
-      "Recent headlines mention an injury or absence for the Texans.",
-      "Recent headlines mention an injury or absence for the Packers."
+      "Wind forecasts change. Check the forecast again close to kickoff; the pattern is based on the wind measured at the game."
      ],
      "evidence": [
       "Live this season: 20-8 (71%), beating the closing line by +0.7 points on average."
      ],
-     "news": [
-      {
-       "title": "Tommy Togiai injury update: Texans star DL gets negative news ahead of Week 17",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2d2aUx6eGV2OUl2eml1aDExTUoteXpUdnI5X1JqS0p2Mm1NMk1OLVZKNGRXNnY2WnJQQzFsMlVMYVpDczY0YUN6YWxPYjhoTTMyUFU5RUFMT01YY2JQa2tndzFvR29xTGtWLThDMjZ1UVhwbS03ODlfNUVzWFlsZ012R2owOFhBRHE0Sw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T20:00+00:00",
-       "flag": "injury",
-       "team": "Texans"
-      },
-      {
-       "title": "Should NFL Fans Be Upset At Texans For Missing Playoffs?",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ2tXdDZGUDBfUGpMOTNmMnhPRjk4WWV1LTZpS1FxaGtteDkzM2dMR2lrTzQ5cUhkNnNNVTZhUzN2V1FBbm15cU1IUEV5S0ZQanRXc0NCYTVxZ1lDUDZsel96Qno2R2JxRElFMHpxRFFWUUhiRDhmVjc4akNmcTRVLTJhREg1MVJFM0k0RmdYOEdSb0Z0Q09sc3dRLWdiSFp0MEpIYg?oc=5",
-       "source": "Audacy",
-       "published": "2026-12-30T17:47+00:00",
-       "flag": "injury",
-       "team": "Texans"
-      },
-      {
-       "title": "Texans vs. Packers Prediction, Odds, Spread, Injuries, Trends for Monday Night Football in NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1RieXVUZDZ6U2dibVpfVmxXZFBEZ3dxT2NhN3hGbFRHdlhWYTZmU1hub0VuNUQwTEhFTUdhRnVadTFuMlRocEtPTWhwNXVwaVprM0hfc0x6QVRxQjBjQ0ZmTGNfbG1iZnV5SmtSTEtyM1c1T18tamZTR0w2OEV3NjByZERRdnlWeFRMRUkwbmhlbG1NT3d4VFluZFBQYU9MeEhGVFpQT1QyZjV4aTA3b250MU4zWG1pazFndGlsVjA0bXpVZlYtdU1mbmI0NDZ6TzRn?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-30T13:30+00:00",
-       "flag": "injury",
-       "team": "Texans"
-      },
-      {
-       "title": "Texans Saw Strong Response From Aireontae Ersery After Benching",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVmdHaG5kTlVhbmZCVnVOakFQWWxMdjU3RkJGdmR4SEdjSEloWTlBTXRPSDYxSzJUb1g1Y0ZXSjVPVXdhcmhVVVFaQXZTVDd1Z05lR245MmxzZGdtWGxmYzFXUGoyY1BCRHQySERZSTJZREFBWjBibUZwU1pPTC01RU1yandBMHVjZUhnUm8xS3hHcGdLRnctWGRkZkZGUWc?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-29T21:39+00:00",
-       "flag": "injury",
-       "team": "Texans"
-      },
-      {
-       "title": "Texans' Tank Dell named winner of Ed Block Courage Award after comeback from injury",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTU4ZFhEelF1RjBXRWhORVoxQjlYb1A0MEtQekFNYWlPak1uMkNUemRaVk9VSjBheXFERUV4dmc1QzVSNFBQcVhldEhlT2MxRFFyTFdnS3E1clp6aGpxVUcxcktSaFZtVWFBSGNxS09CaWI4TzNYUTBRbnRHUGdTV1dxVUdVcXhFMVE?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-29T20:23+00:00",
-       "flag": "injury",
-       "team": "Texans"
-      },
-      {
-       "title": "Packers Injury Report: Josh Jacobs has a quadricep injury",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVG0wbjI1anVHaU5MUllndE01RDZsVXJaNGpac1lnTWhTaHNyWTNSd3IybEpDeHRCOGd1d3hzbzdsc2V3LUlqRVUzaVFxbVF5aDAxLXp5dUNBQi1EVEVoanZxejhzUFdBSmVqZHVBbUMtWm93aTQ1SDhzV0VVSDctSFA5bXdRcEFWMnlPZ3dHQQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:13+00:00",
-       "flag": "injury",
-       "team": "Packers"
-      },
-      {
-       "title": "NFL drops Packers Zaire Franklin fine decision after Kyle Monangai injury",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnZFWDRWSzlVaHJHaXI2X1Y2QXBkUUdOTWdXYXpGMjdtd3E4eEdSNWRVT1BkOUdLWnRkSFI4Nk8yMDJoYUliNmRLU3ZpNjk3TFRaZ0JoUnJraU5VaDU4R1lMSkxCRW1pOWVfcHZoVlJVcmNuMm1WSXo2d2IwSW4wTGEzWTVjSmROaThERlA1cGEtOUtPalZtaFJkN2hNc2RXY2Jabjc5TWlVTjFzM1pPRnBIeHY5WEhpN05Hbg?oc=5",
-       "source": "Lyndy's Sports Annuals",
-       "published": "2026-12-31T19:31+00:00",
-       "flag": "injury",
-       "team": "Packers"
-      },
-      {
-       "title": "NFL fines Packers LB Zaire Franklin for play that injured Kyle Monangai\u2019s knee | The Hawk Eye - Burlington, Iowa",
-       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQ3UtS25rVDF2YkNDSWlKWkVId2J2OHgzRVdWRktNbnNYTTNNQ2tzQ0dPMXJPdXlfdHE0YTk0SXVWZTNaMm80WDk1dWNaczdsSTlCWjdFOV9ZMUhLeTkxYUZOaWlxLW01LWpJVGNtRUVEMzhMMURuaV9Yc0RKZnBTZ0NqTHgzZUVza1RkajdFcnVUZjlEdHZGV2oydG1SNWFRelZWeC1GT0M0X0g3SXN2YzIwMXhuNjVsVmZoQk9yaGV4bWRmREtOTk1iQkpqVWU3Rk1fb1NOTnJwZGxXTkE0SnJrNFgwRnpOWDdleEo2RWN2d0tFVks0Q01WWWlnUmw0Uno5U21ORktIaElXOHZ4UjdOMA?oc=5",
-       "source": "Daily Gate City",
-       "published": "2026-12-31T15:47+00:00",
-       "flag": "injury",
-       "team": "Packers"
-      },
-      {
-       "title": "Green Bay Packers: Jayden Reed NFL future suddenly in doubt after dire injury update",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHItUG9wdXYweUdFby1kR1RWOUlsaE9DUWRneVNZNEVSSTA3UElBaXI3RjVnby13c0xMa3ZYdlNIMFY3WTdEZXhxNkZPdUJrVVhSTFhwX0tpTlZ6RmdnQ3Q4MDhybEM1YTRxX0diRW1aT0FUWU4wZnRmSjNLaVozLWVydThYNWdCV2c?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T15:14+00:00",
-       "flag": "injury",
-       "team": "Packers"
-      },
-      {
-       "title": "Packers get concerning Jayden Reed injury update, and it puts a complicated decision on the table",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT0tUbTZUQVNxYlJwWURqeWZzZGtkd25qX1Npcl9JMzVqelA5QVRaNXdXV2dRTnltRXJoMk1sUFV4eUhLUFpGWmt5alhHN0pEaXhsT1hjYnZWV3k4dEZmbE9TemNfU0VXOEN3VTFUMXNnZFlKQlIzVzY0SjUtM2VOVXh5RmtndXlQSkpsQWp4M05HR3ZZMERz?oc=5",
-       "source": "A to Z Sports",
-       "published": "2026-12-31T14:33+00:00",
-       "flag": "injury",
-       "team": "Packers"
-      }
-     ]
-    }
-   },
-   "news": {
-    "Texans": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Tommy Togiai injury update: Texans star DL gets negative news ahead of Week 17",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2d2aUx6eGV2OUl2eml1aDExTUoteXpUdnI5X1JqS0p2Mm1NMk1OLVZKNGRXNnY2WnJQQzFsMlVMYVpDczY0YUN6YWxPYjhoTTMyUFU5RUFMT01YY2JQa2tndzFvR29xTGtWLThDMjZ1UVhwbS03ODlfNUVzWFlsZ012R2owOFhBRHE0Sw?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-30T20:00+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Should NFL Fans Be Upset At Texans For Missing Playoffs?",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ2tXdDZGUDBfUGpMOTNmMnhPRjk4WWV1LTZpS1FxaGtteDkzM2dMR2lrTzQ5cUhkNnNNVTZhUzN2V1FBbm15cU1IUEV5S0ZQanRXc0NCYTVxZ1lDUDZsel96Qno2R2JxRElFMHpxRFFWUUhiRDhmVjc4akNmcTRVLTJhREg1MVJFM0k0RmdYOEdSb0Z0Q09sc3dRLWdiSFp0MEpIYg?oc=5",
-       "source": "Audacy",
-       "published": "2026-12-30T17:47+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Texans vs. Packers Prediction, Odds, Spread, Injuries, Trends for Monday Night Football in NFL Week 17",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1RieXVUZDZ6U2dibVpfVmxXZFBEZ3dxT2NhN3hGbFRHdlhWYTZmU1hub0VuNUQwTEhFTUdhRnVadTFuMlRocEtPTWhwNXVwaVprM0hfc0x6QVRxQjBjQ0ZmTGNfbG1iZnV5SmtSTEtyM1c1T18tamZTR0w2OEV3NjByZERRdnlWeFRMRUkwbmhlbG1NT3d4VFluZFBQYU9MeEhGVFpQT1QyZjV4aTA3b250MU4zWG1pazFndGlsVjA0bXpVZlYtdU1mbmI0NDZ6TzRn?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-30T13:30+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Texans Saw Strong Response From Aireontae Ersery After Benching",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVmdHaG5kTlVhbmZCVnVOakFQWWxMdjU3RkJGdmR4SEdjSEloWTlBTXRPSDYxSzJUb1g1Y0ZXSjVPVXdhcmhVVVFaQXZTVDd1Z05lR245MmxzZGdtWGxmYzFXUGoyY1BCRHQySERZSTJZREFBWjBibUZwU1pPTC01RU1yandBMHVjZUhnUm8xS3hHcGdLRnctWGRkZkZGUWc?oc=5",
-       "source": "Sports Illustrated",
-       "published": "2026-12-29T21:39+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Texans' Tank Dell named winner of Ed Block Courage Award after comeback from injury",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTU4ZFhEelF1RjBXRWhORVoxQjlYb1A0MEtQekFNYWlPak1uMkNUemRaVk9VSjBheXFERUV4dmc1QzVSNFBQcVhldEhlT2MxRFFyTFdnS3E1clp6aGpxVUcxcktSaFZtVWFBSGNxS09CaWI4TzNYUTBRbnRHUGdTV1dxVUdVcXhFMVE?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-29T20:23+00:00",
-       "flag": "injury"
-      }
-     ]
-    },
-    "Packers": {
-     "qb_alert": false,
-     "injury": true,
-     "headlines": [
-      {
-       "title": "Packers Injury Report: Josh Jacobs has a quadricep injury",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVG0wbjI1anVHaU5MUllndE01RDZsVXJaNGpac1lnTWhTaHNyWTNSd3IybEpDeHRCOGd1d3hzbzdsc2V3LUlqRVUzaVFxbVF5aDAxLXp5dUNBQi1EVEVoanZxejhzUFdBSmVqZHVBbUMtWm93aTQ1SDhzV0VVSDctSFA5bXdRcEFWMnlPZ3dHQQ?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T22:13+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "NFL drops Packers Zaire Franklin fine decision after Kyle Monangai injury",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnZFWDRWSzlVaHJHaXI2X1Y2QXBkUUdOTWdXYXpGMjdtd3E4eEdSNWRVT1BkOUdLWnRkSFI4Nk8yMDJoYUliNmRLU3ZpNjk3TFRaZ0JoUnJraU5VaDU4R1lMSkxCRW1pOWVfcHZoVlJVcmNuMm1WSXo2d2IwSW4wTGEzWTVjSmROaThERlA1cGEtOUtPalZtaFJkN2hNc2RXY2Jabjc5TWlVTjFzM1pPRnBIeHY5WEhpN05Hbg?oc=5",
-       "source": "Lyndy's Sports Annuals",
-       "published": "2026-12-31T19:31+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "NFL fines Packers LB Zaire Franklin for play that injured Kyle Monangai\u2019s knee | The Hawk Eye - Burlington, Iowa",
-       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQ3UtS25rVDF2YkNDSWlKWkVId2J2OHgzRVdWRktNbnNYTTNNQ2tzQ0dPMXJPdXlfdHE0YTk0SXVWZTNaMm80WDk1dWNaczdsSTlCWjdFOV9ZMUhLeTkxYUZOaWlxLW01LWpJVGNtRUVEMzhMMURuaV9Yc0RKZnBTZ0NqTHgzZUVza1RkajdFcnVUZjlEdHZGV2oydG1SNWFRelZWeC1GT0M0X0g3SXN2YzIwMXhuNjVsVmZoQk9yaGV4bWRmREtOTk1iQkpqVWU3Rk1fb1NOTnJwZGxXTkE0SnJrNFgwRnpOWDdleEo2RWN2d0tFVks0Q01WWWlnUmw0Uno5U21ORktIaElXOHZ4UjdOMA?oc=5",
-       "source": "Daily Gate City",
-       "published": "2026-12-31T15:47+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Green Bay Packers: Jayden Reed NFL future suddenly in doubt after dire injury update",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHItUG9wdXYweUdFby1kR1RWOUlsaE9DUWRneVNZNEVSSTA3UElBaXI3RjVnby13c0xMa3ZYdlNIMFY3WTdEZXhxNkZPdUJrVVhSTFhwX0tpTlZ6RmdnQ3Q4MDhybEM1YTRxX0diRW1aT0FUWU4wZnRmSjNLaVozLWVydThYNWdCV2c?oc=5",
-       "source": "Yahoo Sports",
-       "published": "2026-12-31T15:14+00:00",
-       "flag": "injury"
-      },
-      {
-       "title": "Packers get concerning Jayden Reed injury update, and it puts a complicated decision on the table",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT0tUbTZUQVNxYlJwWURqeWZzZGtkd25qX1Npcl9JMzVqelA5QVRaNXdXV2dRTnltRXJoMk1sUFV4eUhLUFpGWmt5alhHN0pEaXhsT1hjYnZWV3k4dEZmbE9TemNfU0VXOEN3VTFUMXNnZFlKQlIzVzY0SjUtM2VOVXh5RmtndXlQSkpsQWp4M05HR3ZZMERz?oc=5",
-       "source": "A to Z Sports",
-       "published": "2026-12-31T14:33+00:00",
-       "flag": "injury"
-      }
-     ]
+     "news": []
     }
    }
   }
  ],
- "credits_remaining": 224,
+ "credits_remaining": 498,
  "record": {
   "graded": 184,
   "pending": 24,
@@ -5129,6 +3498,24 @@
   }
  },
  "feed": [
+  {
+   "t": "2027-01-01T03:03Z",
+   "kind": "move",
+   "game": "2026_17_BAL_CIN",
+   "text": "Bengals moved -10.67 to -6.5 against the Ravens."
+  },
+  {
+   "t": "2027-01-01T03:03Z",
+   "kind": "move",
+   "game": "2026_17_BAL_CIN",
+   "text": "Ravens @ Bengals total moved 51.5 to 61.17."
+  },
+  {
+   "t": "2027-01-01T03:03Z",
+   "kind": "move",
+   "game": "2026_17_PHI_SF",
+   "text": "Eagles @ 49ers total moved 41.17 to 39."
+  },
   {
    "t": "2026-12-30T20:35Z",
    "kind": "move",
@@ -5470,25 +3857,6 @@
    "kind": "move",
    "game": "2026_16_CIN_IND",
    "text": "Colts moved +8.33 to +9.5 against the Bengals."
-  },
-  {
-   "t": "2026-12-26T02:47Z",
-   "kind": "move",
-   "game": "2026_16_LA_SEA",
-   "text": "Rams @ Seahawks total moved 38.33 to 40."
-  },
-  {
-   "t": "2026-12-26T02:47Z",
-   "kind": "move",
-   "game": "2026_16_TB_ATL",
-   "text": "Buccaneers @ Falcons total moved 42.5 to 41.33."
-  },
-  {
-   "t": "2026-12-25T19:37Z",
-   "kind": "move",
-   "game": "2026_16_GB_CHI",
-   "text": "Bears moved -3.17 to -1.33 against the Packers."
   }
- ],
- "news_checked": "2026-12-31T23:50Z"
+ ]
 }
