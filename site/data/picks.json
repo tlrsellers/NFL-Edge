@@ -1,34 +1,34 @@
 {
  "summary": {
-  "graded": 184,
-  "pending": 24,
+  "graded": 185,
+  "pending": 23,
   "overall": {
-   "wins": 100,
+   "wins": 101,
    "losses": 83,
    "pushes": 1,
-   "win_pct": 0.546,
-   "units": 7.91,
-   "avg_clv": 0.23,
-   "beat_close": 0.505
+   "win_pct": 0.549,
+   "units": 8.82,
+   "avg_clv": 0.22,
+   "beat_close": 0.503
   },
   "by_tier": {
    "spread:model": {
-    "wins": 35,
+    "wins": 36,
     "losses": 40,
     "pushes": 0,
-    "win_pct": 0.467,
-    "units": -8.18,
-    "avg_clv": 0.18,
-    "beat_close": 0.427
+    "win_pct": 0.474,
+    "units": -7.27,
+    "avg_clv": 0.14,
+    "beat_close": 0.421
    },
    "spread:all": {
-    "wins": 35,
+    "wins": 36,
     "losses": 40,
     "pushes": 0,
-    "win_pct": 0.467,
-    "units": -8.18,
-    "avg_clv": 0.18,
-    "beat_close": 0.427
+    "win_pct": 0.474,
+    "units": -7.27,
+    "avg_clv": 0.14,
+    "beat_close": 0.421
    },
    "total:lean": {
     "wins": 20,
@@ -139,6 +139,15 @@
     "units": -1.82,
     "avg_clv": 0.35,
     "beat_close": 0.474
+   },
+   "17": {
+    "wins": 1,
+    "losses": 0,
+    "pushes": 0,
+    "win_pct": 1.0,
+    "units": 0.91,
+    "avg_clv": -2.7,
+    "beat_close": 0.0
    },
    "6": {
     "wins": 6,
@@ -11652,7 +11661,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 43.67
+   "close": 44.0
   },
   "2026_16_CIN_IND:spread": {
    "game": "2026_16_CIN_IND",
@@ -12061,7 +12070,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": -6.67
+   "close": -6.5
   },
   "2026_17_LV_ARI:total": {
    "game": "2026_17_LV_ARI",
@@ -12233,7 +12242,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 39.0
+   "close": 38.83
   },
   "2026_17_DEN_NE:spread": {
    "game": "2026_17_DEN_NE",
@@ -12637,7 +12646,14 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": -10.67
+   "close": -10.67,
+   "final": {
+    "home": 37,
+    "away": 30
+   },
+   "margin": 1.0,
+   "result": "win",
+   "clv": -2.7
   },
   "2026_17_KC_LAC:spread": {
    "game": "2026_17_KC_LAC",
@@ -12694,7 +12710,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 7.33
+   "close": 7.17
   },
   "2026_17_BUF_MIA:total": {
    "game": "2026_17_BUF_MIA",
@@ -12808,7 +12824,7 @@
     "news_qb": true,
     "news_injury": true
    },
-   "close": 4.0
+   "close": 3.83
   },
   "2026_17_DET_CHI:total": {
    "game": "2026_17_DET_CHI",
@@ -13033,7 +13049,7 @@
     "news_qb": false,
     "news_injury": true
    },
-   "close": 41.0
+   "close": 41.33
   }
  }
 }
